@@ -4,7 +4,7 @@ A portable, static catalogue of Sam Vaseghi's research in mathematics and theore
 
 ## Preview and edit
 
-Open `index.html` in a browser, or serve the repository root with `python3 -m http.server 8000`. The HTML pages use root-relative links, so a local server is preferable for full navigation. Edit `papers.json`, then run `python3 build.py` to regenerate the homepage, paper pages, sitemap and robots file. The rendered HTML is committed so the website does not depend on Python at serving time. There are no third-party runtime dependencies.
+Open `index.html` in a browser, or serve the repository root with `python3 -m http.server 8000`. The HTML pages use root-relative links, so a local server is preferable for full navigation. Edit `papers.json`, then run `python3 build.py` to regenerate the homepage, paper pages, sitemap and robots file. The rendered HTML is committed so the website does not depend on Python at serving time. There are no server-side runtime dependencies. Mathematical typesetting and Cloudflare Web Analytics use optional external browser scripts. The analytics beacon is included in the shared footer by `build.py`, so it is preserved when generating new pages. It measures HTML page visits, not direct PDF downloads. Keep the Google Search Console verification HTML file in the repository root.
 
 ## GitHub Pages setup
 

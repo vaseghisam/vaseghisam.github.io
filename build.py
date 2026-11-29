@@ -21,6 +21,9 @@ CATALOGUE_DESCRIPTION = (
 )
 
 
+CLOUDFLARE_WEB_ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9c5fe64b9b3540b8a53dc37d15382e63"}'></script><!-- End Cloudflare Web Analytics -->"""
+
+
 def esc(value: object) -> str:
     return html.escape(str(value), quote=True)
 
@@ -66,7 +69,8 @@ def footer() -> str:
     <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
     <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a><br><span class="muted">Catalogue updated {formatted_day(CATALOGUE_UPDATED)}</span></p>
   </div>
-</footer>"""
+</footer>
+{CLOUDFLARE_WEB_ANALYTICS}"""
 
 
 def card(paper: dict) -> str:
