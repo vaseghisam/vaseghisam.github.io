@@ -1,0 +1,36 @@
+name: Site discovery and validation
+
+on:
+  push:
+    branches: [main, mkcp-discovery-test]
+  workflow_dispatch:
+    inputs:
+      before:
+        description: "Previous full commit SHA; blank uses the parent of HEAD"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mkcp-site-discovery
+  cancel-in-progress: false
+
+jobs:
+  validate-and-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate committed site
+        run: python3 validate_site.py
+      - name: Verify deployment and notify IndexNow
+        if: github.ref == 'refs/heads/main'
+        env:
+          BEFORE: ${{ github.event.before || inputs.before }}
+        run: python3 notify_indexnow.py --before "$BEFORE"

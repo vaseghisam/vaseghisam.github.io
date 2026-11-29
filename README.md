@@ -4,7 +4,7 @@ A portable, static catalogue of Sam Vaseghi's research in mathematics and theore
 
 ## Preview and edit
 
-Open `index.html` in a browser, or serve the repository root with `python3 -m http.server 8000`. The HTML pages use root-relative links, so a local server is preferable for full navigation. Edit `papers.json`, then run `python3 build.py` to regenerate the homepage, paper pages, sitemap and robots file. The rendered HTML is committed so the website does not depend on Python at serving time. There are no server-side runtime dependencies. Mathematical typesetting and Cloudflare Web Analytics use optional external browser scripts. The analytics beacon is included in the shared footer by `build.py`, so it is preserved when generating new pages. It measures HTML page visits, not direct PDF downloads. Keep the Google Search Console verification HTML file in the repository root.
+Open `index.html` in a browser, or serve the repository root with `python3 -m http.server 8000`. The HTML pages use root-relative links, so a local server is preferable for full navigation. Edit `papers.json`, then run `python3 build.py` to regenerate the homepage, paper pages, sitemap, RSS feed, robots file and preservation checksums. The rendered HTML is committed so the website does not depend on Python at serving time. There are no server-side runtime dependencies. Mathematical typesetting and Cloudflare Web Analytics use optional external browser scripts. The analytics beacon is included in the shared footer by `build.py`, so it is preserved when generating new pages. It measures HTML page visits, not direct PDF downloads. Keep the Google Search Console verification HTML file in the repository root.
 
 ## GitHub Pages setup
 
@@ -26,3 +26,13 @@ Each entry cites the exact archived version. Before updating a copy, check the Z
 
 Keep a second clone of this Git repository and archive substantive site releases, including rendered HTML, source data, licensed PDF bytes and checksums. The paper archives remain at Zenodo. A second trusted administrator and optional independent mirror can be added after the owner chooses them.
 
+
+## Scientific discovery and validation
+
+The generator embeds Schema.org JSON-LD, ORCID author identity, Open Graph metadata and RSS autodiscovery while retaining the existing Highwire citation tags. Research preprints are explicitly identified; revised records use their actual version date without inventing a first-publication date. The RSS 2.0 feed is at https://vaseghisam.github.io/rss.xml. Each item identifies the cited version DOI and links to the catalogue paper page. Dates in the feed represent the version-record dates, not verified publication times.
+
+After any edit, run `python3 build.py` and `python3 validate_site.py` before committing. The latter is read-only and checks the rendered files against the catalogue, canonical URLs, scholarly tags, internal links, RSS, sitemap, PDF headers and size, and the SHA256 manifest. If `pdftotext` is installed, it also checks first-page searchable text.
+
+The public IndexNow key is `178c9847eb73a2eac78eb75ddc3c20ca.txt`. The read-only GitHub Actions workflow **Site discovery and validation** runs after pushes to main. It validates the committed site, waits for changed public pages (and changed PDFs) and the key to match the committed bytes, then sends one batch of changed canonical URLs to IndexNow. Deleted URLs are verified as absent. It does not notify Google Scholar or guarantee indexing. The workflow does not change GitHub Pages hosting or write to the repository. If a submission fails or deployment is delayed, rerun the workflow after deployment, using the previous full commit SHA if needed; do not repeatedly submit unchanged URLs. Inspect the response and submission history in Bing Webmaster Tools. The sitemap remains the complete inventory.
+
+The verification file, analytics snippet and IndexNow key must be retained during future site regeneration and restoration. Change the key and host explicitly when relocating the site. No private credentials are required by the workflow.

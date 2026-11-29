@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+  <title>MKCP — Research papers</title>
+  <link>https://vaseghisam.github.io/</link>
+  <description>Current preprints, explanatory companions and version updates from MKCP.</description>
+  <language>en</language>
+  <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Prime extremality and stability for weighted primitive sets</title>
+    <link>https://vaseghisam.github.io/papers/weighted-primitive-sets/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24541057</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The primes uniquely maximize the weighted primitive-set sum on the full conjectured interval. The optimal stability constant has quadratic order at zero, with a leading coefficient that rounds to 0.41123.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Switch distance and the central spectral gap of cubic graphs</title>
+    <link>https://vaseghisam.github.io/papers/cubic-graph-switch-distance/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24442125</guid>
+    <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — For simple cubic graphs on a number of vertices different from six, the number of eigenvalues inside (−1,1) controls, up to absolute constants, the edge-switch distance to graphs whose spectra avoid that interval.</description>
+    <category>Graph theory and algorithms</category>
+  </item>
+  <item>
+    <title>Local crystal order from small low-frequency scattering in dimensions 8 and 24</title>
+    <link>https://vaseghisam.github.io/papers/local-crystal-order/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24420224</guid>
+    <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — In dimensions 8 and 24, small low-frequency scattering forces particle configurations close to a copy of the E₈ or Leech lattice on growing observation balls, under the stated stationary-process hypotheses.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>Periodic solutions and decidability for signed integer tilings</title>
+    <link>https://vaseghisam.github.io/papers/signed-integer-tilings/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24425659</guid>
+    <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A bounded integer solution of a finite convolution equation with a periodic right-hand side guarantees a fully periodic integer solution. Solvability is decidable in every finite dimension.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Logarithmic regularity and Fourier uniqueness on compressed square-root grids</title>
+    <link>https://vaseghisam.github.io/papers/fourier-uniqueness-compressed-grids/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24399573</guid>
+    <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — On the union of the logarithmic regularity classes studied here, samples of a function and its Fourier transform determine the function exactly when the grid’s compression exponent exceeds one half.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>Reconfiguring Hamiltonian paths in complete joins</title>
+    <link>https://vaseghisam.github.io/papers/hamiltonian-paths-complete-joins/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24405403</guid>
+    <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Whenever a complete join has a Hamiltonian path and its parts differ in size by at most five, endpoint rotations connect all such paths. Kazazi’s examples show that connectivity can first fail at six.</description>
+    <category>Graph theory and algorithms</category>
+  </item>
+  <item>
+    <title>A mixing lower bound for the Pólya-tree Burnside sampler</title>
+    <link>https://vaseghisam.github.io/papers/polya-tree-burnside-mixing/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24339320</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.</description>
+    <category>Probability and algorithms</category>
+  </item>
+  <item>
+    <title>Sharp constants for bounded ratios of rank-two Lorentzian matrices</title>
+    <link>https://vaseghisam.github.io/papers/rank-two-lorentzian-ratios/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24346396</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A tight-cut sharpness criterion, coefficientwise hypermetric bounds, and exact numerical and coefficientwise constants for a two-hub family of rank-two Lorentzian ratios.</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
+    <title>The chi-square mixing order of fixed-alphabet Burnside chains</title>
+    <link>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24323936</guid>
+    <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The worst-start chi-square mixing time of the coordinate-permutation Burnside chain has order n/log n for every fixed alphabet of at least three letters.</description>
+    <category>Probability and algorithms</category>
+  </item>
+  <item>
+    <title>Exact entropy constants for balanced multislices</title>
+    <link>https://vaseghisam.github.io/papers/balanced-multislice-entropy/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24247349</guid>
+    <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — An exact entropy constant for balanced multislices establishes the balanced case of the multicolour formula proposed by Bristiel and Caputo.</description>
+    <category>Probability and entropy</category>
+  </item>
+  <item>
+    <title>Certifying conditional dependence among environmental records from CHSH correlations</title>
+    <link>https://vaseghisam.github.io/papers/environmental-records-bell-measurements/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24217280</guid>
+    <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1.0 — A sharp, quantum-attainable boundary certifies dependence among calibrated environmental records from retained CHSH correlations.</description>
+    <category>Theoretical physics</category>
+  </item>
+  <item>
+    <title>Removing the logarithmic loss in a lower bound for sum-difference exponents</title>
+    <link>https://vaseghisam.github.io/papers/sum-difference-exponents/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24221526</guid>
+    <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A lower bound for sum-difference exponents removes a logarithmic loss in the dependence on relative rational complexity, for a fixed number of input slopes.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>A Gumbel law for Markovian super-coupon collection</title>
+    <link>https://vaseghisam.github.io/papers/markovian-super-coupon-collection/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24175198</guid>
+    <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The paper proves the fixed-parameter off-diagonal collection-time conjecture and gives Poisson and Gumbel limits for the one-swap model.</description>
+    <category>Probability and algorithms</category>
+  </item>
+  <item>
+    <title>Proximal approximation of firmly nonexpansive maps with small derivative asymmetry</title>
+    <link>https://vaseghisam.github.io/papers/proximal-approximation-small-derivative-asymmetry/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24157352</guid>
+    <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A dimension-independent bound approximates a firmly nonexpansive map by one convex proximal map when the derivative is nearly symmetric.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>Catalyst-rank limits for second-order entanglement concentration</title>
+    <link>https://vaseghisam.github.io/papers/catalyst-rank-entanglement-concentration/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24074483</guid>
+    <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The paper bounds the Schmidt rank needed for exact entanglement catalysis to achieve the optimal second-order concentration yield.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>A sharp refresh scale for power-free interval counts</title>
+    <link>https://vaseghisam.github.io/papers/sharp-refresh-scale-power-free-interval-counts/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24050883</guid>
+    <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A random sieve for power-free integers has a sharp resampling scale. The paper determines the limiting correlation between the original and resampled interval counts.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Integral homology of strong Morse matching complexes of cycles</title>
+    <link>https://vaseghisam.github.io/papers/strong-morse-matching-complexes/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24051024</guid>
+    <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The paper computes the integral homology of strong Morse matching complexes for all cycles and gives a transfer-matrix formula for their face polynomials.</description>
+    <category>Combinatorial topology</category>
+  </item>
+  <item>
+    <title>Interpreting Recovery in Human–Robot Affinity</title>
+    <link>https://vaseghisam.github.io/papers/interpreting-recovery-in-human-robot-affinity/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24033467</guid>
+    <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Explanatory companion · Version 1.0 — A conceptual companion examines what recovery in human–robot affinity can exclude or identify under explicit model and observation assumptions, and why a recovering average need not imply individual recovery.</description>
+    <category>Mathematical modelling</category>
+  </item>
+  <item>
+    <title>A Newton-face criterion for finite-state categorical Bernoulli factories</title>
+    <link>https://vaseghisam.github.io/papers/newton-face-bernoulli-factories/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24015702</guid>
+    <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A Newton-face criterion determines which rational probabilities can be simulated by a finite-state machine using an unknown categorical source. The criterion is decidable and yields a fixed-block restart construction.</description>
+    <category>Probability and algorithms</category>
+  </item>
+  <item>
+    <title>Sharp entropy retention under edge deletion in roses and parallel-edge graphs</title>
+    <link>https://vaseghisam.github.io/papers/sharp-entropy-retention/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23978176</guid>
+    <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Sharp bounds determine how much entropy survives an optimal edge deletion in roses and parallel-edge graphs. Longest edges give the optimal deletions, and equal edge lengths are exactly the metrics attaining the bounds.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>Near-uniform sampling of factored smooth integers in expected polynomial time</title>
+    <link>https://vaseghisam.github.io/papers/smooth-integer-sampling/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23878464</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — An algorithm samples smooth integers nearly uniformly and returns their exact prime factorizations. Its expected bit complexity is polynomial in the input size and the requested precision.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
+    <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23865552</guid>
+    <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Explicit rational projectors show that the cost of a positive rank-one factorization can exceed the entrywise matrix norm by a growing factor.</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
+    <title>Partial Gaussian splitting in quadratic Wasserstein distance</title>
+    <link>https://vaseghisam.github.io/papers/partial-gaussian-splitting/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23807328</guid>
+    <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — Nearly extremal directions for the Poincaré inequality yield an approximate Gaussian factor in quadratic Wasserstein distance. The estimate has no ambient-dimension factor.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>Arboreal height of integer-interlaced cubic squares</title>
+    <link>https://vaseghisam.github.io/papers/arboreal-height-cubic-squares/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23779412</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — For totally positive cubic algebraic integers with an integer in each conjugate gap, the paper determines the arboreal height of their square roots.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>A dimension-independent box bound from dual total correlation</title>
+    <link>https://vaseghisam.github.io/papers/dual-total-correlation-box-bound/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23771577</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — Dual total correlation controls how far a finite set is from a Cartesian box. The bound has a constant independent of the dimension and the coordinate alphabets.</description>
+    <category>Probability and entropy</category>
+  </item>
+  <item>
+    <title>Convergence and finite length of the Brascamp–Lieb scaling flow</title>
+    <link>https://vaseghisam.github.io/papers/brascamp-lieb-scaling/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23744134</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.2 — We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order k^(-1/2), clarifying the scope of the complete-iteration conclusion.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>A uniform logarithmic lower bound for cyclovariety Mahler measures</title>
+    <link>https://vaseghisam.github.io/papers/cyclovariety-mahler-measures/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23744322</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — A uniform logarithmic lower bound for the Mahler measure of cyclovarieties proves the odd-integer case of Cornelissen, Hokken and Ringeling’s conjecture.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Uniform stability of approximately idempotent laws on finite groups</title>
+    <link>https://vaseghisam.github.io/papers/finite-group-idempotence/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23743940</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — On a finite group, a probability law with a small self-convolution defect is close to the uniform law on a subgroup. The threshold is uniform across finite groups.</description>
+    <category>Probability and entropy</category>
+  </item>
+  <item>
+    <title>Arithmetic profiles and the prime spectrum of the integer necklace ring</title>
+    <link>https://vaseghisam.github.io/papers/integer-necklace-ring/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23674728</guid>
+    <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The ghost embedding of the integer necklace ring gives a way to recover ideal radicals and describe the prime spectrum. Every finitely generated ideal has arithmetical rank at most two.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Recovery without a declining opponent: a two-state model motivated by the uncanny valley</title>
+    <link>https://vaseghisam.github.io/papers/recovery-without-a-declining-opponent/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23557943</guid>
+    <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — An improvement in overall affinity need not mean that an unsettling response has declined: a positive contribution may instead come to outweigh a growing opponent. This note examines that possibility in a bounded two-state model motivated by the uncanny valley. It distinguishes Mori&#x27;s appearance continuum from the evolution of a response during a fixed exposure. With separate positive rates for acquisition, loss, opponent recruitment and removal, both states increase from a neutral start. Their ratio is strictly increasing when ab ≤ (a + d)² and has one maximum when ab &gt; (a + d)². In the latter regime, a defined interval of observation weights produces an initial rise, a negative excursion and a return above baseline. A worked example and a complete proof describe how this reversal of relative dominance occurs. A comparison with two real linear decay modes establishes a limited response distinction without selecting a unique mechanism. The measurement analysis also separates parameter uniqueness from prediction: exact opponent and mixed-response traces determine the reduced dynamics despite an unresolved scale of the positive component. The state architecture and general mathematical methods have established precedents, which are identified explicitly. The result is a conditional account of what this model permits, with synthetic illustrations and no participant experiments or empirical parameter fits. It does not establish that the latent components describe human familiarity or eeriness.</description>
+    <category>Mathematical modelling</category>
+  </item>
+  <item>
+    <title>Dimension-independent stability of the real Böttcher–Wenzel inequality</title>
+    <link>https://vaseghisam.github.io/papers/bottcher-wenzel-stability/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23495116</guid>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is 2 − δ lies within C√δ of such an equality pair, where C is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent 1/2 is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order δ. The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential.</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
+    <title>Recovery of shared-cubic hidden-star networks from two differential boundary responses</title>
+    <link>https://vaseghisam.github.io/papers/hidden-star-networks/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23479394</guid>
+    <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — For a cubic network with hidden star centers, differential boundary responses at zero and one nonzero bias determine the conductances and cubic ratios under stated conditions.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>A commutator estimate for the Golden–Thompson gap in qubit chains</title>
+    <link>https://vaseghisam.github.io/papers/golden-thompson-qubit-chains/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23451302</guid>
+    <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A two-sided estimate controls the Golden–Thompson gap in a qubit chain at high temperature. The bounds depend on the commutator of the two bond layers and hold uniformly in the chain length.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>A dimension-independent spectral rounding bound for orthogonal synchronization</title>
+    <link>https://vaseghisam.github.io/papers/spectral-rounding-orthogonal-synchronization/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23415962</guid>
+    <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in O(r), let γ be the normalized scalar Laplacian gap and let Λᵣ be the sum of the lowest r normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration ν(Q) ≤ (3 + 12/γ)Λᵣ/r. The coefficient is independent of r and depends on the graph only through γ. The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed.</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
+    <title>A local-degree entropy bound for systematic Gibbs scans</title>
+    <link>https://vaseghisam.github.io/papers/systematic-gibbs-scans/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23299484</guid>
+    <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The paper bounds how much entropy a full Gibbs sweep can retain, using a functional inequality and the number of updates that fail to commute. The bound holds for every prescribed order.</description>
+    <category>Probability and entropy</category>
+  </item>
+  <item>
+    <title>A uniform logarithmic lower bound for cyclovariety Mahler measures: Expanded mathematical exposition</title>
+    <link>https://vaseghisam.github.io/papers/cyclovariety-mahler-exposition/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23284431</guid>
+    <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Explanatory companion — An expanded account of the cyclovariety Mahler measure bound, with worked examples and figures explaining the cyclotomic coordinates, Jensen identity, and moment count.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Local return moments and certified random-solving times for Rubik&#x27;s Cube</title>
+    <link>https://vaseghisam.github.io/papers/rubiks-cube-return-moments/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.23137526</guid>
+    <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The paper certifies a narrow interval for the mean time for random face turns to solve a Rubik’s Cube from a uniformly chosen configuration. The proof uses exact return counts and a polynomial certificate.</description>
+    <category>Probability and entropy</category>
+  </item>
+</channel></rss>

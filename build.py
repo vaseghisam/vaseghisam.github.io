@@ -8,6 +8,7 @@ import json
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
+from discovery import markup, rss_feed, update_manifest
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://vaseghisam.github.io"
@@ -32,7 +33,7 @@ def formatted_day(value: str) -> str:
     return date.fromisoformat(value).strftime("%-d %B %Y")
 
 
-def head(title: str, description: str, canonical: str, extra: str = "") -> str:
+def head(title: str, description: str, canonical: str, extra: str = "", paper: dict | None = None) -> str:
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -44,6 +45,7 @@ def head(title: str, description: str, canonical: str, extra: str = "") -> str:
   <link rel="canonical" href="{esc(canonical)}">
   <link rel="stylesheet" href="/assets/style.css">
   {extra}
+  {markup(BASE, AUTHOR, ORCID, title, description, canonical, paper)}
 </head>
 """
 
@@ -67,7 +69,7 @@ def footer() -> str:
   <div class="shell footer-grid">
     <p><strong>Sam Vaseghi</strong><br>Wisehouse Science Communication Lab<br>Wisehouse AB · Sweden</p>
     <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
-    <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a><br><span class="muted">Catalogue updated {formatted_day(CATALOGUE_UPDATED)}</span></p>
+    <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a> · <a href="/rss.xml">RSS</a><br><span class="muted">Catalogue updated {formatted_day(CATALOGUE_UPDATED)}</span></p>
   </div>
 </footer>
 {CLOUDFLARE_WEB_ANALYTICS}"""
@@ -187,7 +189,7 @@ def paper_page(paper: dict) -> str:
   <script>window.MathJax = {output: {displayOverflow: "scroll"}};</script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.0/tex-chtml.js"></script>"""
     abstract = abstract_tex or paper["abstract"]
-    return head(f"{title} | Sam Vaseghi", paper.get("description", paper["abstract"][:160]), url, extra) + f"""<body>
+    return head(f"{title} | Sam Vaseghi", paper.get("description", paper["abstract"][:160]), url, extra, paper) + f"""<body>
 {navigation("papers")}
 <main id="main">
   <article class="article-shell shell">
@@ -225,7 +227,9 @@ def main() -> None:
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-    print(f"Rendered {len(papers)} paper pages and homepage.")
+    (ROOT / "rss.xml").write_text(rss_feed(BASE, papers), encoding="utf-8")
+    update_manifest(ROOT)
+    print(f"Rendered {len(papers)} paper pages, homepage and RSS feed.")
 
 
 if __name__ == "__main__":
