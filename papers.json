@@ -591,20 +591,25 @@
     "title": "Uniform stability of approximately idempotent laws on finite groups",
     "group": "Probability and entropy",
     "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-28",
-    "record": "https://zenodo.org/records/23743940",
-    "doi": "10.5281/zenodo.23743940",
-    "abstract": "For every C > 2, a probability law on a finite group with sufficiently small self-convolution defect is within C times that defect of the uniform law on a subgroup, in full ℓ¹ norm. The threshold depends only on C, independently of the group, and no symmetry or commutativity assumption is required. The coefficient 2 cannot hold at any universal positive threshold. The proof obtains approximate stochastic factors from the corrected small-projection theorem of Zippin, then uses translation invariance to recover an exact permutation action and a partition into subgroup cosets. A local estimate converts this coarse approximation into the linear bound. We give an explicit sufficient threshold for C = 4 and separate the nonabelian reconstruction from the abelian consequence of Saeki’s norm-gap theorem.",
+    "version": "1.2",
+    "version_date": "2026-11-28",
+    "record": "https://zenodo.org/records/24625406",
+    "doi": "10.5281/zenodo.24625406",
+    "abstract": "Ben-Or, Coppersmith, Luby and Rubinfeld proved that a probability law on a finite group with small self-convolution defect lies close to the uniform law on a subgroup, uniformly in the group. Their proof implies that every coefficient C > 2 works for sufficiently small defect in the full ℓ¹ norm. We show that the coefficient 2 itself fails at every positive group-independent threshold, even for finite abelian groups. We also give an alternative proof of the upper bound. Zippin's small-projection theorem yields approximate stochastic factors for the convolution operator. Group translations induce an exact permutation action on the factor labels, from which we recover the subgroup cosets. A local estimate then gives the linear bound.",
     "keywords": [
-      "finite groups",
-      "convolution",
-      "idempotent probability laws"
+      "Finite groups",
+      "Idempotent probability measures",
+      "Approximate idempotence",
+      "Convolution",
+      "Stability estimates",
+      "Stochastic matrices",
+      "Banach-space geometry",
+      "Subgroup reconstruction"
     ],
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "For every \\(C>2\\), a probability law on a finite group with sufficiently small self-convolution defect is within \\(C\\) times that defect of the uniform law on a subgroup, in full \\(\\ell^1\\) norm. The threshold depends only on \\(C\\), independently of the group, and no symmetry or commutativity assumption is required. The coefficient \\(2\\) cannot hold at any universal positive threshold. The proof obtains approximate stochastic factors from the corrected small-projection theorem of Zippin, then uses translation invariance to recover an exact permutation action and a partition into subgroup cosets. A local estimate converts this coarse approximation into the linear bound. We give an explicit sufficient threshold for \\(C=4\\) and separate the nonabelian reconstruction from the abelian consequence of Saeki’s norm-gap theorem.",
-    "teaser": "On a finite group, a probability law with a small self-convolution defect is close to the uniform law on a subgroup. The threshold is uniform across finite groups."
+    "teaser": "Corrected attribution: the earlier proof of Ben-Or and coauthors implies every coefficient above 2. This preprint gives an alternative proof and excludes coefficient 2 at arbitrarily small defects.",
+    "status_note": "Version 1.2 corrects the attribution omission in versions 1.0 and 1.1. The upper bound follows from estimates in the proof of Ben-Or, Coppersmith, Luby and Rubinfeld. The preprint retains an alternative proof and the endpoint example in Proposition 4.3."
   },
   {
     "slug": "systematic-gibbs-scans",

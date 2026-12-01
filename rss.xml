@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Uniform stability of approximately idempotent laws on finite groups</title>
+    <link>https://vaseghisam.github.io/papers/finite-group-idempotence/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24625406</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.2 — Corrected attribution: the earlier proof of Ben-Or and coauthors implies every coefficient above 2. This preprint gives an alternative proof and excludes coefficient 2 at arbitrarily small defects.</description>
+    <category>Probability and entropy</category>
+  </item>
+  <item>
     <title>Prime extremality and stability for weighted primitive sets</title>
     <link>https://vaseghisam.github.io/papers/weighted-primitive-sets/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.24541057</guid>
@@ -220,14 +228,6 @@
     <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.1 — A uniform logarithmic lower bound for the Mahler measure of cyclovarieties proves the odd-integer case of Cornelissen, Hokken and Ringeling’s conjecture.</description>
     <category>Algebra and number theory</category>
-  </item>
-  <item>
-    <title>Uniform stability of approximately idempotent laws on finite groups</title>
-    <link>https://vaseghisam.github.io/papers/finite-group-idempotence/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.23743940</guid>
-    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.1 — On a finite group, a probability law with a small self-convolution defect is close to the uniform law on a subgroup. The threshold is uniform across finite groups.</description>
-    <category>Probability and entropy</category>
   </item>
   <item>
     <title>Arithmetic profiles and the prime spectrum of the integer necklace ring</title>
