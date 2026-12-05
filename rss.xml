@@ -6,12 +6,116 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>The sharp rate for sum-difference exponents with boundedly many rational slopes</title>
+    <link>https://vaseghisam.github.io/papers/sharp-sum-difference-exponents/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24858487</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — For every fixed number of observed rational directions, the saving below exponent two has order 1/D. The same complexity determines the optimal power controlling finite-set expansion at each target.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings</title>
+    <link>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24827498</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 2.0 — Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases.</description>
+    <category>Probability and algorithms</category>
+  </item>
+  <item>
+    <title>A sharp relative logarithmic Sobolev inequality without symmetry</title>
+    <link>https://vaseghisam.github.io/papers/relative-logarithmic-sobolev/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24834367</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A sharp bound on relative entropy in terms of the mean and variance of the relative score removes symmetry assumptions and yields optimal decay estimates for feedback Langevin dynamics.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
+    <title>The Swallowtail in the Corner of Dalí&#x27;s Canvas</title>
+    <link>https://vaseghisam.github.io/papers/dali-swallowtail/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24746787</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The formulas in Dalí’s homage to René Thom lead to swallowtail geometry through collisions of stationary points. The essay distinguishes this geometry from a test based on stationary height.</description>
+    <category>Mathematical modelling</category>
+  </item>
+  <item>
+    <title>Entanglement across the weights of a finite quantum beam splitter</title>
+    <link>https://vaseghisam.github.io/papers/finite-quantum-beam-splitter/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24747570</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>Local return moments and certified random-solving times for Rubik&#x27;s Cube</title>
+    <link>https://vaseghisam.github.io/papers/rubiks-cube-return-moments/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24760486</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 2.0 — Exact return counts and a polynomial certificate bound mean random-solving times for the standard Rubik’s Cube to a narrow interval, without computing the full spectrum.</description>
+    <category>Probability and entropy</category>
+  </item>
+  <item>
+    <title>From two actions to three in the comparison of statistical experiments</title>
+    <link>https://vaseghisam.github.io/papers/two-to-three-action-experiments/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24724972</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.</description>
+    <category>Probability and information</category>
+  </item>
+  <item>
+    <title>Local crystal order and planar vacancies in the low-temperature Gaussian core model</title>
+    <link>https://vaseghisam.github.io/papers/gaussian-core-crystal-order/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24694500</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Low-temperature Gaussian-core particles match triangular, E₈ or Leech lattice patches under the stated hypotheses. In the plane, the paper also bounds the cost and probability of specified vacancy events.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>Local crystal order from small low-frequency scattering in dimensions 8 and 24</title>
+    <link>https://vaseghisam.github.io/papers/local-crystal-order/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24694003</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 2.0 — Small low-frequency scattering in dimensions 8 and 24 forces a complete match to E₈ or Leech lattice patches on balls whose radii grow as an inverse power of the scattering defect.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>Gaussian fluctuations in the number of rolls needed to hit primes</title>
+    <link>https://vaseghisam.github.io/papers/prime-hitting-roll-times/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24693446</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Prime-hitting roll times have Gaussian fluctuations along a set of indices of density one. Gaussian convergence at every index is tied to a short-interval prime number theorem.</description>
+    <category>Algebra and number theory</category>
+  </item>
+  <item>
+    <title>Quantitative stability for the vertex–edge incidence graphs of simplices, cubes and cross-polytopes</title>
+    <link>https://vaseghisam.github.io/papers/incidence-graph-stability/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24652889</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Small losses in incidence-graph homomorphism densities control distances between kernels, with sharp global powers and stronger estimates under common-neighbour assumptions.</description>
+    <category>Graph theory and algorithms</category>
+  </item>
+  <item>
     <title>Uniform stability of approximately idempotent laws on finite groups</title>
     <link>https://vaseghisam.github.io/papers/finite-group-idempotence/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.24625406</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.2 — Corrected attribution: the earlier proof of Ben-Or and coauthors implies every coefficient above 2. This preprint gives an alternative proof and excludes coefficient 2 at arbitrarily small defects.</description>
     <category>Probability and entropy</category>
+  </item>
+  <item>
+    <title>Polynomial-time reconstruction of simplicial spheres with shellable codimension-two costars</title>
+    <link>https://vaseghisam.github.io/papers/simplicial-sphere-reconstruction/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24621915</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — A deterministic algorithm reconstructs a simplicial sphere from its facet-ridge graph in polynomial time under the stated shellability condition on codimension-two costars.</description>
+    <category>Graph theory and algorithms</category>
+  </item>
+  <item>
+    <title>Rates of proximal approximation for firmly nonexpansive maps</title>
+    <link>https://vaseghisam.github.io/papers/proximal-approximation-rates/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24600714</guid>
+    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Near symmetry of the derivative gives quantitative approximation by a proximal map, including a dimension-independent bound with exponent two-thirds.</description>
+    <category>Analysis and geometry</category>
   </item>
   <item>
     <title>Prime extremality and stability for weighted primitive sets</title>
@@ -28,14 +132,6 @@
     <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.0 — For simple cubic graphs on a number of vertices different from six, the number of eigenvalues inside (−1,1) controls, up to absolute constants, the edge-switch distance to graphs whose spectra avoid that interval.</description>
     <category>Graph theory and algorithms</category>
-  </item>
-  <item>
-    <title>Local crystal order from small low-frequency scattering in dimensions 8 and 24</title>
-    <link>https://vaseghisam.github.io/papers/local-crystal-order/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24420224</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — In dimensions 8 and 24, small low-frequency scattering forces particle configurations close to a copy of the E₈ or Leech lattice on growing observation balls, under the stated stationary-process hypotheses.</description>
-    <category>Mathematical physics</category>
   </item>
   <item>
     <title>Periodic solutions and decidability for signed integer tilings</title>
@@ -76,14 +172,6 @@
     <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.0 — A tight-cut sharpness criterion, coefficientwise hypermetric bounds, and exact numerical and coefficientwise constants for a two-hub family of rank-two Lorentzian ratios.</description>
     <category>Matrices and spectral methods</category>
-  </item>
-  <item>
-    <title>The chi-square mixing order of fixed-alphabet Burnside chains</title>
-    <link>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24323936</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — The worst-start chi-square mixing time of the coordinate-permutation Burnside chain has order n/log n for every fixed alphabet of at least three letters.</description>
-    <category>Probability and algorithms</category>
   </item>
   <item>
     <title>Exact entropy constants for balanced multislices</title>
@@ -292,13 +380,5 @@
     <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
     <description>Explanatory companion — An expanded account of the cyclovariety Mahler measure bound, with worked examples and figures explaining the cyclotomic coordinates, Jensen identity, and moment count.</description>
     <category>Algebra and number theory</category>
-  </item>
-  <item>
-    <title>Local return moments and certified random-solving times for Rubik&#x27;s Cube</title>
-    <link>https://vaseghisam.github.io/papers/rubiks-cube-return-moments/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.23137526</guid>
-    <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — The paper certifies a narrow interval for the mean time for random face turns to solve a Rubik’s Cube from a uniformly chosen configuration. The proof uses exact return counts and a polynomial certificate.</description>
-    <category>Probability and entropy</category>
   </item>
 </channel></rss>

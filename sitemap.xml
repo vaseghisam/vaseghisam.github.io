@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://vaseghisam.github.io/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/sharp-sum-difference-exponents/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/relative-logarithmic-sobolev/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/rubiks-cube-return-moments/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/dali-swallowtail/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/finite-quantum-beam-splitter/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/two-to-three-action-experiments/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/local-crystal-order/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/prime-hitting-roll-times/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/gaussian-core-crystal-order/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/incidence-graph-stability/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/finite-group-idempotence/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/simplicial-sphere-reconstruction/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/proximal-approximation-rates/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/weighted-primitive-sets/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/cubic-graph-switch-distance/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/signed-integer-tilings/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/local-crystal-order/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/hamiltonian-paths-complete-joins/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/fourier-uniqueness-compressed-grids/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/rank-two-lorentzian-ratios/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/polya-tree-burnside-mixing/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/balanced-multislice-entropy/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/sum-difference-exponents/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/environmental-records-bell-measurements/</loc></url>
@@ -21,21 +33,19 @@
   <url><loc>https://vaseghisam.github.io/papers/interpreting-recovery-in-human-robot-affinity/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/newton-face-bernoulli-factories/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/sharp-entropy-retention/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/golden-thompson-qubit-chains/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/brascamp-lieb-scaling/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/spectral-rounding-orthogonal-synchronization/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/cyclovariety-mahler-measures/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/finite-group-idempotence/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/systematic-gibbs-scans/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/dual-total-correlation-box-bound/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/bottcher-wenzel-stability/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/rubiks-cube-return-moments/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/partial-gaussian-splitting/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/hidden-star-networks/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/arboreal-height-cubic-squares/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/integer-necklace-ring/</loc></url>
-  <url><loc>https://vaseghisam.github.io/papers/cyclovariety-mahler-exposition/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/smooth-integer-sampling/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/positive-factorization-cost/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/partial-gaussian-splitting/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/dual-total-correlation-box-bound/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/arboreal-height-cubic-squares/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/brascamp-lieb-scaling/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/cyclovariety-mahler-measures/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/integer-necklace-ring/</loc></url>
   <url><loc>https://vaseghisam.github.io/papers/recovery-without-a-declining-opponent/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/bottcher-wenzel-stability/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/hidden-star-networks/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/golden-thompson-qubit-chains/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/spectral-rounding-orthogonal-synchronization/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/systematic-gibbs-scans/</loc></url>
+  <url><loc>https://vaseghisam.github.io/papers/cyclovariety-mahler-exposition/</loc></url>
 </urlset>

@@ -1,5 +1,396 @@
 [
   {
+    "slug": "sharp-sum-difference-exponents",
+    "group": "Algebra and number theory",
+    "kind": "Research preprint",
+    "title": "The sharp rate for sum-difference exponents with boundedly many rational slopes",
+    "version": "1.0",
+    "version_date": "2026-12-05",
+    "record": "https://zenodo.org/records/24858487",
+    "doi": "10.5281/zenodo.24858487",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "additive combinatorics",
+      "sum-difference exponents",
+      "rational complexity",
+      "entropy inequalities",
+      "sumsets",
+      "transcendental dilates"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "For every fixed number of observed rational directions, the saving below exponent two has order 1/D. The same complexity determines the optimal power controlling finite-set expansion at each target.",
+    "description": "For every fixed number of observed rational directions, the saving below exponent two has order 1/D. The same complexity determines the optimal power controlling finite-set expansion at each target.",
+    "abstract": "How much entropy can one rational projection of a finitely supported rational pair have when the entropies of several other projections are known? Let D be Tao's rational complexity of the target slope relative to the observed slopes. We prove that the sum-difference exponent falls below two by an amount comparable to 1/D, with constants depending only on the number of observations. This establishes the rate proposed by Tao for every fixed number of directions. For each prescribed target, D also determines, up to constants, the least power controlling the expansion of a finite rational set at that target from its measured expansion at the observed slopes. The upper bound on the exponent comes from computing a polynomial multiplier on many independent inputs and bounding its entropy cost per input. The matching examples use a two-scale estimate for sets of polynomial values. Separating degree from coefficient height in the multiplier bound also yields Bloom's product inequality for sums of transcendental dilates.",
+    "related": [
+      {
+        "slug": "sum-difference-exponents",
+        "title": "Removing the logarithmic loss in a lower bound for sum-difference exponents",
+        "description": "The November preprint contains the earlier lower bound and matching examples, credited and reproduced as needed in the new article."
+      }
+    ]
+  },
+  {
+    "slug": "fixed-alphabet-burnside-mixing",
+    "title": "Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings",
+    "group": "Probability and algorithms",
+    "kind": "Research preprint",
+    "version": "2.0",
+    "version_date": "2026-12-04",
+    "record": "https://zenodo.org/records/24827498",
+    "doi": "10.5281/zenodo.24827498",
+    "pdf": "paper.pdf",
+    "abstract": "The coordinate-permutation Burnside chain recolors words of length n over a fixed alphabet. Its total-variation mixing time is logarithmic in n, but discrepancies at rare words can persist much longer in chi-square distance. For each fixed alphabet size k\\ge3, we prove that the worst-start chi-square mixing time has order n/\\log n, improving the previous linear upper bound and matching the known lower order. The same order holds when a permutation with j cycles receives weight \\theta^j for fixed \\theta>0. More generally, at each update draw an independent Dirichlet row for each original color and use it to recolor its coordinates independently. For every fixed positive parameter array whose row sums equal the corresponding column sums, we prove the same worst-start mixing order, including for nonreversible chains. It holds for every fixed L^p norm of the density error with 1<p\\le\\infty, including uniform relative error at individual words. The transpose array describes the reversed update. A trace involving the forward and reversed products reduces the upper bound to estimates on the overlap of two Dirichlet rows.",
+    "abstract_tex": "The coordinate-permutation Burnside chain recolors words of length \\(n\\) over a fixed alphabet. Its total-variation mixing time is logarithmic in \\(n\\), but discrepancies at rare words can persist much longer in chi-square distance. For each fixed alphabet size \\(k\\ge3\\), we prove that the worst-start chi-square mixing time has order \\(n/\\log n\\), improving the previous linear upper bound and matching the known lower order. The same order holds when a permutation with \\(j\\) cycles receives weight \\(\\theta^j\\) for fixed \\(\\theta>0\\). More generally, at each update draw an independent Dirichlet row for each original color and use it to recolor its coordinates independently. For every fixed positive parameter array whose row sums equal the corresponding column sums, we prove the same worst-start mixing order, including for nonreversible chains. It holds for every fixed \\(L^p\\) norm of the density error with \\(1<p\\le\\infty\\), including uniform relative error at individual words. The transpose array describes the reversed update. A trace involving the forward and reversed products reduces the upper bound to estimates on the overlap of two Dirichlet rows.",
+    "keywords": [
+      "Burnside process",
+      "chi-square mixing",
+      "cut-and-paste chain",
+      "Dirichlet distribution",
+      "Dobrushin coefficient"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases.",
+    "description": "Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases."
+  },
+  {
+    "slug": "relative-logarithmic-sobolev",
+    "group": "Analysis and geometry",
+    "kind": "Research preprint",
+    "title": "A sharp relative logarithmic Sobolev inequality without symmetry",
+    "version": "1.0",
+    "version_date": "2026-12-04",
+    "record": "https://zenodo.org/records/24834367",
+    "doi": "10.5281/zenodo.24834367",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "relative entropy,",
+      "logarithmic Sobolev inequality",
+      "relative Fisher information",
+      "Poincaré inequality",
+      "Gaussian rigidity",
+      "Föllmer process",
+      "entropy decay"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "A sharp bound on relative entropy in terms of the mean and variance of the relative score removes symmetry assumptions and yields optimal decay estimates for feedback Langevin dynamics.",
+    "description": "A sharp bound on relative entropy in terms of the mean and variance of the relative score removes symmetry assumptions and yields optimal decay estimates for feedback Langevin dynamics.",
+    "abstract": "Let P be a smooth uniformly log-concave law on Euclidean space with bounded potential Hessian, and let Q satisfy a Poincaré inequality. We bound the relative entropy of Q with respect to P by a weighted sum of the squared mean and the variance of the relative score. The fluctuation coefficient is the sharp coefficient of Fathi, Indrei and Ledoux for symmetric laws. We obtain it without symmetry of either law or log-concavity of Q. Equality forces every difference between the two laws onto independent Gaussian factors with prescribed variances. When the mean score vanishes and the Poincaré constant of Q is at most the reciprocal of the reference curvature bound, the usual curvature coefficient is halved. This coefficient is approached by asymmetric laws on the plane that do not factor in any orthogonal coordinates and is unattained by distinct laws in the centered class. For Langevin dynamics with feedback proportional to the expected gradient of the reference potential, the inequality gives the optimal uniform entropy decay rate and, at unit feedback, the exact worst-case entropy ratio at each time."
+  },
+  {
+    "slug": "rubiks-cube-return-moments",
+    "title": "Local return moments and certified random-solving times for Rubik's Cube",
+    "group": "Probability and entropy",
+    "kind": "Research preprint",
+    "version": "2.0",
+    "version_date": "2026-12-02",
+    "record": "https://zenodo.org/records/24760486",
+    "doi": "10.5281/zenodo.24760486",
+    "abstract": "Consider the random walk on the standard 3\\times3\\times3 Rubik's Cube that independently chooses one of the eighteen face turns with equal probability. Let N denote the number of legal configurations and let T_e be the first hitting time of the solved configuration, including time zero. We give the certified bounds  1.0728316 < \\frac{\\mathbb{E}_\\pi T_e}{N} < 1.0729459,  where \\pi is uniform on the legal configurations. The same outward-rounded interval holds for \\mathbb{E}_xT_e/N for every configuration whose face-turn distance from solved is at least thirteen. The proof combines the established Green-function hitting-time identity with a degree-six polynomial resolvent certificate, exact return-word counts through length twelve, and a symmetry-averaged diameter estimate giving a spectral gap of at least 1/600. The return counts were previously published in OEIS A061713 and are reproduced here by two independently implemented enumerations; all final inequalities use rational arithmetic. The certificate uses the classical matrix-moment framework to obtain an explicit finite-cube bound without computing the full spectrum or simulating rare solutions.",
+    "keywords": [
+      "Rubik's Cube",
+      "random walk",
+      "hitting time",
+      "Green's function",
+      "Kemeny's constant",
+      "spectral moments",
+      "polynomial certificate"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Consider the random walk on the standard \\(3\\times3\\times3\\) Rubik's Cube that independently chooses one of the eighteen face turns with equal probability. Let \\(N\\) denote the number of legal configurations and let \\(T_e\\) be the first hitting time of the solved configuration, including time zero. We give the certified bounds \\[ 1.0728316 < \\frac{\\mathbb{E}_\\pi T_e}{N} < 1.0729459, \\] where \\(\\pi\\) is uniform on the legal configurations. The same outward-rounded interval holds for \\(\\mathbb{E}_xT_e/N\\) for every configuration whose face-turn distance from solved is at least thirteen. The proof combines the established Green-function hitting-time identity with a degree-six polynomial resolvent certificate, exact return-word counts through length twelve, and a symmetry-averaged diameter estimate giving a spectral gap of at least \\(1/600\\). The return counts were previously published in OEIS A061713 and are reproduced here by two independently implemented enumerations; all final inequalities use rational arithmetic. The certificate uses the classical matrix-moment framework to obtain an explicit finite-cube bound without computing the full spectrum or simulating rare solutions.",
+    "teaser": "Exact return counts and a polynomial certificate bound mean random-solving times for the standard Rubik’s Cube to a narrow interval, without computing the full spectrum.",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "description": "Exact return counts and a polynomial certificate bound mean random-solving times for the standard Rubik’s Cube to a narrow interval, without computing the full spectrum.",
+    "status_note": "Version 2.0 contains the revised proof and certified bounds. Accepted by Recreational Mathematics Magazine, as reported by the author on 4 December 2026. The linked file is the preprint."
+  },
+  {
+    "slug": "dali-swallowtail",
+    "group": "Mathematical modelling",
+    "kind": "Research preprint",
+    "title": "The Swallowtail in the Corner of Dalí's Canvas",
+    "version": "1.0",
+    "version_date": "2026-12-02",
+    "record": "https://zenodo.org/records/24746787",
+    "doi": "10.5281/zenodo.24746787",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Salvador Dalí",
+      "René Thom",
+      "swallowtail catastrophe",
+      "quartic discriminant",
+      "singularity theory",
+      "mathematics and art"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "The formulas in Dalí’s homage to René Thom lead to swallowtail geometry through collisions of stationary points. The essay distinguishes this geometry from a test based on stationary height.",
+    "description": "The formulas in Dalí’s homage to René Thom lead to swallowtail geometry through collisions of stationary points. The essay distinguishes this geometry from a test based on stationary height.",
+    "abstract": "In the lower left corner of Topological Abduction of Europe. Homage to René Thom, Salvador Dalí inscribed a quintic potential and its three-parameter unfolding. How does a reader get from those formulas to a swallowtail? A published mathematical account looks for a stationary point at height zero. Moving the zero of height exposes the difficulty with that construction and suggests asking where two stationary points meet. Two examples show that the height test can register a simple stationary point and can miss simultaneous collisions at two distinct heights. Planar sections of the controls then reveal a further distinction. A crossing that represents two real collisions continues along an algebraic curve into a region where only nonreal roots coincide. Returning to the canvas, we can distinguish the geometry encoded in the inscription from the depth suggested by the painted fissure."
+  },
+  {
+    "slug": "finite-quantum-beam-splitter",
+    "group": "Mathematical physics",
+    "kind": "Research preprint",
+    "title": "Entanglement across the weights of a finite quantum beam splitter",
+    "version": "1.0",
+    "version_date": "2026-12-02",
+    "record": "https://zenodo.org/records/24747570",
+    "doi": "10.5281/zenodo.24747570",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Quantum convolution",
+      "Finite quantum beam splitter",
+      "Bipartite entanglement",
+      "Rényi entropy",
+      "Single-copy entanglement",
+      "Periodized Gaussian",
+      "Lattice reduction"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.",
+    "description": "The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.",
+    "abstract": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension p. For each available weight ratio r, let N be the least value of a^2+b^2 among nonzero integer pairs satisfying a\\equiv rb\\pmod p. We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within 1.68 nats of \\log N. The error decreases exponentially in p/N when this ratio grows. At a fixed reduced rational weight a/b with ab\\ne0, consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals a^2+b^2-1 for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to p. Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights.",
+    "abstract_tex": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension \\(p\\). For each available weight ratio \\(r\\), let \\(N\\) be the least value of \\(a^2+b^2\\) among nonzero integer pairs satisfying \\(a\\equiv rb\\pmod p\\). We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within \\(1.68\\) nats of \\(\\log N\\). The error decreases exponentially in \\(p/N\\) when this ratio grows. At a fixed reduced rational weight \\(a/b\\) with \\(ab\\ne0\\), consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals \\(a^2+b^2-1\\) for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to \\(p\\). Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights."
+  },
+  {
+    "slug": "two-to-three-action-experiments",
+    "group": "Probability and information",
+    "kind": "Research preprint",
+    "title": "From two actions to three in the comparison of statistical experiments",
+    "version": "1.0",
+    "version_date": "2026-12-01",
+    "record": "https://zenodo.org/records/24724972",
+    "doi": "10.5281/zenodo.24724972",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Comparison of experiments",
+      "Restricted deficiency",
+      "Bayes value",
+      "Multiclass classification",
+      "Radon transform",
+      "ReLU approximation"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.",
+    "description": "Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.",
+    "abstract": "Suppose that, at a common prior, two finite statistical experiments give optimal expected payoffs within t of each other for every two-action decision problem with payoffs in [0,1]. We prove that the largest possible discrepancy for three actions has order t\\log^2(1/t) as t tends to zero. The upper bound holds at each common prior, with an absolute constant independent of the numbers of states and signals. Finite three-state experiments attain the lower order for the probability of guessing the state correctly under equal priors, even when the binary discrepancy is bounded at every prior. The upper bound reduces any three-action problem to two payoff differences. For the lower bound we construct posterior laws whose contributions cancel on affine hinges and accumulate on the correct-guess payoff. It also gives the sharp order \\log^2(1/\\delta) for the least coefficient variation of an infinite-width ReLU approximation to the planar pyramid at uniform error \\delta.",
+    "abstract_tex": "Suppose that, at a common prior, two finite statistical experiments give optimal expected payoffs within \\(t\\) of each other for every two-action decision problem with payoffs in \\([0,1]\\). We prove that the largest possible discrepancy for three actions has order \\(t\\log^2(1/t)\\) as \\(t\\) tends to zero. The upper bound holds at each common prior, with an absolute constant independent of the numbers of states and signals. Finite three-state experiments attain the lower order for the probability of guessing the state correctly under equal priors, even when the binary discrepancy is bounded at every prior. The upper bound reduces any three-action problem to two payoff differences. For the lower bound we construct posterior laws whose contributions cancel on affine hinges and accumulate on the correct-guess payoff. It also gives the sharp order \\(\\log^2(1/\\delta)\\) for the least coefficient variation of an infinite-width ReLU approximation to the planar pyramid at uniform error \\(\\delta\\)."
+  },
+  {
+    "slug": "local-crystal-order",
+    "title": "Local crystal order from small low-frequency scattering in dimensions 8 and 24",
+    "group": "Mathematical physics",
+    "kind": "Research preprint",
+    "version": "2.0",
+    "version_date": "2026-11-30",
+    "record": "https://zenodo.org/records/24694003",
+    "doi": "10.5281/zenodo.24694003",
+    "pdf": "paper.pdf",
+    "abstract": "How much local order can be inferred from weak low-frequency scattering? We consider stationary particle processes of intensity one with finite local second moments in dimensions d=8 and 24. Suppose the covariance spectral mass is at most \\delta in the open frequency ball up to the first reciprocal shell of the E_8 or Leech lattice. Put c_d=1/[16(d+2)]. With probability at least 1-O(\\delta^{c_d}), one isometric copy of the corresponding lattice matches all particles to all its sites in the same closed ball of radius \\delta^{-c_d}. The maximum displacement is O(\\delta^{d c_d}). On a shorter ball of radius comparable to \\log(1/\\delta)/\\log\\log(1/\\delta), complete matching holds with higher positional accuracy. The process may have coincident particles and diffuse scattering throughout the frequency ball. A spectral estimate bounds the density of particles with close neighbours. After thinning and rescaling, local packing repairs control the frequency of missing sites. Comparing lattice bases on overlapping windows then gives a single fit on the larger ball, which we transfer back to the original particles.",
+    "keywords": [
+      "Stealthy hyperuniformity",
+      "Quantitative crystallization",
+      "Stationary point processes",
+      "Diffraction",
+      "Sphere packing",
+      "E8 lattice",
+      "Leech lattice"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Small low-frequency scattering in dimensions 8 and 24 forces a complete match to E₈ or Leech lattice patches on balls whose radii grow as an inverse power of the scattering defect.",
+    "description": "Small low-frequency scattering in dimensions 8 and 24 forces a complete match to E₈ or Leech lattice patches on balls whose radii grow as an inverse power of the scattering defect.",
+    "abstract_tex": "How much local order can be inferred from weak low-frequency scattering? We consider stationary particle processes of intensity one with finite local second moments in dimensions \\(d=8\\) and \\(24\\). Suppose the covariance spectral mass is at most \\(\\delta\\) in the open frequency ball up to the first reciprocal shell of the \\(E_8\\) or Leech lattice. Put \\(c_d=1/[16(d+2)]\\). With probability at least \\(1-O(\\delta^{c_d})\\), one isometric copy of the corresponding lattice matches all particles to all its sites in the same closed ball of radius \\(\\delta^{-c_d}\\). The maximum displacement is \\(O(\\delta^{d c_d})\\). On a shorter ball of radius comparable to \\(\\log(1/\\delta)/\\log\\log(1/\\delta)\\), complete matching holds with higher positional accuracy. The process may have coincident particles and diffuse scattering throughout the frequency ball. A spectral estimate bounds the density of particles with close neighbours. After thinning and rescaling, local packing repairs control the frequency of missing sites. Comparing lattice bases on overlapping windows then gives a single fit on the larger ball, which we transfer back to the original particles.",
+    "related": [
+      {
+        "slug": "gaussian-core-crystal-order",
+        "title": "Local crystal order and planar vacancies in the low-temperature Gaussian core model",
+        "description": "The equilibrium companion treats Gaussian-core particles and planar vacancy events."
+      }
+    ],
+    "status_note": "Version 2.0 strengthens the local recovery theorem to complete matching on the stated larger observation balls. The earlier version remains in the Zenodo version history."
+  },
+  {
+    "slug": "prime-hitting-roll-times",
+    "group": "Algebra and number theory",
+    "kind": "Research preprint",
+    "title": "Gaussian fluctuations in the number of rolls needed to hit primes",
+    "version": "1.0",
+    "version_date": "2026-11-30",
+    "record": "https://zenodo.org/records/24693446",
+    "doi": "10.5281/zenodo.24693446",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Prime hitting times",
+      "Renewal processes",
+      "Central limit theorem",
+      "Primes in short intervals",
+      "Stopping times",
+      "Moment convergence"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Prime-hitting roll times have Gaussian fluctuations along a set of indices of density one. Gaussian convergence at every index is tied to a short-interval prime number theorem.",
+    "description": "Prime-hitting roll times have Gaussian fluctuations along a set of indices of density one. Gaussian convergence at every index is tied to a short-interval prime number theorem.",
+    "abstract": "Roll a die repeatedly and let L_k be the number of rolls until the running total has been prime k times. We approximate the distribution of L_k for every large k by a Gaussian distribution function evaluated at the exact prime count. For the fair six-sided die, on a single set of indices of density one, the variance of L_k is asymptotic to (5/7)k(\\log k)^2. Along the same indices, L_k, centered by its mean and divided by its standard deviation, converges to the standard normal in distribution and in every fixed moment. For each \\eta>0, at most O_\\eta(K^{3/5+\\eta}) indices in [K,2K] are excluded. The proof applies to every finite positive-integer die with support of greatest common divisor one and mean greater than one. For the deterministic centering and scale used here, ordinary Gaussian convergence along all indices is equivalent to the prime number theorem in intervals of length c\\sqrt{x\\log x} at every starting point, for each fixed c>0.",
+    "abstract_tex": "Roll a die repeatedly and let \\(L_k\\) be the number of rolls until the running total has been prime \\(k\\) times. We approximate the distribution of \\(L_k\\) for every large \\(k\\) by a Gaussian distribution function evaluated at the exact prime count. For the fair six-sided die, on a single set of indices of density one, the variance of \\(L_k\\) is asymptotic to \\((5/7)k(\\log k)^2\\). Along the same indices, \\(L_k\\), centered by its mean and divided by its standard deviation, converges to the standard normal in distribution and in every fixed moment. For each \\(\\eta>0\\), at most \\(O_\\eta(K^{3/5+\\eta})\\) indices in \\([K,2K]\\) are excluded. The proof applies to every finite positive-integer die with support of greatest common divisor one and mean greater than one. For the deterministic centering and scale used here, ordinary Gaussian convergence along all indices is equivalent to the prime number theorem in intervals of length \\(c\\sqrt{x\\log x}\\) at every starting point, for each fixed \\(c>0\\)."
+  },
+  {
+    "slug": "gaussian-core-crystal-order",
+    "group": "Mathematical physics",
+    "kind": "Research preprint",
+    "title": "Local crystal order and planar vacancies in the low-temperature Gaussian core model",
+    "version": "1.0",
+    "version_date": "2026-11-30",
+    "record": "https://zenodo.org/records/24694500",
+    "doi": "10.5281/zenodo.24694500",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Gaussian core model",
+      "Crystallization",
+      "Canonical ensemble",
+      "Triangular lattice",
+      "Point defects",
+      "Sphere packing"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Low-temperature Gaussian-core particles match triangular, E₈ or Leech lattice patches under the stated hypotheses. In the plane, the paper also bounds the cost and probability of specified vacancy events.",
+    "description": "Low-temperature Gaussian-core particles match triangular, E₈ or Leech lattice patches under the stated hypotheses. In the plane, the paper also bounds the cost and probability of specified vacancy events.",
+    "abstract": "We study freely moving particles at density one in compatible periodic boxes, interacting through a repulsive Gaussian pair potential. As the inverse temperature \\beta grows, the particles in a typical ball match all sites in the same ball of a single triangular, E_8, or Leech lattice in dimensions two, eight, or twenty-four, respectively. The probability bounds are uniform in the size of the box. In the plane, with q=(1+\\log\\beta)/\\beta, the ball has radius q^{-1/11}, the maximum displacement is O(q^{2/11}), and the failure probability is O(q^{1/11}). The proof controls Voronoi cells and bond lengths through the excess Gaussian energy. In the two higher dimensions we prove matching estimates for any stationary process of unit intensity with finite local second moments and small mean excess Gaussian energy, by verifying the hypotheses of an existing geometric theorem. We also study a planar vacancy observed by counting particles inside a fitted hexagonal contour. A wrong interior count forces a positive energy excess above the ground state, uniformly in the contour size. When the net compensation is observed in an enclosing disk with a fitted exterior annulus, the joint event has probability between two exponentials in \\beta over an explicit range of growing disks. For the smallest contour we obtain such bounds with unobserved compensation when \\alpha r^2\\ge1, where r is the triangular lattice spacing and the potential is e^{-\\alpha|x|^2}.",
+    "abstract_tex": "We study freely moving particles at density one in compatible periodic boxes, interacting through a repulsive Gaussian pair potential. As the inverse temperature \\(\\beta\\) grows, the particles in a typical ball match all sites in the same ball of a single triangular, \\(E_8\\), or Leech lattice in dimensions two, eight, or twenty-four, respectively. The probability bounds are uniform in the size of the box. In the plane, with \\(q=(1+\\log\\beta)/\\beta\\), the ball has radius \\(q^{-1/11}\\), the maximum displacement is \\(O(q^{2/11})\\), and the failure probability is \\(O(q^{1/11})\\). The proof controls Voronoi cells and bond lengths through the excess Gaussian energy. In the two higher dimensions we prove matching estimates for any stationary process of unit intensity with finite local second moments and small mean excess Gaussian energy, by verifying the hypotheses of an existing geometric theorem. We also study a planar vacancy observed by counting particles inside a fitted hexagonal contour. A wrong interior count forces a positive energy excess above the ground state, uniformly in the contour size. When the net compensation is observed in an enclosing disk with a fitted exterior annulus, the joint event has probability between two exponentials in \\(\\beta\\) over an explicit range of growing disks. For the smallest contour we obtain such bounds with unobserved compensation when \\(\\alpha r^2\\ge1\\), where \\(r\\) is the triangular lattice spacing and the potential is \\(e^{-\\alpha|x|^2}\\).",
+    "related": [
+      {
+        "slug": "local-crystal-order",
+        "title": "Local crystal order from small low-frequency scattering in dimensions 8 and 24",
+        "description": "The scattering paper proves geometric recovery from a spectral defect in dimensions 8 and 24."
+      }
+    ]
+  },
+  {
+    "slug": "incidence-graph-stability",
+    "group": "Graph theory and algorithms",
+    "kind": "Research preprint",
+    "title": "Quantitative stability for the vertex–edge incidence graphs of simplices, cubes and cross-polytopes",
+    "version": "1.0",
+    "version_date": "2026-11-29",
+    "record": "https://zenodo.org/records/24652889",
+    "doi": "10.5281/zenodo.24652889",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "graphons",
+      "homomorphism densities",
+      "weakly norming graphs",
+      "step forcing",
+      "cut norm",
+      "incidence graphs",
+      "Schatten norms"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Small losses in incidence-graph homomorphism densities control distances between kernels, with sharp global powers and stronger estimates under common-neighbour assumptions.",
+    "description": "Small losses in incidence-graph homomorphism densities control distances between kernels, with sharp global powers and stronger estimates under common-neighbour assumptions.",
+    "abstract": "How much can partition averaging change a graphon if it scarcely changes the density of a fixed test graph? We give explicit stability estimates when the test graph is the vertex–edge incidence graph of a simplex, a cube or a cross-polytope. For arbitrary nonnegative kernels, the midpoint deficit in homomorphism density controls the cut norm of their difference. The global power is the number of incidence edges. It remains optimal even for a fixed two-cell partition and a fixed positive mean edge density. Under a lower bound on the common-neighbor weight of almost every row pair, the deficit controls a Schatten norm with power six for simplices and eight for cubes. Both powers are sharp even at a fixed positive step graphon. For cross-polytopes the proof gives power eight, with optimality open in dimensions at least three. The estimates apply to arbitrary finite partitions and to normalized homomorphism counts in finite weighted graphs."
+  },
+  {
+    "slug": "finite-group-idempotence",
+    "title": "Uniform stability of approximately idempotent laws on finite groups",
+    "group": "Probability and entropy",
+    "kind": "Research preprint",
+    "version": "1.2",
+    "version_date": "2026-11-28",
+    "record": "https://zenodo.org/records/24625406",
+    "doi": "10.5281/zenodo.24625406",
+    "abstract": "Ben-Or, Coppersmith, Luby and Rubinfeld proved that a probability law on a finite group with small self-convolution defect lies close to the uniform law on a subgroup, uniformly in the group. Their proof implies that every coefficient C > 2 works for sufficiently small defect in the full ℓ¹ norm. We show that the coefficient 2 itself fails at every positive group-independent threshold, even for finite abelian groups. We also give an alternative proof of the upper bound. Zippin's small-projection theorem yields approximate stochastic factors for the convolution operator. Group translations induce an exact permutation action on the factor labels, from which we recover the subgroup cosets. A local estimate then gives the linear bound.",
+    "keywords": [
+      "Finite groups",
+      "Idempotent probability measures",
+      "Approximate idempotence",
+      "Convolution",
+      "Stability estimates",
+      "Stochastic matrices",
+      "Banach-space geometry",
+      "Subgroup reconstruction"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "teaser": "Corrected attribution: the earlier proof of Ben-Or and coauthors implies every coefficient above 2. This preprint gives an alternative proof and excludes coefficient 2 at arbitrarily small defects.",
+    "status_note": "Version 1.2 corrects the attribution omission in versions 1.0 and 1.1. The upper bound follows from estimates in the proof of Ben-Or, Coppersmith, Luby and Rubinfeld. The preprint retains an alternative proof and the endpoint example in Proposition 4.3."
+  },
+  {
+    "slug": "simplicial-sphere-reconstruction",
+    "group": "Graph theory and algorithms",
+    "kind": "Research preprint",
+    "title": "Polynomial-time reconstruction of simplicial spheres with shellable codimension-two costars",
+    "version": "1.0",
+    "version_date": "2026-11-28",
+    "record": "https://zenodo.org/records/24621915",
+    "doi": "10.5281/zenodo.24621915",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Simplicial spheres",
+      "facet-ridge graphs",
+      "shellability",
+      "subword complexes",
+      "polytope reconstruction",
+      "linear programming"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "A deterministic algorithm reconstructs a simplicial sphere from its facet-ridge graph in polynomial time under the stated shellability condition on codimension-two costars.",
+    "description": "A deterministic algorithm reconstructs a simplicial sphere from its facet-ridge graph in polynomial time under the stated shellability condition on codimension-two costars.",
+    "abstract": "The facet-ridge graph of a simplicial sphere records which facets share a ridge. We give a deterministic polynomial-time algorithm that recovers the vertices of every facet from this graph whenever the facets omitting each codimension-two face generate a shellable complex. The algorithm requires neither a shelling nor a geometric realization. For a prescribed codimension-two face, a shelling of its costar extends to a shelling of the sphere with the facets containing that face last. This shelling orients the graph so that every optimal fractional cycle packing recovers the cycle of facets around that face. A polynomial-size flow formulation computes all such cycles, which determine how the vertices of adjacent facets are identified. The resulting incidence description gives a polynomial-time face test for spherical subword complexes of finite Coxeter type. Without the costar hypothesis, the same linear program counts the codimension-two faces of any shellable simplicial sphere. Barnette's nonpolytopal 3-sphere and its iterated suspensions give examples beyond the polytopal case."
+  },
+  {
+    "slug": "proximal-approximation-rates",
+    "group": "Analysis and geometry",
+    "kind": "Research preprint",
+    "title": "Rates of proximal approximation for firmly nonexpansive maps",
+    "version": "1.0",
+    "version_date": "2026-11-27",
+    "record": "https://zenodo.org/records/24600714",
+    "doi": "10.5281/zenodo.24600714",
+    "pdf": "paper.pdf",
+    "keywords": [
+      "Proximal mapping",
+      "firm nonexpansiveness",
+      "convex interpolation",
+      "stability estimate",
+      "Poincaré operator"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Near symmetry of the derivative gives quantitative approximation by a proximal map, including a dimension-independent bound with exponent two-thirds.",
+    "description": "Near symmetry of the derivative gives quantitative approximation by a proximal map, including a dimension-independent bound with exponent two-thirds.",
+    "abstract": "We estimate the uniform distance on a ball of radius R from a firmly nonexpansive map T to the proximal map of a single convex function. We assume that T is continuously differentiable on a neighborhood of the concentric ball of radius \\sqrt{2}R, is firmly nonexpansive on that ball, and satisfies \\|DT-DT^*\\|\\le\\varepsilon there. In any real Hilbert space the distance is at most 3\\,2^{-2/3}R\\varepsilon^{2/3}. This excludes square-root sharpness even for families of increasing dimension. If 2T-I has Lipschitz constant at most k<1, the error is at most R\\varepsilon\\sqrt{2/(1-k)}, with optimal order in \\varepsilon for each fixed 0<k<1 in dimension at least two. In \\mathbb R^d an averaged radial potential gives an upper bound of order \\sqrt d\\, R\\varepsilon(1+\\log(1/\\varepsilon)) for small \\varepsilon. A planar rotation gives a lower bound of R\\varepsilon/2 for the worst-case error, determining its power exponent in each fixed dimension d\\ge2.",
+    "abstract_tex": "We estimate the uniform distance on a ball of radius \\(R\\) from a firmly nonexpansive map \\(T\\) to the proximal map of a single convex function. We assume that \\(T\\) is continuously differentiable on a neighborhood of the concentric ball of radius \\(\\sqrt{2}R\\), is firmly nonexpansive on that ball, and satisfies \\(\\|DT-DT^*\\|\\le\\varepsilon\\) there. In any real Hilbert space the distance is at most \\(3\\,2^{-2/3}R\\varepsilon^{2/3}\\). This excludes square-root sharpness even for families of increasing dimension. If \\(2T-I\\) has Lipschitz constant at most \\(k<1\\), the error is at most \\(R\\varepsilon\\sqrt{2/(1-k)}\\), with optimal order in \\(\\varepsilon\\) for each fixed \\(0<k<1\\) in dimension at least two. In \\(\\mathbb R^d\\) an averaged radial potential gives an upper bound of order \\(\\sqrt d\\, R\\varepsilon(1+\\log(1/\\varepsilon))\\) for small \\(\\varepsilon\\). A planar rotation gives a lower bound of \\(R\\varepsilon/2\\) for the worst-case error, determining its power exponent in each fixed dimension \\(d\\ge2\\).",
+    "related": [
+      {
+        "slug": "proximal-approximation-small-derivative-asymmetry",
+        "title": "Proximal approximation of firmly nonexpansive maps with small derivative asymmetry",
+        "description": "The earlier preprint addresses approximation under small derivative asymmetry."
+      }
+    ]
+  },
+  {
     "slug": "weighted-primitive-sets",
     "title": "Prime extremality and stability for weighted primitive sets",
     "group": "Algebra and number theory",
@@ -78,32 +469,6 @@
     "teaser": "A bounded integer solution of a finite convolution equation with a periodic right-hand side guarantees a fully periodic integer solution. Solvability is decidable in every finite dimension.",
     "description": "A bounded integer solution of a finite convolution equation with a periodic right-hand side guarantees a fully periodic integer solution. Solvability is decidable in every finite dimension.",
     "abstract_tex": "Let \\(f\\) be a finitely supported integer function on \\(\\mathbb{Z}^{d}\\) and \\(g\\) a fully periodic integer function. We prove that whenever \\(f*a=g\\) has a bounded integer solution, it has a fully periodic integer solution. Bounded integer solvability is decidable in every finite dimension. These results answer two questions of Greenfeld and Tao. More precisely, given a finite set containing the support of \\(f\\) and a scalar period of \\(g\\), one can compute a single finite torus on which solvability can be tested for all choices of the coefficients of \\(f\\) and the values of \\(g\\). The proof uses torsion cosets of the convolution symbol to describe the fractional parts of homogeneous corrections. On parallel lattice slices these residues form compact groups. A periodic choice of residues lifts to an integer solution with the prescribed right-hand side."
-  },
-  {
-    "slug": "local-crystal-order",
-    "title": "Local crystal order from small low-frequency scattering in dimensions 8 and 24",
-    "group": "Mathematical physics",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-11-21",
-    "record": "https://zenodo.org/records/24420224",
-    "doi": "10.5281/zenodo.24420224",
-    "pdf": "paper.pdf",
-    "abstract": "Cohen, Cohn and Viazovska identified the particle arrangements that suppress scattering over the widest possible frequency ball in dimensions 8 and 24. We prove a stability theorem that allows positive scattering throughout that ball. Suppose a stationary particle process of intensity one has finite local second moments and covariance spectral mass at most δ inside the open ball up to the first reciprocal shell of E₈ or the Leech lattice. With probability tending to one, every particle in an observation ball of radius comparable to log(1/δ)/log log(1/δ) can be matched to a distinct site of one isometric copy of the corresponding lattice inside the same ball. Each displacement is O_a(δ^a) for every fixed 0 < a < 1/12, and the fraction of vacant sites tends to zero. No minimum particle separation is assumed. The proof converts spectral mass into a bound on close pairs and applies the packing stability theorem of Böröczky, Radchenko and Ramos. For periodic configurations the hypothesis is a sum of squared density amplitudes of the kind minimized in collective-coordinate simulations.",
-    "keywords": [
-      "Stealthy hyperuniformity",
-      "Quantitative crystallization",
-      "Stationary point processes",
-      "Diffraction",
-      "Sphere packing",
-      "E8 lattice",
-      "Leech lattice"
-    ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "license_label": "CC BY 4.0",
-    "license_heading": "Record license",
-    "teaser": "In dimensions 8 and 24, small low-frequency scattering forces particle configurations close to a copy of the E₈ or Leech lattice on growing observation balls, under the stated stationary-process hypotheses.",
-    "description": "In dimensions 8 and 24, small low-frequency scattering forces particle configurations close to a copy of the E₈ or Leech lattice on growing observation balls, under the stated stationary-process hypotheses."
   },
   {
     "slug": "hamiltonian-paths-complete-joins",
@@ -210,31 +575,6 @@
     "status_note": "Zenodo lists CC BY 4.0; the deposited source README states CC BY-NC 4.0. Consult the linked record and source archive for their licence statements."
   },
   {
-    "slug": "fixed-alphabet-burnside-mixing",
-    "title": "The chi-square mixing order of fixed-alphabet Burnside chains",
-    "group": "Probability and algorithms",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-11-17",
-    "record": "https://zenodo.org/records/24323936",
-    "doi": "10.5281/zenodo.24323936",
-    "pdf": "paper.pdf",
-    "abstract": "We determine the order of the worst-start chi-square mixing time of the coordinate-permutation Burnside chain on words of length n over a fixed alphabet. For every fixed k ≥ 3, the upper bound is O(n/log n), matching the known lower order. More generally, for the twisted chain with fixed cycle-weight parameter θ > 0, chi-square distance tends to zero uniformly over all labeled starting words at time ⌈cn/log n⌉ whenever c > log k/(2θ). The proof uses the established representation by products of stochastic matrices with independent Dirichlet rows. A bound on the probability that two rows have small overlap gives polynomial decay of all moments of the Dobrushin coefficient. Inserting these estimates into the trace expansion yields a stationary-average bound that decays faster than every inverse polynomial. Coordinate symmetry then gives the uniform starting-state bound.",
-    "abstract_tex": "We determine the order of the worst-start chi-square mixing time of the coordinate-permutation Burnside chain on words of length \\(n\\) over a fixed alphabet. For every fixed \\(k\\ge 3\\), the upper bound is \\(O(n/\\log n)\\), matching the known lower order. More generally, for the twisted chain with fixed cycle-weight parameter \\(\\theta>0\\), chi-square distance tends to zero uniformly over all labeled starting words at time \\(\\lceil cn/\\log n\\rceil\\) whenever \\(c>\\log k/(2\\theta)\\). The proof uses the established representation by products of stochastic matrices with independent Dirichlet rows. A bound on the probability that two rows have small overlap gives polynomial decay of all moments of the Dobrushin coefficient. Inserting these estimates into the trace expansion yields a stationary-average bound that decays faster than every inverse polynomial. Coordinate symmetry then gives the uniform starting-state bound.",
-    "keywords": [
-      "Burnside process",
-      "chi-square mixing",
-      "cut-and-paste chain",
-      "Dirichlet distribution",
-      "Dobrushin coefficient"
-    ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "license_label": "CC BY 4.0",
-    "license_heading": "Record license",
-    "teaser": "The worst-start chi-square mixing time of the coordinate-permutation Burnside chain has order n/log n for every fixed alphabet of at least three letters.",
-    "description": "The worst-start chi-square mixing time of the coordinate-permutation Burnside chain has order n/log n for every fixed alphabet of at least three letters."
-  },
-  {
     "slug": "balanced-multislice-entropy",
     "title": "Exact entropy constants for balanced multislices",
     "group": "Probability and entropy",
@@ -282,7 +622,14 @@
     "license_label": "CC BY-NC 4.0 (PDF statement)",
     "status_note": "This copy is the archived preprint, version 1.0. The Zenodo catalogue metadata lists CC BY 4.0, while the PDF states CC BY-NC 4.0; consult the linked record and PDF for their licence statements.",
     "teaser": "A lower bound for sum-difference exponents removes a logarithmic loss in the dependence on relative rational complexity, for a fixed number of input slopes.",
-    "description": "A lower bound for sum-difference exponents removes a logarithmic loss in the dependence on relative rational complexity."
+    "description": "A lower bound for sum-difference exponents removes a logarithmic loss in the dependence on relative rational complexity.",
+    "related": [
+      {
+        "slug": "sharp-sum-difference-exponents",
+        "title": "The sharp rate for sum-difference exponents with boundedly many rational slopes",
+        "description": "The later standalone article includes this sharpness argument and proves the complementary bound for every fixed number of rational slopes."
+      }
+    ]
   },
   {
     "slug": "environmental-records-bell-measurements",
@@ -355,7 +702,14 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "teaser": "A dimension-independent bound approximates a firmly nonexpansive map by one convex proximal map when the derivative is nearly symmetric.",
     "description": "A dimension-independent bound approximates a firmly nonexpansive map by one convex proximal map when the derivative is nearly symmetric.",
-    "abstract_tex": "We study uniform approximation of a firmly nonexpansive map by the proximal map of a single convex function. Let \\(H\\) be a real Hilbert space, let \\(R>0\\), and suppose that \\(T\\) is continuously Fréchet differentiable on a neighbourhood of the closed ball \\(B_{\\sqrt{2}R}\\), firmly nonexpansive on that ball, and satisfies \\(\\sup_{B_{\\sqrt{2}R}}\\|DT-DT^*\\|\\le\\varepsilon\\). We prove that a finite continuous convex function \\(\\varphi\\) exists with \\(\\sup_{B_R}\\|T-\\operatorname{prox}_{\\varphi}\\|\\le R\\sqrt{2\\varepsilon}\\). The estimate is independent of dimension and requires no bound on derivatives of the skew part. The proof converts the differential defect into approximate convex interpolation inequalities, then applies an elementary form of established approximate-subdifferential integration. An affine proximal approximation gives the complementary bound \\(R/2\\). For a planar rotation perturbation with \\(0\\le\\varepsilon\\le1\\), the exact approximation error is \\(\\varepsilon R/2\\); thus this example does not establish optimality of the square-root rate."
+    "abstract_tex": "We study uniform approximation of a firmly nonexpansive map by the proximal map of a single convex function. Let \\(H\\) be a real Hilbert space, let \\(R>0\\), and suppose that \\(T\\) is continuously Fréchet differentiable on a neighbourhood of the closed ball \\(B_{\\sqrt{2}R}\\), firmly nonexpansive on that ball, and satisfies \\(\\sup_{B_{\\sqrt{2}R}}\\|DT-DT^*\\|\\le\\varepsilon\\). We prove that a finite continuous convex function \\(\\varphi\\) exists with \\(\\sup_{B_R}\\|T-\\operatorname{prox}_{\\varphi}\\|\\le R\\sqrt{2\\varepsilon}\\). The estimate is independent of dimension and requires no bound on derivatives of the skew part. The proof converts the differential defect into approximate convex interpolation inequalities, then applies an elementary form of established approximate-subdifferential integration. An affine proximal approximation gives the complementary bound \\(R/2\\). For a planar rotation perturbation with \\(0\\le\\varepsilon\\le1\\), the exact approximation error is \\(\\varepsilon R/2\\); thus this example does not establish optimality of the square-root rate.",
+    "related": [
+      {
+        "slug": "proximal-approximation-rates",
+        "title": "Rates of proximal approximation for firmly nonexpansive maps",
+        "description": "The later standalone article develops stronger quantitative rates in Hilbert space and fixed finite dimension."
+      }
+    ]
   },
   {
     "slug": "catalyst-rank-entanglement-concentration",
@@ -506,292 +860,6 @@
     "teaser": "Sharp bounds determine how much entropy survives an optimal edge deletion in roses and parallel-edge graphs. Longest edges give the optimal deletions, and equal edge lengths are exactly the metrics attaining the bounds."
   },
   {
-    "slug": "golden-thompson-qubit-chains",
-    "title": "A commutator estimate for the Golden–Thompson gap in qubit chains",
-    "group": "Mathematical physics",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-10-18",
-    "record": "https://zenodo.org/records/23451302",
-    "doi": "10.5281/zenodo.23451302",
-    "pdf": "paper.pdf",
-    "status_note": "A HAL deposit was awaiting moderation on 2 November 2026; a public HAL record has not yet been confirmed.",
-    "abstract": "For a finite qubit chain with bounded nearest-neighbor interactions, split the interaction sum into its odd and even bond layers A and B. We compare the logarithmic trace gap F(β) = log{τ(e^(βA)e^(βB))/τ(e^(β(A+B)))} with E = τ([A,B]*[A,B]), where τ is the normalized trace. If every bond has operator norm at most J, then β⁴E/48 ≤ F(β) ≤ β⁴E/16 for 0 ≤ βJ ≤ 1/16000. The constants and interval are independent of chain length and remain valid when local commutator contributions nearly cancel. The proof retains two occurrences of the full commutator in an ordered-cumulant expansion before applying local estimates. A spanning-tree bound and a matrix row-and-column estimate then control the full Taylor remainder relative to E. The result gives a one-step partition-function certificate and a converse on the stated high-temperature interval. An exactly solvable four-site example illustrates the role of cancellation.",
-    "keywords": [
-      "Golden–Thompson inequality",
-      "quantum spin chain",
-      "commutator",
-      "ordered cumulant"
-    ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "For a finite qubit chain with bounded nearest-neighbor interactions, split the interaction sum into its odd and even bond layers \\(A\\) and \\(B\\). We compare the logarithmic trace gap \\(F(\\beta)=\\log\\{\\tau(e^{\\beta A}e^{\\beta B})/\\tau(e^{\\beta(A+B)})\\}\\) with \\(\\mathcal{E}=\\tau([A,B]^*[A,B])\\), where \\(\\tau\\) is the normalized trace. If every bond has operator norm at most \\(J\\), then \\(\\beta^4\\mathcal{E}/48\\le F(\\beta)\\le\\beta^4\\mathcal{E}/16\\) for \\(0\\le\\beta J\\le 1/16000\\). The constants and interval are independent of chain length and remain valid when local commutator contributions nearly cancel. The proof retains two occurrences of the full commutator in an ordered-cumulant expansion before applying local estimates. A spanning-tree bound and a matrix row-and-column estimate then control the full Taylor remainder relative to \\(\\mathcal{E}\\). The result gives a one-step partition-function certificate and a converse on the stated high-temperature interval. An exactly solvable four-site example illustrates the role of cancellation.",
-    "teaser": "A two-sided estimate controls the Golden–Thompson gap in a qubit chain at high temperature. The bounds depend on the commutator of the two bond layers and hold uniformly in the chain length."
-  },
-  {
-    "slug": "brascamp-lieb-scaling",
-    "title": "Convergence and finite length of the Brascamp–Lieb scaling flow",
-    "group": "Analysis and geometry",
-    "kind": "Research preprint",
-    "version": "1.2",
-    "version_date": "2026-10-28",
-    "record": "https://zenodo.org/records/23744134",
-    "doi": "10.5281/zenodo.23744134",
-    "abstract": "We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order k^(-1/2), clarifying the scope of the complete-iteration conclusion.",
-    "keywords": [
-      "Brascamp–Lieb",
-      "scaling flow",
-      "alternating projections",
-      "convergence"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order \\(k^{-1/2}\\), clarifying the scope of the complete-iteration conclusion."
-  },
-  {
-    "slug": "spectral-rounding-orthogonal-synchronization",
-    "title": "A dimension-independent spectral rounding bound for orthogonal synchronization",
-    "group": "Matrices and spectral methods",
-    "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-16",
-    "record": "https://zenodo.org/records/23415962",
-    "doi": "10.5281/zenodo.23415962",
-    "abstract": "Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in O(r), let γ be the normalized scalar Laplacian gap and let Λᵣ be the sum of the lowest r normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration ν(Q) ≤ (3 + 12/γ)Λᵣ/r. The coefficient is independent of r and depends on the graph only through γ. The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed.",
-    "keywords": [
-      "orthogonal synchronization",
-      "connection Laplacian",
-      "spectral rounding"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in \\(\\mathrm{O}(r)\\), let \\(\\gamma\\) be the normalized scalar Laplacian gap and let \\(\\Lambda_r\\) be the sum of the lowest \\(r\\) normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration \\(\\nu(Q)\\le(3+12/\\gamma)\\Lambda_r/r\\). The coefficient is independent of \\(r\\) and depends on the graph only through \\(\\gamma\\). The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed."
-  },
-  {
-    "slug": "cyclovariety-mahler-measures",
-    "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures",
-    "group": "Algebra and number theory",
-    "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-28",
-    "record": "https://zenodo.org/records/23744322",
-    "doi": "10.5281/zenodo.23744322",
-    "abstract": "Let Cₖ be the cyclovariety associated with all k-th roots of unity in the construction of Cornelissen, Hokken and Ringeling. We prove, for every integer k ≥ 2, m(Cₖ) ≥ (1/6) log k − 1/4 + 1/(3k) − 1/(12k²). Together with the known upper bound, this gives m(Cₖ) ≍ log k uniformly in k, and proves their Conjecture 9.2.1 for every odd integer n > 1. The proof combines Jensen’s formula, an elementary count of balanced quadruples of roots of unity, and the classical second-moment tail inequality. Only the second and fourth moments of the associated Laurent polynomial are needed; no independence among its monomials is assumed.",
-    "keywords": [
-      "Mahler measure",
-      "cyclovariety",
-      "roots of unity"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Let \\(C_k\\) be the cyclovariety associated with all \\(k\\)-th roots of unity in the construction of Cornelissen, Hokken and Ringeling. We prove, for every integer \\(k\\ge2\\), \\[m(C_k)\\ge\\frac{1}{6}\\log k-\\frac{1}{4}+\\frac{1}{3k}-\\frac{1}{12k^2}.\\] Together with the known upper bound, this gives \\(m(C_k)\\asymp\\log k\\) uniformly in \\(k\\), and proves their Conjecture 9.2.1 for every odd integer \\(n>1\\). The proof combines Jensen’s formula, an elementary count of balanced quadruples of roots of unity, and the classical second-moment tail inequality. Only the second and fourth moments of the associated Laurent polynomial are needed; no independence among its monomials is assumed.",
-    "teaser": "A uniform logarithmic lower bound for the Mahler measure of cyclovarieties proves the odd-integer case of Cornelissen, Hokken and Ringeling’s conjecture."
-  },
-  {
-    "slug": "finite-group-idempotence",
-    "title": "Uniform stability of approximately idempotent laws on finite groups",
-    "group": "Probability and entropy",
-    "kind": "Research preprint",
-    "version": "1.2",
-    "version_date": "2026-11-28",
-    "record": "https://zenodo.org/records/24625406",
-    "doi": "10.5281/zenodo.24625406",
-    "abstract": "Ben-Or, Coppersmith, Luby and Rubinfeld proved that a probability law on a finite group with small self-convolution defect lies close to the uniform law on a subgroup, uniformly in the group. Their proof implies that every coefficient C > 2 works for sufficiently small defect in the full ℓ¹ norm. We show that the coefficient 2 itself fails at every positive group-independent threshold, even for finite abelian groups. We also give an alternative proof of the upper bound. Zippin's small-projection theorem yields approximate stochastic factors for the convolution operator. Group translations induce an exact permutation action on the factor labels, from which we recover the subgroup cosets. A local estimate then gives the linear bound.",
-    "keywords": [
-      "Finite groups",
-      "Idempotent probability measures",
-      "Approximate idempotence",
-      "Convolution",
-      "Stability estimates",
-      "Stochastic matrices",
-      "Banach-space geometry",
-      "Subgroup reconstruction"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "teaser": "Corrected attribution: the earlier proof of Ben-Or and coauthors implies every coefficient above 2. This preprint gives an alternative proof and excludes coefficient 2 at arbitrarily small defects.",
-    "status_note": "Version 1.2 corrects the attribution omission in versions 1.0 and 1.1. The upper bound follows from estimates in the proof of Ben-Or, Coppersmith, Luby and Rubinfeld. The preprint retains an alternative proof and the endpoint example in Proposition 4.3."
-  },
-  {
-    "slug": "systematic-gibbs-scans",
-    "title": "A local-degree entropy bound for systematic Gibbs scans",
-    "group": "Probability and entropy",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-10-11",
-    "record": "https://zenodo.org/records/23299484",
-    "doi": "10.5281/zenodo.23299484",
-    "abstract": "Let P₁, …, Pₙ be the single-site heat-bath operators of a finite probability law. Suppose that Entµ(g²) ≤ L Σᵢ ‖(I − Pᵢ)g‖²₂ and that each update fails to commute with at most Δ others. We prove that every ordered sweep contracts entropy by a factor at most LΔ²/(1 + LΔ²). Approximate tensorization with constant C and a lower bound b on positive full one-site conditional probabilities gives L = C[2 + 2 log(1/b)]. The estimate permits constrained support and prescribed orders that vary between sweeps. Only full one-site conditional probabilities are bounded below; no lower bound under arbitrary partial conditioning is required. The proof follows square roots of the evolving densities, bounds their terminal local residuals using commutation, and charges their squared movement to entropy loss. Applied to the established fully frustrated hypercube Ising model with n = 2d sites and fixed inverse temperature 0 < a < 1/2, the estimate gives Oₐ(d^(5/2) log(n/ε)) complete sweeps from every starting state, uniformly over prescribed update orders. We compare this conclusion with consequences of earlier proofs and with the faster bound available for a chosen checkerboard order.",
-    "keywords": [
-      "systematic scan",
-      "Gibbs sampling",
-      "entropy contraction"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Let \\(P_1,\\ldots,P_n\\) be the single-site heat-bath operators of a finite probability law. Suppose that \\(\\operatorname{Ent}_{\\mu}(g^2)\\le L\\sum_i\\lVert(I-P_i)g\\rVert_2^2\\) and that each update fails to commute with at most \\(\\Delta\\) others. We prove that every ordered sweep contracts entropy by a factor at most \\(L\\Delta^2/(1+L\\Delta^2)\\). Approximate tensorization with constant \\(C\\) and a lower bound \\(b\\) on positive full one-site conditional probabilities gives \\(L=C[2+2\\log(1/b)]\\). The estimate permits constrained support and prescribed orders that vary between sweeps. Only full one-site conditional probabilities are bounded below; no lower bound under arbitrary partial conditioning is required. The proof follows square roots of the evolving densities, bounds their terminal local residuals using commutation, and charges their squared movement to entropy loss. Applied to the established fully frustrated hypercube Ising model with \\(n=2^d\\) sites and fixed inverse temperature \\(0<a<1/2\\), the estimate gives \\(O_a(d^{5/2}\\log(n/\\varepsilon))\\) complete sweeps from every starting state, uniformly over prescribed update orders. We compare this conclusion with consequences of earlier proofs and with the faster bound available for a chosen checkerboard order.",
-    "teaser": "The paper bounds how much entropy a full Gibbs sweep can retain, using a functional inequality and the number of updates that fail to commute. The bound holds for every prescribed order."
-  },
-  {
-    "slug": "dual-total-correlation-box-bound",
-    "title": "A dimension-independent box bound from dual total correlation",
-    "group": "Probability and entropy",
-    "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-29",
-    "record": "https://zenodo.org/records/23771577",
-    "abstract": "Let S be a finite nonempty set in a product of d coordinate spaces, and let Uₛ be its uniform law. We prove that some nonempty Cartesian box B satisfies |S △ B| ≤ 10 DTC(Uₛ)|S|, where dual total correlation is computed using natural logarithms. The constant does not depend on the dimension or on the coordinate alphabets. The proof follows actual coordinate slices: their average disagreement is bounded linearly by mutual information, while an exact entropy identity retains the deficit available within each slice. Selecting one slice with both costs controlled makes the induction close with the same constant. The resulting Loomis–Whitney stability estimate has coefficient 20(d − 1) under the usual normalized near-equality assumption. A two-point example shows that linear dependence on d is necessary in that normalization. The constants are not claimed sharp.",
-    "keywords": [
-      "dual total correlation",
-      "Loomis–Whitney inequality",
-      "Cartesian boxes"
-    ],
-    "doi": "10.5281/zenodo.23771577",
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Let \\(S\\) be a finite nonempty set in a product of \\(d\\) coordinate spaces, and let \\(\\mathrm{U}_S\\) be its uniform law. We prove that some nonempty Cartesian box \\(B\\) satisfies \\[|S\\triangle B|\\le 10\\operatorname{DTC}(\\mathrm{U}_S)|S|,\\] where dual total correlation is computed using natural logarithms. The constant does not depend on the dimension or on the coordinate alphabets. The proof follows actual coordinate slices: their average disagreement is bounded linearly by mutual information, while an exact entropy identity retains the deficit available within each slice. Selecting one slice with both costs controlled makes the induction close with the same constant. The resulting Loomis–Whitney stability estimate has coefficient \\(20(d-1)\\) under the usual normalized near-equality assumption. A two-point example shows that linear dependence on \\(d\\) is necessary in that normalization. The constants are not claimed sharp.",
-    "teaser": "Dual total correlation controls how far a finite set is from a Cartesian box. The bound has a constant independent of the dimension and the coordinate alphabets."
-  },
-  {
-    "slug": "bottcher-wenzel-stability",
-    "title": "Dimension-independent stability of the real Böttcher–Wenzel inequality",
-    "group": "Matrices and spectral methods",
-    "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-20",
-    "record": "https://zenodo.org/records/23495116",
-    "doi": "10.5281/zenodo.23495116",
-    "abstract": "The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is 2 − δ lies within C√δ of such an equality pair, where C is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent 1/2 is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order δ. The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential.",
-    "keywords": [
-      "matrix commutator",
-      "Frobenius norm",
-      "stability"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is \\(2-\\delta\\) lies within \\(C\\sqrt{\\delta}\\) of such an equality pair, where \\(C\\) is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent \\(1/2\\) is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order \\(\\delta\\). The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential."
-  },
-  {
-    "slug": "rubiks-cube-return-moments",
-    "title": "Local return moments and certified random-solving times for Rubik's Cube",
-    "group": "Probability and entropy",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-10-04",
-    "record": "https://zenodo.org/records/23137526",
-    "doi": "10.5281/zenodo.23137526",
-    "abstract": "Consider the random walk on the standard 3 × 3 × 3 Rubik’s Cube that independently chooses one of the eighteen face turns with equal probability. Let N denote the number of legal configurations and let Tₑ be the first hitting time of the solved configuration, including time zero. We give the certified bounds 1.0728316 < EπTₑ/N < 1.0729459. The same outward-rounded interval holds for EₓTₑ/N for every configuration whose face-turn distance from solved is at least thirteen. The proof combines the established Green-function hitting-time identity with a degree-six polynomial resolvent certificate, exact return-word counts through length twelve, and a symmetry-averaged diameter estimate giving a spectral gap of at least 1/600. The return counts were previously published in OEIS A061713 and are reproduced here by two independently implemented enumerations; all final inequalities use rational arithmetic. The certificate uses the classical matrix-moment framework to obtain an explicit finite-cube bound without computing the full spectrum or simulating rare solutions.",
-    "keywords": [
-      "Rubik’s Cube",
-      "random walk",
-      "hitting time",
-      "spectral moments"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Consider the random walk on the standard \\(3\\times3\\times3\\) Rubik’s Cube that independently chooses one of the eighteen face turns with equal probability. Let \\(N\\) denote the number of legal configurations and let \\(T_e\\) be the first hitting time of the solved configuration, including time zero. We give the certified bounds \\[1.0728316<\\frac{\\mathbb{E}_{\\pi}T_e}{N}<1.0729459.\\] The same outward-rounded interval holds for \\(\\mathbb{E}_xT_e/N\\) for every configuration whose face-turn distance from solved is at least thirteen. The proof combines the established Green-function hitting-time identity with a degree-six polynomial resolvent certificate, exact return-word counts through length twelve, and a symmetry-averaged diameter estimate giving a spectral gap of at least \\(1/600\\). The return counts were previously published in OEIS A061713 and are reproduced here by two independently implemented enumerations; all final inequalities use rational arithmetic. The certificate uses the classical matrix-moment framework to obtain an explicit finite-cube bound without computing the full spectrum or simulating rare solutions.",
-    "teaser": "The paper certifies a narrow interval for the mean time for random face turns to solve a Rubik’s Cube from a uniformly chosen configuration. The proof uses exact return counts and a polynomial certificate."
-  },
-  {
-    "slug": "partial-gaussian-splitting",
-    "title": "Partial Gaussian splitting in quadratic Wasserstein distance",
-    "group": "Analysis and geometry",
-    "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-30",
-    "record": "https://zenodo.org/records/23807328",
-    "abstract": "Let µ = e^(−V) dx be a smooth probability measure on ℝⁿ with ∇²V ⪰ Iₙ. For 1 ≤ k ≤ n, suppose that u₁, …, uₖ are centered, variance-one Sobolev functions whose k gradients are orthogonal in L²(µ), and let D = Σᵢ(∫|∇uᵢ|² dµ − 1). We prove that there is a k-dimensional subspace E for which the squared quadratic Wasserstein distance from µ to the product of a standard Gaussian on E, translated by the projected mean, and the actual marginal of µ on E⊥ is at most 15D. The estimate has no ambient-dimension factor and requires no smallness assumption on D. The proof combines the Caffarelli contraction and Gaussian near-affinity estimates with a simultaneous selection of k directions and an explicit coupling that preserves the complementary marginal.",
-    "keywords": [
-      "uniform log-concavity",
-      "Poincaré inequality",
-      "Gaussian splitting",
-      "optimal transport"
-    ],
-    "doi": "10.5281/zenodo.23807328",
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Let \\(\\mu=e^{-V}\\,dx\\) be a smooth probability measure on \\(\\mathbb{R}^n\\) with \\(\\nabla^2V\\succeq I_n\\). For \\(1\\le k\\le n\\), suppose that \\(u_1,\\ldots,u_k\\) are centered, variance-one Sobolev functions whose \\(k\\) gradients are orthogonal in \\(L^2(\\mu)\\), and let \\[D=\\sum_{i=1}^k\\left(\\int|\\nabla u_i|^2\\,d\\mu-1\\right).\\] We prove that there is a \\(k\\)-dimensional subspace \\(E\\) for which the squared quadratic Wasserstein distance from \\(\\mu\\) to the product of a standard Gaussian on \\(E\\), translated by the projected mean, and the actual marginal of \\(\\mu\\) on \\(E^\\perp\\) is at most \\(15D\\). The estimate has no ambient-dimension factor and requires no smallness assumption on \\(D\\). The proof combines the Caffarelli contraction and Gaussian near-affinity estimates with a simultaneous selection of \\(k\\) directions and an explicit coupling that preserves the complementary marginal.",
-    "teaser": "Nearly extremal directions for the Poincaré inequality yield an approximate Gaussian factor in quadratic Wasserstein distance. The estimate has no ambient-dimension factor."
-  },
-  {
-    "slug": "hidden-star-networks",
-    "title": "Recovery of shared-cubic hidden-star networks from two differential boundary responses",
-    "group": "Analysis and geometry",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-10-19",
-    "record": "https://zenodo.org/records/23479394",
-    "doi": "10.5281/zenodo.23479394",
-    "abstract": "Consider a network with labelled boundary terminals and unobserved interior vertices, each connected to every terminal, with no other edges in the network. On an edge incident to interior vertex c, the current law is a_ci(v + λ_c v³), where a_ci > 0 and the positive ratio λ_c is shared by all edges at that vertex. For two or more interior vertices, the differential boundary response at zero has a continuous ambiguity in the conductances. We prove that the response at zero together with the differential response at one nonzero, single-terminal bias determines all conductances and cubic ratios up to permutation of the interior vertices. The sufficient conditions are full column rank of two boundary-profile matrices and distinct component ratios in a matrix pencil. For a fixed nonzero bias, these conditions hold on an open dense set of full measure when each profile block has at least as many terminals as interior vertices. The proof combines differential-conductance reduction and established simultaneous diagonalization with an explicit recovery of physical scales. A two-center, five-terminal example illustrates every stage of the inverse. The result concerns exact differential data and the stated cubic network class; it makes no uniform stability or optimal terminal-count claim.",
-    "keywords": [
-      "inverse problems",
-      "nonlinear electrical networks",
-      "identifiability"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Consider a network with labelled boundary terminals and unobserved interior vertices, each connected to every terminal, with no other edges in the network. On an edge incident to interior vertex \\(c\\), the current law is \\(a_{ci}(v+\\lambda_c v^3)\\), where \\(a_{ci}>0\\) and the positive ratio \\(\\lambda_c\\) is shared by all edges at that vertex. For two or more interior vertices, the differential boundary response at zero has a continuous ambiguity in the conductances. We prove that the response at zero together with the differential response at one nonzero, single-terminal bias determines all conductances and cubic ratios up to permutation of the interior vertices. The sufficient conditions are full column rank of two boundary-profile matrices and distinct component ratios in a matrix pencil. For a fixed nonzero bias, these conditions hold on an open dense set of full measure when each profile block has at least as many terminals as interior vertices. The proof combines differential-conductance reduction and established simultaneous diagonalization with an explicit recovery of physical scales. A two-center, five-terminal example illustrates every stage of the inverse. The result concerns exact differential data and the stated cubic network class; it makes no uniform stability or optimal terminal-count claim.",
-    "teaser": "For a cubic network with hidden star centers, differential boundary responses at zero and one nonzero bias determine the conductances and cubic ratios under stated conditions."
-  },
-  {
-    "slug": "arboreal-height-cubic-squares",
-    "title": "Arboreal height of integer-interlaced cubic squares",
-    "group": "Algebra and number theory",
-    "kind": "Research preprint",
-    "version": "1.1",
-    "version_date": "2026-10-29",
-    "record": "https://zenodo.org/records/23779412",
-    "doi": "10.5281/zenodo.23779412",
-    "abstract": "The arboreal height of a totally real algebraic integer is the least height of a finite rooted tree having it as an adjacency eigenvalue. Let α = λ² be a totally positive algebraic integer of degree three, and suppose that each open gap between consecutive conjugates of α contains an integer. We prove that λ has arboreal height at most three. Together with Schaeffer’s height-two criterion, this gives exact height two when the minimal polynomial of α has a root modulo two, and exact height three otherwise. The proof uses interpolation to express additive inverses as finite nonnegative integer combinations of star resolvents. Salez’s affine identity supplies inverses at the next branching level, where a cubic polynomial identity completes the construction. All intermediate branches are invertible at the prescribed eigenvalue. A dilation corollary determines the height of every sufficiently large integer multiple of a square root of an arbitrary totally positive cubic algebraic integer.",
-    "keywords": [
-      "tree eigenvalues",
-      "arboreal height",
-      "algebraic integers"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "The arboreal height of a totally real algebraic integer is the least height of a finite rooted tree having it as an adjacency eigenvalue. Let \\(\\alpha=\\lambda^2\\) be a totally positive algebraic integer of degree three, and suppose that each open gap between consecutive conjugates of \\(\\alpha\\) contains an integer. We prove that \\(\\lambda\\) has arboreal height at most three. Together with Schaeffer’s height-two criterion, this gives exact height two when the minimal polynomial of \\(\\alpha\\) has a root modulo two, and exact height three otherwise. The proof uses interpolation to express additive inverses as finite nonnegative integer combinations of star resolvents. Salez’s affine identity supplies inverses at the next branching level, where a cubic polynomial identity completes the construction. All intermediate branches are invertible at the prescribed eigenvalue. A dilation corollary determines the height of every sufficiently large integer multiple of a square root of an arbitrary totally positive cubic algebraic integer.",
-    "teaser": "For totally positive cubic algebraic integers with an integer in each conjugate gap, the paper determines the arboreal height of their square roots."
-  },
-  {
-    "slug": "integer-necklace-ring",
-    "title": "Arithmetic profiles and the prime spectrum of the integer necklace ring",
-    "group": "Algebra and number theory",
-    "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-10-26",
-    "record": "https://zenodo.org/records/23674728",
-    "doi": "10.5281/zenodo.23674728",
-    "abstract": "Let R = Nr(ℤ) be the integer necklace ring and let B = ∏ₙ≥1 ℤ be its ghost product. We study ideal radicals and the ordinary prime spectrum through this embedding. For every ideal I ⊆ R, we prove (IB ∩ R)² ⊆ I. It follows that radicals contract and every prime of R lifts to B. We characterize the coordinatewise gcd profiles of finite ghost families by truncated valuation conditions and show that two ghosts realize every such profile. Consequently every finitely generated ideal of R has arithmetical rank at most two. The profiles give an arithmetic presentation of the lattice of quasicompact Zariski opens and of the spectrum, including specialization and the patch topology. A least compatible multiple construction gives infinitary divisibility criteria for equality and containment of ambient prime contractions. We also classify the primes closed in the necklace coordinate topology and describe all ambient primes above each of them. The resulting account distinguishes the full ordinary spectrum from its coordinate-topology-closed part and relates both to the known positive-characteristic and p-adic constructions.",
-    "keywords": [
-      "necklace ring",
-      "big Witt vectors",
-      "prime spectrum",
-      "ideal contraction"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Let \\(R=\\operatorname{Nr}(\\mathbb{Z})\\) be the integer necklace ring and let \\(B=\\prod_{n\\ge1}\\mathbb{Z}\\) be its ghost product. We study ideal radicals and the ordinary prime spectrum through this embedding. For every ideal \\(I\\subseteq R\\), we prove \\((IB\\cap R)^2\\subseteq I\\). It follows that radicals contract and every prime of \\(R\\) lifts to \\(B\\). We characterize the coordinatewise gcd profiles of finite ghost families by truncated valuation conditions and show that two ghosts realize every such profile. Consequently every finitely generated ideal of \\(R\\) has arithmetical rank at most two. The profiles give an arithmetic presentation of the lattice of quasicompact Zariski opens and of the spectrum, including specialization and the patch topology. A least compatible multiple construction gives infinitary divisibility criteria for equality and containment of ambient prime contractions. We also classify the primes closed in the necklace coordinate topology and describe all ambient primes above each of them. The resulting account distinguishes the full ordinary spectrum from its coordinate-topology-closed part and relates both to the known positive-characteristic and \\(p\\)-adic constructions.",
-    "teaser": "The ghost embedding of the integer necklace ring gives a way to recover ideal radicals and describe the prime spectrum. Every finitely generated ideal has arithmetical rank at most two."
-  },
-  {
-    "slug": "cyclovariety-mahler-exposition",
-    "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures: Expanded mathematical exposition",
-    "group": "Algebra and number theory",
-    "kind": "Explanatory companion",
-    "version_date": "2026-10-10",
-    "record": "https://zenodo.org/records/23284431",
-    "doi": "10.5281/zenodo.23284431",
-    "abstract": "For the cyclovarieties Cₖ of Cornelissen, Hokken and Ringeling, we prove m(Cₖ) ≥ (1/6) log k − 1/4 + 1/(3k) − 1/(12k²) for k ≥ 2. Together with the known upper bound, this gives uniform logarithmic growth and proves their Conjecture 9.2.1 for every odd integer n > 1. This exposition develops the proof from its algebraic, analytic and probabilistic ingredients. We explain how cyclotomic coordinates preserve additive relations, derive the extra-variable Jensen identity with its integrability justification, count the second and fourth moments exactly, and obtain both a uniform comparison and the explicit lower bound. The monomials may be dependent. Figures illustrate the exact constructions and estimates; no numerical experiment is used as evidence for the theorem.",
-    "keywords": [
-      "Mahler measure",
-      "expanded exposition"
-    ],
-    "pdf": "paper.pdf",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "For the cyclovarieties \\(C_k\\) of Cornelissen, Hokken and Ringeling, we prove \\[m(C_k)\\ge\\frac{1}{6}\\log k-\\frac{1}{4}+\\frac{1}{3k}-\\frac{1}{12k^2}\\qquad(k\\ge2).\\] Together with the known upper bound, this gives uniform logarithmic growth and proves their Conjecture 9.2.1 for every odd integer \\(n>1\\). This exposition develops the proof from its algebraic, analytic and probabilistic ingredients. We explain how cyclotomic coordinates preserve additive relations, derive the extra-variable Jensen identity with its integrability justification, count the second and fourth moments exactly, and obtain both a uniform comparison and the explicit lower bound. The monomials may be dependent. Figures illustrate the exact constructions and estimates; no numerical experiment is used as evidence for the theorem.",
-    "teaser": "An expanded account of the cyclovariety Mahler measure bound, with worked examples and figures explaining the cyclotomic coordinates, Jensen identity, and moment count."
-  },
-  {
     "slug": "smooth-integer-sampling",
     "title": "Near-uniform sampling of factored smooth integers in expected polynomial time",
     "group": "Algebra and number theory",
@@ -836,6 +904,128 @@
     "teaser": "Explicit rational projectors show that the cost of a positive rank-one factorization can exceed the entrywise matrix norm by a growing factor."
   },
   {
+    "slug": "partial-gaussian-splitting",
+    "title": "Partial Gaussian splitting in quadratic Wasserstein distance",
+    "group": "Analysis and geometry",
+    "kind": "Research preprint",
+    "version": "1.1",
+    "version_date": "2026-10-30",
+    "record": "https://zenodo.org/records/23807328",
+    "abstract": "Let µ = e^(−V) dx be a smooth probability measure on ℝⁿ with ∇²V ⪰ Iₙ. For 1 ≤ k ≤ n, suppose that u₁, …, uₖ are centered, variance-one Sobolev functions whose k gradients are orthogonal in L²(µ), and let D = Σᵢ(∫|∇uᵢ|² dµ − 1). We prove that there is a k-dimensional subspace E for which the squared quadratic Wasserstein distance from µ to the product of a standard Gaussian on E, translated by the projected mean, and the actual marginal of µ on E⊥ is at most 15D. The estimate has no ambient-dimension factor and requires no smallness assumption on D. The proof combines the Caffarelli contraction and Gaussian near-affinity estimates with a simultaneous selection of k directions and an explicit coupling that preserves the complementary marginal.",
+    "keywords": [
+      "uniform log-concavity",
+      "Poincaré inequality",
+      "Gaussian splitting",
+      "optimal transport"
+    ],
+    "doi": "10.5281/zenodo.23807328",
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Let \\(\\mu=e^{-V}\\,dx\\) be a smooth probability measure on \\(\\mathbb{R}^n\\) with \\(\\nabla^2V\\succeq I_n\\). For \\(1\\le k\\le n\\), suppose that \\(u_1,\\ldots,u_k\\) are centered, variance-one Sobolev functions whose \\(k\\) gradients are orthogonal in \\(L^2(\\mu)\\), and let \\[D=\\sum_{i=1}^k\\left(\\int|\\nabla u_i|^2\\,d\\mu-1\\right).\\] We prove that there is a \\(k\\)-dimensional subspace \\(E\\) for which the squared quadratic Wasserstein distance from \\(\\mu\\) to the product of a standard Gaussian on \\(E\\), translated by the projected mean, and the actual marginal of \\(\\mu\\) on \\(E^\\perp\\) is at most \\(15D\\). The estimate has no ambient-dimension factor and requires no smallness assumption on \\(D\\). The proof combines the Caffarelli contraction and Gaussian near-affinity estimates with a simultaneous selection of \\(k\\) directions and an explicit coupling that preserves the complementary marginal.",
+    "teaser": "Nearly extremal directions for the Poincaré inequality yield an approximate Gaussian factor in quadratic Wasserstein distance. The estimate has no ambient-dimension factor."
+  },
+  {
+    "slug": "dual-total-correlation-box-bound",
+    "title": "A dimension-independent box bound from dual total correlation",
+    "group": "Probability and entropy",
+    "kind": "Research preprint",
+    "version": "1.1",
+    "version_date": "2026-10-29",
+    "record": "https://zenodo.org/records/23771577",
+    "abstract": "Let S be a finite nonempty set in a product of d coordinate spaces, and let Uₛ be its uniform law. We prove that some nonempty Cartesian box B satisfies |S △ B| ≤ 10 DTC(Uₛ)|S|, where dual total correlation is computed using natural logarithms. The constant does not depend on the dimension or on the coordinate alphabets. The proof follows actual coordinate slices: their average disagreement is bounded linearly by mutual information, while an exact entropy identity retains the deficit available within each slice. Selecting one slice with both costs controlled makes the induction close with the same constant. The resulting Loomis–Whitney stability estimate has coefficient 20(d − 1) under the usual normalized near-equality assumption. A two-point example shows that linear dependence on d is necessary in that normalization. The constants are not claimed sharp.",
+    "keywords": [
+      "dual total correlation",
+      "Loomis–Whitney inequality",
+      "Cartesian boxes"
+    ],
+    "doi": "10.5281/zenodo.23771577",
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Let \\(S\\) be a finite nonempty set in a product of \\(d\\) coordinate spaces, and let \\(\\mathrm{U}_S\\) be its uniform law. We prove that some nonempty Cartesian box \\(B\\) satisfies \\[|S\\triangle B|\\le 10\\operatorname{DTC}(\\mathrm{U}_S)|S|,\\] where dual total correlation is computed using natural logarithms. The constant does not depend on the dimension or on the coordinate alphabets. The proof follows actual coordinate slices: their average disagreement is bounded linearly by mutual information, while an exact entropy identity retains the deficit available within each slice. Selecting one slice with both costs controlled makes the induction close with the same constant. The resulting Loomis–Whitney stability estimate has coefficient \\(20(d-1)\\) under the usual normalized near-equality assumption. A two-point example shows that linear dependence on \\(d\\) is necessary in that normalization. The constants are not claimed sharp.",
+    "teaser": "Dual total correlation controls how far a finite set is from a Cartesian box. The bound has a constant independent of the dimension and the coordinate alphabets."
+  },
+  {
+    "slug": "arboreal-height-cubic-squares",
+    "title": "Arboreal height of integer-interlaced cubic squares",
+    "group": "Algebra and number theory",
+    "kind": "Research preprint",
+    "version": "1.1",
+    "version_date": "2026-10-29",
+    "record": "https://zenodo.org/records/23779412",
+    "doi": "10.5281/zenodo.23779412",
+    "abstract": "The arboreal height of a totally real algebraic integer is the least height of a finite rooted tree having it as an adjacency eigenvalue. Let α = λ² be a totally positive algebraic integer of degree three, and suppose that each open gap between consecutive conjugates of α contains an integer. We prove that λ has arboreal height at most three. Together with Schaeffer’s height-two criterion, this gives exact height two when the minimal polynomial of α has a root modulo two, and exact height three otherwise. The proof uses interpolation to express additive inverses as finite nonnegative integer combinations of star resolvents. Salez’s affine identity supplies inverses at the next branching level, where a cubic polynomial identity completes the construction. All intermediate branches are invertible at the prescribed eigenvalue. A dilation corollary determines the height of every sufficiently large integer multiple of a square root of an arbitrary totally positive cubic algebraic integer.",
+    "keywords": [
+      "tree eigenvalues",
+      "arboreal height",
+      "algebraic integers"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "The arboreal height of a totally real algebraic integer is the least height of a finite rooted tree having it as an adjacency eigenvalue. Let \\(\\alpha=\\lambda^2\\) be a totally positive algebraic integer of degree three, and suppose that each open gap between consecutive conjugates of \\(\\alpha\\) contains an integer. We prove that \\(\\lambda\\) has arboreal height at most three. Together with Schaeffer’s height-two criterion, this gives exact height two when the minimal polynomial of \\(\\alpha\\) has a root modulo two, and exact height three otherwise. The proof uses interpolation to express additive inverses as finite nonnegative integer combinations of star resolvents. Salez’s affine identity supplies inverses at the next branching level, where a cubic polynomial identity completes the construction. All intermediate branches are invertible at the prescribed eigenvalue. A dilation corollary determines the height of every sufficiently large integer multiple of a square root of an arbitrary totally positive cubic algebraic integer.",
+    "teaser": "For totally positive cubic algebraic integers with an integer in each conjugate gap, the paper determines the arboreal height of their square roots."
+  },
+  {
+    "slug": "brascamp-lieb-scaling",
+    "title": "Convergence and finite length of the Brascamp–Lieb scaling flow",
+    "group": "Analysis and geometry",
+    "kind": "Research preprint",
+    "version": "1.2",
+    "version_date": "2026-10-28",
+    "record": "https://zenodo.org/records/23744134",
+    "doi": "10.5281/zenodo.23744134",
+    "abstract": "We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order k^(-1/2), clarifying the scope of the complete-iteration conclusion.",
+    "keywords": [
+      "Brascamp–Lieb",
+      "scaling flow",
+      "alternating projections",
+      "convergence"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order \\(k^{-1/2}\\), clarifying the scope of the complete-iteration conclusion."
+  },
+  {
+    "slug": "cyclovariety-mahler-measures",
+    "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures",
+    "group": "Algebra and number theory",
+    "kind": "Research preprint",
+    "version": "1.1",
+    "version_date": "2026-10-28",
+    "record": "https://zenodo.org/records/23744322",
+    "doi": "10.5281/zenodo.23744322",
+    "abstract": "Let Cₖ be the cyclovariety associated with all k-th roots of unity in the construction of Cornelissen, Hokken and Ringeling. We prove, for every integer k ≥ 2, m(Cₖ) ≥ (1/6) log k − 1/4 + 1/(3k) − 1/(12k²). Together with the known upper bound, this gives m(Cₖ) ≍ log k uniformly in k, and proves their Conjecture 9.2.1 for every odd integer n > 1. The proof combines Jensen’s formula, an elementary count of balanced quadruples of roots of unity, and the classical second-moment tail inequality. Only the second and fourth moments of the associated Laurent polynomial are needed; no independence among its monomials is assumed.",
+    "keywords": [
+      "Mahler measure",
+      "cyclovariety",
+      "roots of unity"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Let \\(C_k\\) be the cyclovariety associated with all \\(k\\)-th roots of unity in the construction of Cornelissen, Hokken and Ringeling. We prove, for every integer \\(k\\ge2\\), \\[m(C_k)\\ge\\frac{1}{6}\\log k-\\frac{1}{4}+\\frac{1}{3k}-\\frac{1}{12k^2}.\\] Together with the known upper bound, this gives \\(m(C_k)\\asymp\\log k\\) uniformly in \\(k\\), and proves their Conjecture 9.2.1 for every odd integer \\(n>1\\). The proof combines Jensen’s formula, an elementary count of balanced quadruples of roots of unity, and the classical second-moment tail inequality. Only the second and fourth moments of the associated Laurent polynomial are needed; no independence among its monomials is assumed.",
+    "teaser": "A uniform logarithmic lower bound for the Mahler measure of cyclovarieties proves the odd-integer case of Cornelissen, Hokken and Ringeling’s conjecture."
+  },
+  {
+    "slug": "integer-necklace-ring",
+    "title": "Arithmetic profiles and the prime spectrum of the integer necklace ring",
+    "group": "Algebra and number theory",
+    "kind": "Research preprint",
+    "version": "1.0",
+    "version_date": "2026-10-26",
+    "record": "https://zenodo.org/records/23674728",
+    "doi": "10.5281/zenodo.23674728",
+    "abstract": "Let R = Nr(ℤ) be the integer necklace ring and let B = ∏ₙ≥1 ℤ be its ghost product. We study ideal radicals and the ordinary prime spectrum through this embedding. For every ideal I ⊆ R, we prove (IB ∩ R)² ⊆ I. It follows that radicals contract and every prime of R lifts to B. We characterize the coordinatewise gcd profiles of finite ghost families by truncated valuation conditions and show that two ghosts realize every such profile. Consequently every finitely generated ideal of R has arithmetical rank at most two. The profiles give an arithmetic presentation of the lattice of quasicompact Zariski opens and of the spectrum, including specialization and the patch topology. A least compatible multiple construction gives infinitary divisibility criteria for equality and containment of ambient prime contractions. We also classify the primes closed in the necklace coordinate topology and describe all ambient primes above each of them. The resulting account distinguishes the full ordinary spectrum from its coordinate-topology-closed part and relates both to the known positive-characteristic and p-adic constructions.",
+    "keywords": [
+      "necklace ring",
+      "big Witt vectors",
+      "prime spectrum",
+      "ideal contraction"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Let \\(R=\\operatorname{Nr}(\\mathbb{Z})\\) be the integer necklace ring and let \\(B=\\prod_{n\\ge1}\\mathbb{Z}\\) be its ghost product. We study ideal radicals and the ordinary prime spectrum through this embedding. For every ideal \\(I\\subseteq R\\), we prove \\((IB\\cap R)^2\\subseteq I\\). It follows that radicals contract and every prime of \\(R\\) lifts to \\(B\\). We characterize the coordinatewise gcd profiles of finite ghost families by truncated valuation conditions and show that two ghosts realize every such profile. Consequently every finitely generated ideal of \\(R\\) has arithmetical rank at most two. The profiles give an arithmetic presentation of the lattice of quasicompact Zariski opens and of the spectrum, including specialization and the patch topology. A least compatible multiple construction gives infinitary divisibility criteria for equality and containment of ambient prime contractions. We also classify the primes closed in the necklace coordinate topology and describe all ambient primes above each of them. The resulting account distinguishes the full ordinary spectrum from its coordinate-topology-closed part and relates both to the known positive-characteristic and \\(p\\)-adic constructions.",
+    "teaser": "The ghost embedding of the integer necklace ring gives a way to recover ideal radicals and describe the prime spectrum. Every finitely generated ideal has arithmetical rank at most two."
+  },
+  {
     "slug": "recovery-without-a-declining-opponent",
     "title": "Recovery without a declining opponent: a two-state model motivated by the uncanny valley",
     "group": "Mathematical modelling",
@@ -863,5 +1053,123 @@
         "description": "The conceptual companion examines model comparison, observation assumptions and the distinction between individual and averaged recovery."
       }
     ]
+  },
+  {
+    "slug": "bottcher-wenzel-stability",
+    "title": "Dimension-independent stability of the real Böttcher–Wenzel inequality",
+    "group": "Matrices and spectral methods",
+    "kind": "Research preprint",
+    "version": "1.1",
+    "version_date": "2026-10-20",
+    "record": "https://zenodo.org/records/23495116",
+    "doi": "10.5281/zenodo.23495116",
+    "abstract": "The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is 2 − δ lies within C√δ of such an equality pair, where C is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent 1/2 is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order δ. The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential.",
+    "keywords": [
+      "matrix commutator",
+      "Frobenius norm",
+      "stability"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is \\(2-\\delta\\) lies within \\(C\\sqrt{\\delta}\\) of such an equality pair, where \\(C\\) is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent \\(1/2\\) is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order \\(\\delta\\). The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential."
+  },
+  {
+    "slug": "hidden-star-networks",
+    "title": "Recovery of shared-cubic hidden-star networks from two differential boundary responses",
+    "group": "Analysis and geometry",
+    "kind": "Research preprint",
+    "version": "1.0",
+    "version_date": "2026-10-19",
+    "record": "https://zenodo.org/records/23479394",
+    "doi": "10.5281/zenodo.23479394",
+    "abstract": "Consider a network with labelled boundary terminals and unobserved interior vertices, each connected to every terminal, with no other edges in the network. On an edge incident to interior vertex c, the current law is a_ci(v + λ_c v³), where a_ci > 0 and the positive ratio λ_c is shared by all edges at that vertex. For two or more interior vertices, the differential boundary response at zero has a continuous ambiguity in the conductances. We prove that the response at zero together with the differential response at one nonzero, single-terminal bias determines all conductances and cubic ratios up to permutation of the interior vertices. The sufficient conditions are full column rank of two boundary-profile matrices and distinct component ratios in a matrix pencil. For a fixed nonzero bias, these conditions hold on an open dense set of full measure when each profile block has at least as many terminals as interior vertices. The proof combines differential-conductance reduction and established simultaneous diagonalization with an explicit recovery of physical scales. A two-center, five-terminal example illustrates every stage of the inverse. The result concerns exact differential data and the stated cubic network class; it makes no uniform stability or optimal terminal-count claim.",
+    "keywords": [
+      "inverse problems",
+      "nonlinear electrical networks",
+      "identifiability"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Consider a network with labelled boundary terminals and unobserved interior vertices, each connected to every terminal, with no other edges in the network. On an edge incident to interior vertex \\(c\\), the current law is \\(a_{ci}(v+\\lambda_c v^3)\\), where \\(a_{ci}>0\\) and the positive ratio \\(\\lambda_c\\) is shared by all edges at that vertex. For two or more interior vertices, the differential boundary response at zero has a continuous ambiguity in the conductances. We prove that the response at zero together with the differential response at one nonzero, single-terminal bias determines all conductances and cubic ratios up to permutation of the interior vertices. The sufficient conditions are full column rank of two boundary-profile matrices and distinct component ratios in a matrix pencil. For a fixed nonzero bias, these conditions hold on an open dense set of full measure when each profile block has at least as many terminals as interior vertices. The proof combines differential-conductance reduction and established simultaneous diagonalization with an explicit recovery of physical scales. A two-center, five-terminal example illustrates every stage of the inverse. The result concerns exact differential data and the stated cubic network class; it makes no uniform stability or optimal terminal-count claim.",
+    "teaser": "For a cubic network with hidden star centers, differential boundary responses at zero and one nonzero bias determine the conductances and cubic ratios under stated conditions."
+  },
+  {
+    "slug": "golden-thompson-qubit-chains",
+    "title": "A commutator estimate for the Golden–Thompson gap in qubit chains",
+    "group": "Mathematical physics",
+    "kind": "Research preprint",
+    "version": "1.0",
+    "version_date": "2026-10-18",
+    "record": "https://zenodo.org/records/23451302",
+    "doi": "10.5281/zenodo.23451302",
+    "pdf": "paper.pdf",
+    "status_note": "A HAL deposit was awaiting moderation on 2 November 2026; a public HAL record has not yet been confirmed.",
+    "abstract": "For a finite qubit chain with bounded nearest-neighbor interactions, split the interaction sum into its odd and even bond layers A and B. We compare the logarithmic trace gap F(β) = log{τ(e^(βA)e^(βB))/τ(e^(β(A+B)))} with E = τ([A,B]*[A,B]), where τ is the normalized trace. If every bond has operator norm at most J, then β⁴E/48 ≤ F(β) ≤ β⁴E/16 for 0 ≤ βJ ≤ 1/16000. The constants and interval are independent of chain length and remain valid when local commutator contributions nearly cancel. The proof retains two occurrences of the full commutator in an ordered-cumulant expansion before applying local estimates. A spanning-tree bound and a matrix row-and-column estimate then control the full Taylor remainder relative to E. The result gives a one-step partition-function certificate and a converse on the stated high-temperature interval. An exactly solvable four-site example illustrates the role of cancellation.",
+    "keywords": [
+      "Golden–Thompson inequality",
+      "quantum spin chain",
+      "commutator",
+      "ordered cumulant"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "For a finite qubit chain with bounded nearest-neighbor interactions, split the interaction sum into its odd and even bond layers \\(A\\) and \\(B\\). We compare the logarithmic trace gap \\(F(\\beta)=\\log\\{\\tau(e^{\\beta A}e^{\\beta B})/\\tau(e^{\\beta(A+B)})\\}\\) with \\(\\mathcal{E}=\\tau([A,B]^*[A,B])\\), where \\(\\tau\\) is the normalized trace. If every bond has operator norm at most \\(J\\), then \\(\\beta^4\\mathcal{E}/48\\le F(\\beta)\\le\\beta^4\\mathcal{E}/16\\) for \\(0\\le\\beta J\\le 1/16000\\). The constants and interval are independent of chain length and remain valid when local commutator contributions nearly cancel. The proof retains two occurrences of the full commutator in an ordered-cumulant expansion before applying local estimates. A spanning-tree bound and a matrix row-and-column estimate then control the full Taylor remainder relative to \\(\\mathcal{E}\\). The result gives a one-step partition-function certificate and a converse on the stated high-temperature interval. An exactly solvable four-site example illustrates the role of cancellation.",
+    "teaser": "A two-sided estimate controls the Golden–Thompson gap in a qubit chain at high temperature. The bounds depend on the commutator of the two bond layers and hold uniformly in the chain length."
+  },
+  {
+    "slug": "spectral-rounding-orthogonal-synchronization",
+    "title": "A dimension-independent spectral rounding bound for orthogonal synchronization",
+    "group": "Matrices and spectral methods",
+    "kind": "Research preprint",
+    "version": "1.1",
+    "version_date": "2026-10-16",
+    "record": "https://zenodo.org/records/23415962",
+    "doi": "10.5281/zenodo.23415962",
+    "abstract": "Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in O(r), let γ be the normalized scalar Laplacian gap and let Λᵣ be the sum of the lowest r normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration ν(Q) ≤ (3 + 12/γ)Λᵣ/r. The coefficient is independent of r and depends on the graph only through γ. The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed.",
+    "keywords": [
+      "orthogonal synchronization",
+      "connection Laplacian",
+      "spectral rounding"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in \\(\\mathrm{O}(r)\\), let \\(\\gamma\\) be the normalized scalar Laplacian gap and let \\(\\Lambda_r\\) be the sum of the lowest \\(r\\) normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration \\(\\nu(Q)\\le(3+12/\\gamma)\\Lambda_r/r\\). The coefficient is independent of \\(r\\) and depends on the graph only through \\(\\gamma\\). The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed."
+  },
+  {
+    "slug": "systematic-gibbs-scans",
+    "title": "A local-degree entropy bound for systematic Gibbs scans",
+    "group": "Probability and entropy",
+    "kind": "Research preprint",
+    "version": "1.0",
+    "version_date": "2026-10-11",
+    "record": "https://zenodo.org/records/23299484",
+    "doi": "10.5281/zenodo.23299484",
+    "abstract": "Let P₁, …, Pₙ be the single-site heat-bath operators of a finite probability law. Suppose that Entµ(g²) ≤ L Σᵢ ‖(I − Pᵢ)g‖²₂ and that each update fails to commute with at most Δ others. We prove that every ordered sweep contracts entropy by a factor at most LΔ²/(1 + LΔ²). Approximate tensorization with constant C and a lower bound b on positive full one-site conditional probabilities gives L = C[2 + 2 log(1/b)]. The estimate permits constrained support and prescribed orders that vary between sweeps. Only full one-site conditional probabilities are bounded below; no lower bound under arbitrary partial conditioning is required. The proof follows square roots of the evolving densities, bounds their terminal local residuals using commutation, and charges their squared movement to entropy loss. Applied to the established fully frustrated hypercube Ising model with n = 2d sites and fixed inverse temperature 0 < a < 1/2, the estimate gives Oₐ(d^(5/2) log(n/ε)) complete sweeps from every starting state, uniformly over prescribed update orders. We compare this conclusion with consequences of earlier proofs and with the faster bound available for a chosen checkerboard order.",
+    "keywords": [
+      "systematic scan",
+      "Gibbs sampling",
+      "entropy contraction"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "Let \\(P_1,\\ldots,P_n\\) be the single-site heat-bath operators of a finite probability law. Suppose that \\(\\operatorname{Ent}_{\\mu}(g^2)\\le L\\sum_i\\lVert(I-P_i)g\\rVert_2^2\\) and that each update fails to commute with at most \\(\\Delta\\) others. We prove that every ordered sweep contracts entropy by a factor at most \\(L\\Delta^2/(1+L\\Delta^2)\\). Approximate tensorization with constant \\(C\\) and a lower bound \\(b\\) on positive full one-site conditional probabilities gives \\(L=C[2+2\\log(1/b)]\\). The estimate permits constrained support and prescribed orders that vary between sweeps. Only full one-site conditional probabilities are bounded below; no lower bound under arbitrary partial conditioning is required. The proof follows square roots of the evolving densities, bounds their terminal local residuals using commutation, and charges their squared movement to entropy loss. Applied to the established fully frustrated hypercube Ising model with \\(n=2^d\\) sites and fixed inverse temperature \\(0<a<1/2\\), the estimate gives \\(O_a(d^{5/2}\\log(n/\\varepsilon))\\) complete sweeps from every starting state, uniformly over prescribed update orders. We compare this conclusion with consequences of earlier proofs and with the faster bound available for a chosen checkerboard order.",
+    "teaser": "The paper bounds how much entropy a full Gibbs sweep can retain, using a functional inequality and the number of updates that fail to commute. The bound holds for every prescribed order."
+  },
+  {
+    "slug": "cyclovariety-mahler-exposition",
+    "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures: Expanded mathematical exposition",
+    "group": "Algebra and number theory",
+    "kind": "Explanatory companion",
+    "version_date": "2026-10-10",
+    "record": "https://zenodo.org/records/23284431",
+    "doi": "10.5281/zenodo.23284431",
+    "abstract": "For the cyclovarieties Cₖ of Cornelissen, Hokken and Ringeling, we prove m(Cₖ) ≥ (1/6) log k − 1/4 + 1/(3k) − 1/(12k²) for k ≥ 2. Together with the known upper bound, this gives uniform logarithmic growth and proves their Conjecture 9.2.1 for every odd integer n > 1. This exposition develops the proof from its algebraic, analytic and probabilistic ingredients. We explain how cyclotomic coordinates preserve additive relations, derive the extra-variable Jensen identity with its integrability justification, count the second and fourth moments exactly, and obtain both a uniform comparison and the explicit lower bound. The monomials may be dependent. Figures illustrate the exact constructions and estimates; no numerical experiment is used as evidence for the theorem.",
+    "keywords": [
+      "Mahler measure",
+      "expanded exposition"
+    ],
+    "pdf": "paper.pdf",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "abstract_tex": "For the cyclovarieties \\(C_k\\) of Cornelissen, Hokken and Ringeling, we prove \\[m(C_k)\\ge\\frac{1}{6}\\log k-\\frac{1}{4}+\\frac{1}{3k}-\\frac{1}{12k^2}\\qquad(k\\ge2).\\] Together with the known upper bound, this gives uniform logarithmic growth and proves their Conjecture 9.2.1 for every odd integer \\(n>1\\). This exposition develops the proof from its algebraic, analytic and probabilistic ingredients. We explain how cyclotomic coordinates preserve additive relations, derive the extra-variable Jensen identity with its integrability justification, count the second and fourth moments exactly, and obtain both a uniform comparison and the explicit lower bound. The monomials may be dependent. Figures illustrate the exact constructions and estimates; no numerical experiment is used as evidence for the theorem.",
+    "teaser": "An expanded account of the cyclovariety Mahler measure bound, with worked examples and figures explaining the cyclotomic coordinates, Jensen identity, and moment count."
   }
 ]
