@@ -27,8 +27,14 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - name: Install PDF text extraction dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends poppler-utils
       - name: Validate committed site
-        run: python3 validate_site.py
+        run: |
+          command -v pdftotext
+          python3 validate_site.py
       - name: Verify deployment and notify IndexNow
         if: github.ref == 'refs/heads/main'
         env:
