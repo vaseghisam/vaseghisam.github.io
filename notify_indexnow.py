@@ -30,9 +30,9 @@ def changed(before):
     paths = git("diff", "--name-only", "--no-renames", before, "HEAD").splitlines()
     pages, assets = set(), set()
     for path in paths:
-        if path == "index.html":
+        if path in {"index.html", "research-notes/index.html"}:
             pages.add(path)
-        elif re.fullmatch(r"papers/[^/]+/index\.html", path):
+        elif re.fullmatch(r"(?:papers|research-notes)/[^/]+/index\.html", path):
             pages.add(path)
         elif re.fullmatch(r"papers/[^/]+/[^/]+\.pdf", path):
             pages.add(str(Path(path).parent / "index.html"))

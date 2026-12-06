@@ -20,6 +20,8 @@ Each paper page includes scholarly citation metadata. When adding an approved lo
 
 ## Record notes
 
+The public [MKCP Research Notes](https://vaseghisam.github.io/research-notes/) section publishes mathematical weblog entries. Each entry has a stable slug, title, description, keywords and publication and revision dates in `research-notes/notes.json`. Its article body is authored in `research-notes/<slug>/body.html.inc`; the first entry's equations are native MathML. The same build and validation commands regenerate and check the section, article pages, shared feed and sitemap. Notes have their own article metadata and do not enter the preprint count.
+
 Each entry cites the exact archived version. Before updating a copy, check the Zenodo record's DOI, license, and file checksum. The Golden–Thompson page records the reported HAL moderation status on 2 November 2026.
 
 ## Continuity

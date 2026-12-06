@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Which sum should we form first? | MKCP Research Notes</title>
+  <meta name="description" content="How Tunstall coding selects the best grouping for a repeated sumset inequality, and why four sets give an exponent of 101/64.">
+  <link rel="canonical" href="https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/rss+xml" title="MKCP — Research papers" href="https://vaseghisam.github.io/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MKCP — Research papers">
+  <meta property="og:title" content="Which sum should we form first?">
+  <meta property="og:description" content="How Tunstall coding selects the best grouping for a repeated sumset inequality, and why four sets give an exponent of 101/64.">
+  <meta property="og:url" content="https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/#article","url":"https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/","headline":"Which sum should we form first?","description":"How Tunstall coding selects the best grouping for a repeated sumset inequality, and why four sets give an exponent of 101/64.","datePublished":"2026-12-06","dateModified":"2026-12-06","keywords":["Sumsets","Arithmetic progressions","Tunstall coding","Renewal theory"],"author":{"@type":"Person","name":"Sam Vaseghi","url":"https://vaseghisam.github.io/#about","sameAs":"https://orcid.org/0009-0006-4105-1949"},"inLanguage":"en","isAccessibleForFree":true,"isPartOf":{"@id":"https://vaseghisam.github.io/research-notes/#collection"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell nav-row">
+    <a class="brand" href="/" aria-label="Sam Vaseghi, home"><span class="brand-mark" aria-hidden="true">SV<span>.</span></span><span>Sam Vaseghi<small>Research papers</small></span></a>
+    <nav aria-label="Main navigation">
+      <a  href="/#papers">Papers</a>
+      <a aria-current="page" href="/research-notes/">Research Notes</a>
+      <a  href="/#about">About</a>
+      <a href="https://orcid.org/0009-0006-4105-1949" rel="me">ORCID <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="article-shell shell">
+  <article class="note-reading">
+    <p class="breadcrumb"><a href="/research-notes/">MKCP Research Notes</a></p>
+    <header class="note-header article-heading">
+      <h1>Which sum should we form first?</h1>
+      <p class="byline"><a href="https://orcid.org/0009-0006-4105-1949" rel="author">Sam Vaseghi</a> · Mathematics Knowledge and Connections Program</p>
+      <p class="note-meta">Published <time datetime="2026-12-06">6 December 2026</time></p>
+    </header>
+    <div class="note-body">
+<p>Suppose we want to know how many different totals we can make by picking one number from each of four sets of integers. We could add the sets in pairs, or we could add them one at a time. Either way, we get exactly the same collection of totals. But if all we know about the sets is their size and a restriction on those totals, the order in which we do the calculation can change how much we can prove.</p>
+<p>The restriction comes from a paper by Christian Elsholtz, Imre Z. Ruzsa and Lena Wurzinger. Suppose the totals contain no five distinct numbers in arithmetic progression, such as 3, 10, 17, 24 and 31. Write <em>U + V</em> for the set of numbers obtained by adding one element of <em>U</em> to one of <em>V</em>. The authors proved that when this sumset contains no such progression, its size satisfies</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>U</mi><mo>+</mo><mi>V</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≥</mo><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>U</mi><mo stretchy="true" form="postfix">|</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>V</mi><mo stretchy="true" form="postfix">|</mo></mrow><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+|U+V|\ge |U|^{1/2}|V|^{3/4}.
+</annotation></semantics></math></p>
+<p>The exponents differ, and we are free to choose which set receives which exponent. We can also apply the inequality partway through the calculation. Any five-term progression in a partial sum would survive when we added a fixed choice from each remaining set. This lets us use the same estimate repeatedly, a possibility the authors investigate in the last section of their paper. <a href="https://doi.org/10.4064/aa250115-14-7"><em>Sumset growth in progression-free sets</em>, Theorem 1.1 and §6.2</a></p>
+<h2 id="four-sets-and-two-calculations">Four sets and two calculations</h2>
+<p>Elsholtz, Ruzsa and Wurzinger give two different exponents for four sets. We can reproduce their numbers by hand and use the calculation to decide which branch to split for any number of sets. Let each of the four sets contain at least <em>m</em> elements. Pairing two sets gives a lower bound of <em>m</em> raised to the power ½ + ¾ = 5/4. Make two such pairs and apply the inequality once more. The exponent in the final bound is now</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>25</mn><mn>16</mn></mfrac><mo>=</mo><mfrac><mn>100</mn><mn>64</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\left(\frac54\right)^2=\frac{25}{16}=\frac{100}{64}.
+</annotation></semantics></math></p>
+<p>To see what we can gain by changing the parentheses, work backward from the final sum. Give it weight 1. When we divide a sum of weight <em>w</em> into two parts, the inequality gives its children weights <em>w</em>/2 and 3<em>w</em>/4. Once we reach the four original sets, the leaf weights add up to the exponent of <em>m</em>. Each split therefore increases that exponent by one quarter of the weight we chose to split.</p>
+<p>The first split leaves weights ½ and ¾. Split the heavier one, and the leaves weigh ½, ⅜ and 9/16. Here is where the two calculations part company. Balancing the tree would mean splitting the untouched ½. But 9/16 is heavier. Splitting it instead leaves four contributions whose sum is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mn>3</mn><mn>8</mn></mfrac><mo>+</mo><mfrac><mn>9</mn><mn>32</mn></mfrac><mo>+</mo><mfrac><mn>27</mn><mn>64</mn></mfrac><mo>=</mo><mfrac><mn>101</mn><mn>64</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac12+\frac38+\frac9{32}+\frac{27}{64}=\frac{101}{64}.
+</annotation></semantics></math></p>
+<p>Both calculations use the same inequality three times. The extra 1/64 in the exponent comes entirely from where we use it the third time.</p>
+<h2 id="from-sums-to-a-dictionary-of-words">From sums to a dictionary of words</h2>
+<p>Could a lighter branch be worth splitting now because it gives access to a heavier branch later? Every child weighs less than its parent, so that can never happen. Building a tree with <em>r</em> leaves takes <em>r</em> − 1 splits. To collect the largest total gain, select the <em>r</em> − 1 heaviest nodes in the entire tree. Every ancestor of a selected node is heavier still, so it too belongs in the selection. Splitting the heaviest available leaf at each step therefore attains the best exponent obtainable by repeating this inequality.</p>
+<p>There is a second problem with exactly this ordering. In Tunstall coding, a dictionary breaks a stream of independent random symbols into words of different lengths. If the source uses two symbols, replacing one dictionary word by its two possible continuations costs one additional dictionary entry. Whenever that word would have occurred, the new dictionary reads one more symbol. The expected gain is therefore the probability of reaching that word, and the next word to split is the most probable one. <a href="https://arxiv.org/html/0912.2174v1#S9">Svante Janson, <em>Renewal theory in analysis of tries and strings</em>, §9</a></p>
+<p>Our branch weights ½ and ¾ add to more than one. To turn them into probabilities, choose the positive number <em>s</em> for which</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>s</mi></msup><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mi>/</mi><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>s</mi></msup><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+(1/2)^s+(3/4)^s=1.
+</annotation></semantics></math></p>
+<p>Raising every weight to this same power preserves their order, all the way down the tree. We can now use a counting result from coding theory to answer a numerical question in the sumset paper. If <em>E(r)</em> is the best exponent obtainable this way from <em>r</em> sets, it grows asymptotically as a constant times <em>r</em> to the power 1 − 1/<em>s</em>, about 0.33649. This explains the authors’ observation that <em>E(r)</em> raised to the power 1/log <em>r</em> appears to approach 1.4. The predicted limit is about 1.40002, with the natural logarithm. <a href="https://doi.org/10.4064/aa250115-14-7">Elsholtz, Ruzsa and Wurzinger, §6.2</a> · <a href="https://arxiv.org/html/0912.2174v1#S9">Janson, Theorem 9.1</a></p>
+<p>For our four sets, the coding calculation settles exactly what parentheses can buy us. To improve on 101/64 while keeping only the same hypotheses, we would have to use some feature of the sets that repeated pairwise addition has left out. A fraction as small as 1/64 can tell us when to keep rearranging a proof and when to look for a different argument.</p>
+<p><em>This note was prepared within the Mathematics Knowledge and Connections Program with AI assistance in checking the calculations and developing the exposition.</em></p>
+
+    </div>
+    <footer class="note-footer"><p class="note-subjects">Subjects: Sumsets, Arithmetic progressions, Tunstall coding, Renewal theory</p>
+      <p><a href="/research-notes/">All research notes</a></p></footer>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <p><strong>Sam Vaseghi</strong><br>Wisehouse Science Communication Lab<br>Wisehouse AB · Sweden</p>
+    <p><a href="mailto:sam.vaseghi@wisehouse-publishing.com">sam.vaseghi@wisehouse-publishing.com</a></p>
+    <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a> · <a href="/rss.xml">RSS</a><br><span class="muted">Catalogue updated 5 December 2026</span></p>
+  </div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9c5fe64b9b3540b8a53dc37d15382e63"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

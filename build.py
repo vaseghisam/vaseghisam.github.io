@@ -33,7 +33,8 @@ def formatted_day(value: str) -> str:
     return date.fromisoformat(value).strftime("%-d %B %Y")
 
 
-def head(title: str, description: str, canonical: str, extra: str = "", paper: dict | None = None) -> str:
+def head(title: str, description: str, canonical: str, extra: str = "", paper: dict | None = None, *, note: dict | None = None) -> str:
+    extra_line = f"  {extra}\n" if extra else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -44,8 +45,7 @@ def head(title: str, description: str, canonical: str, extra: str = "", paper: d
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{esc(canonical)}">
   <link rel="stylesheet" href="/assets/style.css">
-  {extra}
-  {markup(BASE, AUTHOR, ORCID, title, description, canonical, paper)}
+{extra_line}  {markup(BASE, AUTHOR, ORCID, title, description, canonical, paper, note=note)}
 </head>
 """
 
@@ -57,6 +57,7 @@ def navigation(active: str = "") -> str:
     <a class="brand" href="/" aria-label="Sam Vaseghi, home"><span class="brand-mark" aria-hidden="true">SV<span>.</span></span><span>Sam Vaseghi<small>Research papers</small></span></a>
     <nav aria-label="Main navigation">
       <a {'aria-current="page"' if active == "papers" else ''} href="/#papers">Papers</a>
+      <a {'aria-current="page"' if active == "notes" else ''} href="/research-notes/">Research Notes</a>
       <a {'aria-current="page"' if active == "about" else ''} href="/#about">About</a>
       <a href="{ORCID}" rel="me">ORCID <span aria-hidden="true">↗</span></a>
     </nav>
@@ -206,8 +207,57 @@ def paper_page(paper: dict) -> str:
 </body></html>"""
 
 
+def notes_index(notes: list[dict]) -> str:
+    description = "Mathematical examples, proofs and methods from the Mathematics Knowledge and Connections Program."
+    entries = []
+    for note in sorted(notes, key=lambda n: n["published"], reverse=True):
+        entries.append(f"""<li><time class="note-date" datetime="{esc(note['published'])}">{formatted_day(note['published'])}</time>
+  <h2><a href="/research-notes/{quote(note['slug'])}/">{esc(note['title'])}</a></h2>
+  <p>{esc(note['description'])}</p></li>""")
+    return head("MKCP Research Notes | Sam Vaseghi", description, BASE + "/research-notes/") + f"""<body>
+{navigation("notes")}
+<main id="main" class="shell notes-index">
+  <h1>MKCP Research Notes</h1>
+  <p class="notes-intro">{esc(description)}</p>
+  <ul class="notes-list">{''.join(entries)}</ul>
+</main>
+{footer()}
+</body></html>"""
+
+
+def note_page(note: dict) -> str:
+    slug = note["slug"]
+    url = f"{BASE}/research-notes/{quote(slug)}/"
+    body = (ROOT / "research-notes" / slug / "body.html.inc").read_text(encoding="utf-8")
+    subjects = ", ".join(esc(subject) for subject in note["keywords"])
+    updated = ""
+    if note["updated"] != note["published"]:
+        updated = f' · Updated <time datetime="{esc(note["updated"])}">{formatted_day(note["updated"])}</time>'
+    return head(f"{note['title']} | MKCP Research Notes", note["description"], url, note=note) + f"""<body>
+{navigation("notes")}
+<main id="main" class="article-shell shell">
+  <article class="note-reading">
+    <p class="breadcrumb"><a href="/research-notes/">MKCP Research Notes</a></p>
+    <header class="note-header article-heading">
+      <h1>{esc(note['title'])}</h1>
+      <p class="byline"><a href="{ORCID}" rel="author">{esc(AUTHOR)}</a> · Mathematics Knowledge and Connections Program</p>
+      <p class="note-meta">Published <time datetime="{esc(note['published'])}">{formatted_day(note['published'])}</time>{updated}</p>
+    </header>
+    <div class="note-body">
+{body}
+    </div>
+    <footer class="note-footer"><p class="note-subjects">Subjects: {subjects}</p>
+      <p><a href="/research-notes/">All research notes</a></p></footer>
+  </article>
+</main>
+{footer()}
+</body></html>"""
+
+
 def main() -> None:
     papers = json.loads((ROOT / "papers.json").read_text(encoding="utf-8"))
+    notes_root = ROOT / "research-notes"
+    notes = json.loads((notes_root / "notes.json").read_text(encoding="utf-8"))
     assert papers
     assert len({p["slug"] for p in papers}) == len(papers)
     for paper in papers:
@@ -223,13 +273,17 @@ def main() -> None:
         directory = ROOT / "papers" / paper["slug"]
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.html").write_text(paper_page(paper), encoding="utf-8")
+    (notes_root / "index.html").write_text(notes_index(notes), encoding="utf-8")
+    for note in notes:
+        (notes_root / note["slug"] / "index.html").write_text(note_page(note), encoding="utf-8")
     urls = [BASE + "/"] + [BASE + f"/papers/{p['slug']}/" for p in papers]
+    urls += [BASE + "/research-notes/"] + [BASE + f"/research-notes/{n['slug']}/" for n in notes]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-    (ROOT / "rss.xml").write_text(rss_feed(BASE, papers), encoding="utf-8")
+    (ROOT / "rss.xml").write_text(rss_feed(BASE, papers, notes), encoding="utf-8")
     update_manifest(ROOT)
-    print(f"Rendered {len(papers)} paper pages, homepage and RSS feed.")
+    print(f"Rendered {len(papers)} paper pages, {len(notes)} research notes, indexes and RSS feed.")
 
 
 if __name__ == "__main__":

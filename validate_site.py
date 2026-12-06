@@ -3,12 +3,14 @@
 import json
 from html.parser import HTMLParser
 from pathlib import Path
+from datetime import date
+import re
 from urllib.parse import urljoin, urlsplit, unquote, quote
 from xml.etree import ElementTree as ET
 import shutil
 import subprocess
 
-from build import BASE, AUTHOR, ROOT, homepage, paper_page, esc
+from build import BASE, AUTHOR, ROOT, homepage, paper_page, notes_index, note_page
 from discovery import INDEXNOW_KEY, rss_feed, manifest_text
 
 
@@ -46,6 +48,7 @@ class Page(HTMLParser):
 
 def main():
     papers = json.loads((ROOT / "papers.json").read_text(encoding="utf-8"))
+    notes = json.loads((ROOT / "research-notes" / "notes.json").read_text(encoding="utf-8"))
     errors = []
 
     def check(condition, message):
@@ -62,24 +65,45 @@ def main():
     check(len({p["slug"] for p in papers}) == len(papers), "Duplicate paper slug")
     dois = [p["doi"] for p in papers if p.get("doi")]
     check(len(set(dois)) == len(dois), "Duplicate version DOI")
-    urls = [BASE + "/"] + [BASE + f"/papers/{p['slug']}/" for p in papers]
+    check(len({n["slug"] for n in notes}) == len(notes), "Duplicate research-note slug")
+    section = "research-notes/index.html"
+    section_url = BASE + "/research-notes/"
+    note_urls = {section_url + n["slug"] + "/" for n in notes}
+    paper_urls = {BASE + f"/papers/{p['slug']}/" for p in papers}
+    expected_urls = {BASE + "/", section_url} | paper_urls | note_urls
     exact("index.html", homepage(papers))
-    exact("rss.xml", rss_feed(BASE, papers))
-    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
-    exact("sitemap.xml", sitemap)
+    exact(section, notes_index(notes))
+    exact("rss.xml", rss_feed(BASE, papers, notes))
+    sitemap = ET.parse(ROOT / "sitemap.xml").getroot()
+    ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    urls = [item.findtext(ns + "loc") for item in sitemap.findall(ns + "url")]
+    check(sitemap.tag == ns + "urlset" and len(urls) == len(expected_urls)
+          and set(urls) == expected_urls, "Missing, duplicate or unexpected sitemap URL")
     exact("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     exact(INDEXNOW_KEY + ".txt", INDEXNOW_KEY + "\n")
     exact("SHA256SUMS", manifest_text(ROOT))
     feed = ET.parse(ROOT / "rss.xml").getroot()
-    guids = [item.findtext("guid") for item in feed.findall("./channel/item")]
-    check(len(guids) == len(papers) == len(set(guids)), "RSS entries or GUIDs incorrect")
+    items = feed.findall("./channel/item")
+    guids = [item.findtext("guid") for item in items]
+    check(len(guids) == len(papers) + len(notes) == len(set(guids)), "RSS entries or GUIDs incorrect")
+    check({item.findtext("link") for item in items} == paper_urls | note_urls, "RSS article links incorrect")
 
-    expected = {"index.html": (BASE + "/", None)}
+    expected = {"index.html": (BASE + "/", None, None), section: (section_url, None, None)}
+    for note in notes:
+        slug = note["slug"]
+        check(bool(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug)), f"{slug}: invalid note slug")
+        check(bool(note["title"].strip() and note["description"].strip()), f"{slug}: empty title or description")
+        published = date.fromisoformat(note["published"])
+        updated = date.fromisoformat(note["updated"])
+        check(updated >= published, f"{slug}: note update predates publication")
+        path = f"research-notes/{slug}/index.html"
+        expected[path] = (section_url + slug + "/", None, note)
+        exact(path, note_page(note))
     for p in papers:
         slug = p["slug"]
         path = f"papers/{slug}/index.html"
         canonical = BASE + f"/papers/{slug}/"
-        expected[path] = (canonical, p)
+        expected[path] = (canonical, p, None)
         exact(path, paper_page(p))
         pdf = p.get("pdf")
         check(bool(pdf), f"{slug}: no local PDF")
@@ -96,9 +120,12 @@ def main():
                                             capture_output=True, timeout=30)
                     check(result.returncode == 0 and bool(result.stdout.strip()),
                           f"{slug}: first-page searchable text missing")
-    actual_pages = {"index.html"} | {p.relative_to(ROOT).as_posix() for p in (ROOT / "papers").glob("*/index.html")}
-    check(actual_pages == set(expected), "Generated pages differ from catalogue")
-    for path, (canonical, paper) in expected.items():
+    actual_pages = {"index.html"}
+    for directory in ("papers", "research-notes"):
+        actual_pages.update(p.relative_to(ROOT).as_posix()
+                            for p in (ROOT / directory).rglob("index.html"))
+    check(actual_pages == set(expected), "Generated pages differ from paper or note catalogues")
+    for path, (canonical, paper, note) in expected.items():
         html = (ROOT / path).read_text(encoding="utf-8")
         page = Page(html)
         check(page.canonicals == [canonical], f"{path}: canonical mismatch")
@@ -111,6 +138,22 @@ def main():
             if paper:
                 check(schema["headline"] == paper["title"] and schema["author"]["name"] == AUTHOR,
                       f"{path}: structured authorship/title mismatch")
+            if note:
+                check(schema.get("@type") == "BlogPosting" and schema.get("headline") == note["title"]
+                      and schema.get("author", {}).get("name") == AUTHOR
+                      and schema.get("datePublished") == note["published"]
+                      and schema.get("dateModified") == note["updated"], f"{path}: research-note metadata mismatch")
+                check("citation_doi" not in page.meta and "citation_pdf_url" not in page.meta,
+                      f"{path}: unexpected DOI or PDF citation metadata for a note")
+            if path == section:
+                check(schema.get("@type") == "CollectionPage", f"{path}: section metadata mismatch")
+        if path in ("index.html", section):
+            links = {urljoin(canonical, href) for href in page.links}
+            if path == section:
+                check(note_urls.issubset(links), "Research-note index is missing an article link")
+            else:
+                check(section_url in links or BASE + "/#research-notes" in links and note_urls.issubset(links),
+                      "Homepage has no link to research notes")
         if paper:
             check(page.meta.get("citation_title") == paper["title"], f"{path}: citation title mismatch")
             check(page.meta.get("citation_author") == AUTHOR, f"{path}: citation author mismatch")
@@ -131,7 +174,7 @@ def main():
             check(local.is_file(), f"{path}: broken internal link {href}")
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"PASS: {len(papers)} catalogue entries; {len(expected)} pages; RSS, sitemap, metadata, internal links, PDF checks and SHA256 manifest.")
+    print(f"PASS: {len(papers)} catalogue entries; {len(notes)} research notes; {len(expected)} pages; RSS, sitemap, metadata, internal links, PDF checks and SHA256 manifest.")
     if not shutil.which("pdftotext"):
         print("NOTE: PDF searchable-text check skipped (pdftotext unavailable).")
 

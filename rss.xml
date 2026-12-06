@@ -2,9 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
   <title>MKCP — Research papers</title>
   <link>https://vaseghisam.github.io/</link>
-  <description>Current preprints, explanatory companions and version updates from MKCP.</description>
+  <description>Research preprints, explanatory companions, research notes and version updates from MKCP.</description>
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Which sum should we form first?</title>
+    <link>https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How Tunstall coding selects the best grouping for a repeated sumset inequality, and why four sets give an exponent of 101/64.</description>
+    <category>Research notes</category>
+  </item>
   <item>
     <title>The sharp rate for sum-difference exponents with boundedly many rational slopes</title>
     <link>https://vaseghisam.github.io/papers/sharp-sum-difference-exponents/</link>

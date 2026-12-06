@@ -11,7 +11,7 @@ SITE = "MKCP — Research papers"
 INDEXNOW_KEY = "178c9847eb73a2eac78eb75ddc3c20ca"
 
 
-def markup(base, author_name, orcid, title, description, canonical, paper=None):
+def markup(base, author_name, orcid, title, description, canonical, paper=None, *, note=None):
     author = {"@type": "Person", "name": author_name,
               "url": base + "/#about", "sameAs": orcid}
     if paper:
@@ -37,14 +37,28 @@ def markup(base, author_name, orcid, title, description, canonical, paper=None):
             schema["encoding"] = {"@type": "MediaObject",
                                   "contentUrl": canonical + quote(paper["pdf"]),
                                   "encodingFormat": "application/pdf"}
+    elif note is not None:
+        schema = {
+            "@context": "https://schema.org", "@type": "BlogPosting",
+            "@id": canonical + "#article", "url": canonical,
+            "headline": note["title"], "description": note["description"],
+            "datePublished": note["published"], "dateModified": note["updated"],
+            "keywords": note["keywords"], "author": author, "inLanguage": "en",
+            "isAccessibleForFree": True, "isPartOf": {"@id": base + "/research-notes/#collection"},
+        }
+    elif canonical == base + "/research-notes/":
+        schema = {"@context": "https://schema.org", "@type": "CollectionPage",
+                  "@id": canonical + "#collection", "url": canonical, "name": title,
+                  "description": description, "author": author, "inLanguage": "en"}
     else:
         schema = {"@context": "https://schema.org", "@type": "WebSite",
                   "@id": canonical + "#website", "url": canonical,
                   "name": SITE, "description": description,
                   "author": author, "inLanguage": "en"}
     serialized = json.dumps(schema, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    og_type = "article" if paper else "website"
-    og_title = paper["title"] if paper else title
+    work = paper or note
+    og_type = "article" if work else "website"
+    og_title = work["title"] if work else title
     return "\n  ".join([
         f'<link rel="alternate" type="application/rss+xml" title="{escape(SITE)}" href="{base}/rss.xml">',
         f'<meta property="og:type" content="{og_type}">',
@@ -56,32 +70,39 @@ def markup(base, author_name, orcid, title, description, canonical, paper=None):
     ])
 
 
-def rss_feed(base, papers):
-    ordered = sorted(sorted(papers, key=lambda p: p["slug"]),
-                     key=lambda p: p["version_date"], reverse=True)
+def rss_feed(base, papers, notes=()):
     head = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
   <title>{escape(SITE)}</title>
   <link>{base}/</link>
-  <description>Current preprints, explanatory companions and version updates from MKCP.</description>
+  <description>Research preprints, explanatory companions, research notes and version updates from MKCP.</description>
   <language>en</language>
   <atom:link href="{base}/rss.xml" rel="self" type="application/rss+xml"/>
 """
-    items = []
-    for p in ordered:
+    records = []
+    for p in papers:
         url = f"{base}/papers/{p['slug']}/"
         guid = "doi:" + p["doi"] if p.get("doi") else url + "#" + (p.get("version") or p["version_date"])
-        pubdate = format_datetime(datetime.combine(date.fromisoformat(p["version_date"]),
-                                                   time.min, tzinfo=timezone.utc), usegmt=True)
         version = " · Version " + p["version"] if p.get("version") else ""
         desc = p["kind"] + version + " — " + (p.get("teaser") or p["abstract"])
+        records.append((p["version_date"], p["slug"], p["title"], url, guid, desc, p["group"]))
+    for note in notes:
+        url = f"{base}/research-notes/{note['slug']}/"
+        records.append((note["published"], note["slug"], note["title"], url, url,
+                        note["description"], "Research notes"))
+    records.sort(key=lambda row: row[1])
+    records.sort(key=lambda row: row[0], reverse=True)
+    items = []
+    for stamp, _, title, url, guid, desc, category in records:
+        pubdate = format_datetime(datetime.combine(date.fromisoformat(stamp),
+                                                   time.min, tzinfo=timezone.utc), usegmt=True)
         items.append(f"""  <item>
-    <title>{escape(p["title"])}</title>
+    <title>{escape(title)}</title>
     <link>{escape(url)}</link>
     <guid isPermaLink="false">{escape(guid)}</guid>
     <pubDate>{pubdate}</pubDate>
     <description>{escape(desc)}</description>
-    <category>{escape(p["group"])}</category>
+    <category>{escape(category)}</category>
   </item>
 """)
     return head + "".join(items) + "</channel></rss>\n"
@@ -94,7 +115,7 @@ def manifest_text(root):
              "papers.json", "robots.txt", "sitemap.xml", "rss.xml",
              INDEXNOW_KEY + ".txt", ".github/workflows/site-discovery.yml"}
     names.update(p.name for p in root.glob("google*.html") if p.is_file())
-    for directory in ("assets", "papers"):
+    for directory in ("assets", "papers", "research-notes"):
         names.update(p.relative_to(root).as_posix()
                      for p in (root / directory).rglob("*")
                      if p.is_file() and all(not part.startswith(".")
