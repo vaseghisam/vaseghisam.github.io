@@ -28,6 +28,11 @@
         "slug": "sum-difference-exponents",
         "title": "Removing the logarithmic loss in a lower bound for sum-difference exponents",
         "description": "The November preprint contains the earlier lower bound and matching examples, credited and reproduced as needed in the new article."
+      },
+      {
+        "slug": "finite-quantum-beam-splitter",
+        "title": "Entanglement across the weights of a finite quantum beam splitter",
+        "description": "A quantum comparison across weights: for two periodized Gaussian inputs, this paper relates output entanglement to a shortest-vector parameter. Finitely many rational reference weights do not uniformly control all weights as the prime dimension grows."
       }
     ]
   },
@@ -54,7 +59,19 @@
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
     "teaser": "Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases.",
-    "description": "Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases."
+    "description": "Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases.",
+    "related": [
+      {
+        "slug": "polya-tree-burnside-mixing",
+        "title": "A mixing lower bound for the Pólya-tree Burnside sampler",
+        "description": "The Burnside sampler on unlabeled rooted trees has a total-variation lower bound from the centered star, proved using persistent repeated branches. This is a different state space and mechanism from the Dirichlet-recoloring estimates here."
+      },
+      {
+        "slug": "balanced-multislice-entropy",
+        "title": "Exact entropy constants for balanced multislices",
+        "description": "Another chain on colored words: this paper determines the exact pair conditional-entropy constant on a balanced multislice. Its transposition updates preserve every color count, whereas Burnside recoloring changes the histogram; the entropy constant is not a mixing bound for the Burnside chain."
+      }
+    ]
   },
   {
     "slug": "relative-logarithmic-sobolev",
@@ -80,7 +97,14 @@
     "license_heading": "Record license",
     "teaser": "A sharp bound on relative entropy in terms of the mean and variance of the relative score removes symmetry assumptions and yields optimal decay estimates for feedback Langevin dynamics.",
     "description": "A sharp bound on relative entropy in terms of the mean and variance of the relative score removes symmetry assumptions and yields optimal decay estimates for feedback Langevin dynamics.",
-    "abstract": "Let P be a smooth uniformly log-concave law on Euclidean space with bounded potential Hessian, and let Q satisfy a Poincaré inequality. We bound the relative entropy of Q with respect to P by a weighted sum of the squared mean and the variance of the relative score. The fluctuation coefficient is the sharp coefficient of Fathi, Indrei and Ledoux for symmetric laws. We obtain it without symmetry of either law or log-concavity of Q. Equality forces every difference between the two laws onto independent Gaussian factors with prescribed variances. When the mean score vanishes and the Poincaré constant of Q is at most the reciprocal of the reference curvature bound, the usual curvature coefficient is halved. This coefficient is approached by asymmetric laws on the plane that do not factor in any orthogonal coordinates and is unattained by distinct laws in the centered class. For Langevin dynamics with feedback proportional to the expected gradient of the reference potential, the inequality gives the optimal uniform entropy decay rate and, at unit feedback, the exact worst-case entropy ratio at each time."
+    "abstract": "Let P be a smooth uniformly log-concave law on Euclidean space with bounded potential Hessian, and let Q satisfy a Poincaré inequality. We bound the relative entropy of Q with respect to P by a weighted sum of the squared mean and the variance of the relative score. The fluctuation coefficient is the sharp coefficient of Fathi, Indrei and Ledoux for symmetric laws. We obtain it without symmetry of either law or log-concavity of Q. Equality forces every difference between the two laws onto independent Gaussian factors with prescribed variances. When the mean score vanishes and the Poincaré constant of Q is at most the reciprocal of the reference curvature bound, the usual curvature coefficient is halved. This coefficient is approached by asymmetric laws on the plane that do not factor in any orthogonal coordinates and is unattained by distinct laws in the centered class. For Langevin dynamics with feedback proportional to the expected gradient of the reference potential, the inequality gives the optimal uniform entropy decay rate and, at unit feedback, the exact worst-case entropy ratio at each time.",
+    "related": [
+      {
+        "slug": "partial-gaussian-splitting",
+        "title": "Partial Gaussian splitting in quadratic Wasserstein distance",
+        "description": "A related Gaussian rigidity result: small Poincaré deficits imply a quantitative bound on quadratic transport to a Gaussian factor times the actual complementary marginal. This treats approximate splitting of one law rather than equality pairs in a relative-entropy inequality."
+      }
+    ]
   },
   {
     "slug": "rubiks-cube-return-moments",
@@ -160,7 +184,14 @@
     "teaser": "The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.",
     "description": "The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.",
     "abstract": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension p. For each available weight ratio r, let N be the least value of a^2+b^2 among nonzero integer pairs satisfying a\\equiv rb\\pmod p. We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within 1.68 nats of \\log N. The error decreases exponentially in p/N when this ratio grows. At a fixed reduced rational weight a/b with ab\\ne0, consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals a^2+b^2-1 for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to p. Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights.",
-    "abstract_tex": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension \\(p\\). For each available weight ratio \\(r\\), let \\(N\\) be the least value of \\(a^2+b^2\\) among nonzero integer pairs satisfying \\(a\\equiv rb\\pmod p\\). We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within \\(1.68\\) nats of \\(\\log N\\). The error decreases exponentially in \\(p/N\\) when this ratio grows. At a fixed reduced rational weight \\(a/b\\) with \\(ab\\ne0\\), consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals \\(a^2+b^2-1\\) for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to \\(p\\). Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights."
+    "abstract_tex": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension \\(p\\). For each available weight ratio \\(r\\), let \\(N\\) be the least value of \\(a^2+b^2\\) among nonzero integer pairs satisfying \\(a\\equiv rb\\pmod p\\). We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within \\(1.68\\) nats of \\(\\log N\\). The error decreases exponentially in \\(p/N\\) when this ratio grows. At a fixed reduced rational weight \\(a/b\\) with \\(ab\\ne0\\), consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals \\(a^2+b^2-1\\) for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to \\(p\\). Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights.",
+    "related": [
+      {
+        "slug": "sharp-sum-difference-exponents",
+        "title": "The sharp rate for sum-difference exponents with boundedly many rational slopes",
+        "description": "A classical comparison across slopes: this paper gives sharp entropy bounds for rational projections in terms of Tao’s rational complexity. The variables and complexity parameter differ from the coherent finite-field outputs and modular shortest-vector parameter here."
+      }
+    ]
   },
   {
     "slug": "two-to-three-action-experiments",
@@ -572,7 +603,14 @@
     "license_heading": "Record license",
     "teaser": "Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.",
     "description": "Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.",
-    "status_note": "Zenodo lists CC BY 4.0; the deposited source README states CC BY-NC 4.0. Consult the linked record and source archive for their licence statements."
+    "status_note": "Zenodo lists CC BY 4.0; the deposited source README states CC BY-NC 4.0. Consult the linked record and source archive for their licence statements.",
+    "related": [
+      {
+        "slug": "fixed-alphabet-burnside-mixing",
+        "title": "Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings",
+        "description": "For coordinate-permutation Burnside chains on words, this paper determines the worst-start chi-square mixing order and extends it to Dirichlet recolorings. The word-chain result does not give a matching upper bound for the tree sampler."
+      }
+    ]
   },
   {
     "slug": "balanced-multislice-entropy",
@@ -597,7 +635,14 @@
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
     "teaser": "An exact entropy constant for balanced multislices establishes the balanced case of the multicolour formula proposed by Bristiel and Caputo.",
-    "description": "An exact entropy constant for balanced multislices establishes the balanced case of the multicolour formula proposed by Bristiel and Caputo."
+    "description": "An exact entropy constant for balanced multislices establishes the balanced case of the multicolour formula proposed by Bristiel and Caputo.",
+    "related": [
+      {
+        "slug": "fixed-alphabet-burnside-mixing",
+        "title": "Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings",
+        "description": "Another chain on colored words: this paper determines the worst-start chi-square mixing order for Burnside recoloring on the full word space. Unlike transpositions on a multislice, these updates change the color histogram, so the two results concern different chains."
+      }
+    ]
   },
   {
     "slug": "sum-difference-exponents",
@@ -922,7 +967,14 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Let \\(\\mu=e^{-V}\\,dx\\) be a smooth probability measure on \\(\\mathbb{R}^n\\) with \\(\\nabla^2V\\succeq I_n\\). For \\(1\\le k\\le n\\), suppose that \\(u_1,\\ldots,u_k\\) are centered, variance-one Sobolev functions whose \\(k\\) gradients are orthogonal in \\(L^2(\\mu)\\), and let \\[D=\\sum_{i=1}^k\\left(\\int|\\nabla u_i|^2\\,d\\mu-1\\right).\\] We prove that there is a \\(k\\)-dimensional subspace \\(E\\) for which the squared quadratic Wasserstein distance from \\(\\mu\\) to the product of a standard Gaussian on \\(E\\), translated by the projected mean, and the actual marginal of \\(\\mu\\) on \\(E^\\perp\\) is at most \\(15D\\). The estimate has no ambient-dimension factor and requires no smallness assumption on \\(D\\). The proof combines the Caffarelli contraction and Gaussian near-affinity estimates with a simultaneous selection of \\(k\\) directions and an explicit coupling that preserves the complementary marginal.",
-    "teaser": "Nearly extremal directions for the Poincaré inequality yield an approximate Gaussian factor in quadratic Wasserstein distance. The estimate has no ambient-dimension factor."
+    "teaser": "Nearly extremal directions for the Poincaré inequality yield an approximate Gaussian factor in quadratic Wasserstein distance. The estimate has no ambient-dimension factor.",
+    "related": [
+      {
+        "slug": "relative-logarithmic-sobolev",
+        "title": "A sharp relative logarithmic Sobolev inequality without symmetry",
+        "description": "A related Gaussian rigidity result: equality in a relative logarithmic Sobolev bound forces the differences between two laws onto independent Gaussian factors. This classifies exact equality pairs under its own hypotheses; it does not supply the quantitative transport estimate here."
+      }
+    ]
   },
   {
     "slug": "dual-total-correlation-box-bound",
@@ -1002,7 +1054,14 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Let \\(C_k\\) be the cyclovariety associated with all \\(k\\)-th roots of unity in the construction of Cornelissen, Hokken and Ringeling. We prove, for every integer \\(k\\ge2\\), \\[m(C_k)\\ge\\frac{1}{6}\\log k-\\frac{1}{4}+\\frac{1}{3k}-\\frac{1}{12k^2}.\\] Together with the known upper bound, this gives \\(m(C_k)\\asymp\\log k\\) uniformly in \\(k\\), and proves their Conjecture 9.2.1 for every odd integer \\(n>1\\). The proof combines Jensen’s formula, an elementary count of balanced quadruples of roots of unity, and the classical second-moment tail inequality. Only the second and fourth moments of the associated Laurent polynomial are needed; no independence among its monomials is assumed.",
-    "teaser": "A uniform logarithmic lower bound for the Mahler measure of cyclovarieties proves the odd-integer case of Cornelissen, Hokken and Ringeling’s conjecture."
+    "teaser": "A uniform logarithmic lower bound for the Mahler measure of cyclovarieties proves the odd-integer case of Cornelissen, Hokken and Ringeling’s conjecture.",
+    "related": [
+      {
+        "slug": "cyclovariety-mahler-exposition",
+        "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures: Expanded mathematical exposition",
+        "description": "This explanatory companion develops the same principal lower bound through cyclotomic coordinates, the Jensen identity and exact moment counts, with worked examples and figures."
+      }
+    ]
   },
   {
     "slug": "integer-necklace-ring",
@@ -1071,7 +1130,14 @@
     ],
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is \\(2-\\delta\\) lies within \\(C\\sqrt{\\delta}\\) of such an equality pair, where \\(C\\) is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent \\(1/2\\) is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order \\(\\delta\\). The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential."
+    "abstract_tex": "The Böttcher–Wenzel inequality bounds the squared Frobenius norm of the commutator of two Frobenius-unit matrices by two. Its real equality cases consist of pairs supported on a common two-dimensional subspace, with traceless, orthogonal restrictions. We give a direct proof that a real pair whose squared commutator norm is \\(2-\\delta\\) lies within \\(C\\sqrt{\\delta}\\) of such an equality pair, where \\(C\\) is independent of the matrix size. The distance uses the product Frobenius norm, neither matrix is required to be symmetric or normal, and no smallness assumption is imposed on the deficit. The exponent \\(1/2\\) is optimal, already in dimension three. The proof begins with Audenaert’s singular-value refinement, which provides a common subspace of dimension at most eight on which both matrices can be compressed. The retained commutator is orthogonal to the terms linear in the compression errors, so the normalized compressed pair has deficit of order \\(\\delta\\). The remaining fixed-dimensional estimate follows from an explicit second-variation calculation: the deficit grows quadratically in directions transverse to the equality set. Compactness completes this estimate, and the compression argument combines only the constants for dimensions two through eight. The resulting universal constant is existential.",
+    "related": [
+      {
+        "slug": "golden-thompson-qubit-chains",
+        "title": "A commutator estimate for the Golden–Thompson gap in qubit chains",
+        "description": "A related use of the squared commutator: the qubit-chain paper bounds the Golden–Thompson trace gap at high temperature. Its target is a trace-exponential gap, while the stability estimate here measures distance to a commutator equality pair."
+      }
+    ]
   },
   {
     "slug": "hidden-star-networks",
@@ -1113,7 +1179,14 @@
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "For a finite qubit chain with bounded nearest-neighbor interactions, split the interaction sum into its odd and even bond layers \\(A\\) and \\(B\\). We compare the logarithmic trace gap \\(F(\\beta)=\\log\\{\\tau(e^{\\beta A}e^{\\beta B})/\\tau(e^{\\beta(A+B)})\\}\\) with \\(\\mathcal{E}=\\tau([A,B]^*[A,B])\\), where \\(\\tau\\) is the normalized trace. If every bond has operator norm at most \\(J\\), then \\(\\beta^4\\mathcal{E}/48\\le F(\\beta)\\le\\beta^4\\mathcal{E}/16\\) for \\(0\\le\\beta J\\le 1/16000\\). The constants and interval are independent of chain length and remain valid when local commutator contributions nearly cancel. The proof retains two occurrences of the full commutator in an ordered-cumulant expansion before applying local estimates. A spanning-tree bound and a matrix row-and-column estimate then control the full Taylor remainder relative to \\(\\mathcal{E}\\). The result gives a one-step partition-function certificate and a converse on the stated high-temperature interval. An exactly solvable four-site example illustrates the role of cancellation.",
-    "teaser": "A two-sided estimate controls the Golden–Thompson gap in a qubit chain at high temperature. The bounds depend on the commutator of the two bond layers and hold uniformly in the chain length."
+    "teaser": "A two-sided estimate controls the Golden–Thompson gap in a qubit chain at high temperature. The bounds depend on the commutator of the two bond layers and hold uniformly in the chain length.",
+    "related": [
+      {
+        "slug": "bottcher-wenzel-stability",
+        "title": "Dimension-independent stability of the real Böttcher–Wenzel inequality",
+        "description": "A related commutator estimate for real matrices: near equality in the Böttcher–Wenzel bound forces proximity to its equality set in Frobenius norm. This is an extremal stability problem rather than a high-temperature trace estimate."
+      }
+    ]
   },
   {
     "slug": "spectral-rounding-orthogonal-synchronization",
@@ -1170,6 +1243,13 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "For the cyclovarieties \\(C_k\\) of Cornelissen, Hokken and Ringeling, we prove \\[m(C_k)\\ge\\frac{1}{6}\\log k-\\frac{1}{4}+\\frac{1}{3k}-\\frac{1}{12k^2}\\qquad(k\\ge2).\\] Together with the known upper bound, this gives uniform logarithmic growth and proves their Conjecture 9.2.1 for every odd integer \\(n>1\\). This exposition develops the proof from its algebraic, analytic and probabilistic ingredients. We explain how cyclotomic coordinates preserve additive relations, derive the extra-variable Jensen identity with its integrability justification, count the second and fourth moments exactly, and obtain both a uniform comparison and the explicit lower bound. The monomials may be dependent. Figures illustrate the exact constructions and estimates; no numerical experiment is used as evidence for the theorem.",
-    "teaser": "An expanded account of the cyclovariety Mahler measure bound, with worked examples and figures explaining the cyclotomic coordinates, Jensen identity, and moment count."
+    "teaser": "An expanded account of the cyclovariety Mahler measure bound, with worked examples and figures explaining the cyclotomic coordinates, Jensen identity, and moment count.",
+    "related": [
+      {
+        "slug": "cyclovariety-mahler-measures",
+        "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures",
+        "description": "The research preprint presents the same principal lower bound in a shorter proof. The linked revised version retains the theorem and constants explained here."
+      }
+    ]
   }
 ]

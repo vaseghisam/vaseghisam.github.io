@@ -13,7 +13,7 @@ from discovery import markup, rss_feed, update_manifest
 ROOT = Path(__file__).resolve().parent
 BASE = "https://vaseghisam.github.io"
 AUTHOR = "Sam Vaseghi"
-CATALOGUE_UPDATED = "2026-12-05"
+CATALOGUE_UPDATED = "2026-12-07"
 ORCID = "https://orcid.org/0009-0006-4105-1949"
 EMAIL = "sam.vaseghi@wisehouse-publishing.com"
 CATALOGUE_DESCRIPTION = (
@@ -183,7 +183,8 @@ def paper_page(paper: dict) -> str:
             f'{esc(item["description"])}</p>'
             for item in paper["related"]
         )
-        related = f'<section aria-label="Related papers"><h2>Related paper</h2>{links}</section>'
+        heading = "Related paper" if len(paper["related"]) == 1 else "Related papers"
+        related = f'<section aria-label="Related papers"><h2>{heading}</h2>{links}</section>'
     abstract_tex = paper.get("abstract_tex")
     if abstract_tex:
         extra += """
