@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
+    <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24972059</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 2.0 — An explicit positive operator has summable entries, yet every positive rank-one expansion has infinite total entrywise norm. Its first m blocks have entrywise error at most 2⁻ᵐ and minimum expansion cost between m/3 and m.</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
     <title>Which sum should we form first?</title>
     <link>https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/</link>
     <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/which-sum-should-we-form-first/</guid>
@@ -276,14 +284,6 @@
     <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.0 — An algorithm samples smooth integers nearly uniformly and returns their exact prime factorizations. Its expected bit complexity is polynomial in the input size and the requested precision.</description>
     <category>Algebra and number theory</category>
-  </item>
-  <item>
-    <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
-    <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.23865552</guid>
-    <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — Explicit rational projectors show that the cost of a positive rank-one factorization can exceed the entrywise matrix norm by a growing factor.</description>
-    <category>Matrices and spectral methods</category>
   </item>
   <item>
     <title>Partial Gaussian splitting in quadratic Wasserstein distance</title>

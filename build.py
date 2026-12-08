@@ -168,6 +168,11 @@ def paper_page(paper: dict) -> str:
     else:
         cite = f'{AUTHOR}. {title}. {citation_type}, {year}. See the linked Zenodo record for its current citation.'
     record_label = paper.get("record_label", "Read the Zenodo record")
+    concept_doi = paper.get("concept_doi")
+    latest = (
+        f'<div><dt>Latest edition</dt><dd><a href="https://doi.org/{esc(concept_doi)}">View on Zenodo</a></dd></div>'
+        if concept_doi else ""
+    )
     pdf_button = f'<a class="button secondary" href="{quote(pdf)}" type="application/pdf">Read PDF copy <span aria-hidden="true">↗</span></a>' if pdf else ""
     license_url = paper.get("license_url")
     license_record = (
@@ -199,7 +204,7 @@ def paper_page(paper: dict) -> str:
     <header class="article-heading"><p class="eyebrow accent">{esc(paper['kind'])} · {esc(paper['group'])}</p><h1>{esc(title)}</h1><p class="byline"><span class="citation_author">{esc(AUTHOR)}</span> <span class="byline-separator" aria-hidden="true">·</span> Wisehouse Science Communication Lab, Wisehouse AB</p></header>
     <div class="article-layout">
       <div class="article-main"><h2>Abstract</h2><p class="abstract">{esc(abstract)}</p><h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}<div class="citation"><h2>Citation</h2><p>{esc(cite)}</p></div></div>
-      <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{license_record}</dl><div class="aside-actions"><a class="button primary" href="{esc(paper['record'])}">{esc(record_label)} <span aria-hidden="true">↗</span></a>{pdf_button}</div>{note}</aside>
+      <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl><div class="aside-actions"><a class="button primary" href="{esc(paper['record'])}">{esc(record_label)} <span aria-hidden="true">↗</span></a>{pdf_button}</div>{note}</aside>
     </div>
     <p class="back-link"><a href="/#papers">← Back to all papers</a></p>
   </article>
