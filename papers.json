@@ -164,10 +164,10 @@
     "group": "Mathematical physics",
     "kind": "Research preprint",
     "title": "Entanglement across the weights of a finite quantum beam splitter",
-    "version": "1.0",
-    "version_date": "2026-12-02",
-    "record": "https://zenodo.org/records/24747570",
-    "doi": "10.5281/zenodo.24747570",
+    "version": "2.0",
+    "version_date": "2026-12-08",
+    "record": "https://zenodo.org/records/24980298",
+    "doi": "10.5281/zenodo.24980298",
     "pdf": "paper.pdf",
     "keywords": [
       "Quantum convolution",
@@ -176,22 +176,29 @@
       "Rényi entropy",
       "Single-copy entanglement",
       "Periodized Gaussian",
-      "Lattice reduction"
+      "Lattice reduction",
+      "Gaussian Gabor frames"
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
-    "teaser": "The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.",
-    "description": "The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.",
-    "abstract": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension p. For each available weight ratio r, let N be the least value of a^2+b^2 among nonzero integer pairs satisfying a\\equiv rb\\pmod p. We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within 1.68 nats of \\log N. The error decreases exponentially in p/N when this ratio grows. At a fixed reduced rational weight a/b with ab\\ne0, consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals a^2+b^2-1 for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to p. Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights.",
-    "abstract_tex": "How much can the entanglement of two prescribed inputs change when only the weight of a finite quantum beam splitter varies? We take two copies of the periodized Gaussian in odd prime dimension \\(p\\). For each available weight ratio \\(r\\), let \\(N\\) be the least value of \\(a^2+b^2\\) among nonzero integer pairs satisfying \\(a\\equiv rb\\pmod p\\). We prove that every marginal Rényi entropy, including the min-entropy and the logarithm of the Schmidt rank, lies within \\(1.68\\) nats of \\(\\log N\\). The error decreases exponentially in \\(p/N\\) when this ratio grows. At a fixed reduced rational weight \\(a/b\\) with \\(ab\\ne0\\), consider the largest Schmidt rank of a maximally entangled pair obtainable with certainty from one output by local operations and classical communication. This rank equals \\(a^2+b^2-1\\) for all sufficiently large primes at which the weight is available. At a positive fraction of the available weights, the same inputs yield a rank proportional to \\(p\\). Consequently, the entropies at any fixed finite list of rational weights cannot give a locally bounded, dimension-independent upper bound for the entropies at all weights.",
+    "teaser": "A classical Gaussian Gabor bound controls the entanglement yield of two prescribed qudit inputs. Three settings give zero, two and six exact Bell pairs in dimension 241.",
+    "description": "A classical Gaussian Gabor bound controls the entanglement yield of two prescribed qudit inputs. Three settings give zero, two and six exact Bell pairs in dimension 241.",
+    "abstract": "In prime dimension 241, three weights of a finite quantum beam splitter give exact single-copy yields of zero, two and six Bell pairs on two copies of the same periodized Gaussian. For an admissible ratio r in dimension p, let N be the least squared length of a nonzero integer vector (b,a) with a ≡ rb (mod p). We identify a factor of the bipartite coefficient matrix with a finite block of a Gaussian Gabor system. The Tolimieri–Orr upper bound, in Janssen’s rational-lattice representation, shows that all marginal Rényi entropies approach log N with exponentially small error as p/N grows. A separate estimate on lattice cosets bounds the error by 1.189 nats uniformly. The Gaussian lower frame bound gives source Schmidt rank exactly N whenever N < p. At a fixed reduced nonzero rational weight a/b, the largest maximally entangled target rank obtainable from one output with certainty by local operations and classical communication is a²+b²−1 for all sufficiently large compatible primes. A positive fraction of settings yield target ranks proportional to p on the same inputs.",
+    "abstract_tex": "In prime dimension 241, three weights of a finite quantum beam splitter give exact single-copy yields of zero, two and six Bell pairs on two copies of the same periodized Gaussian. For an admissible ratio \\(r\\) in dimension \\(p\\), let \\(N\\) be the least squared length of a nonzero integer vector \\((b,a)\\) with \\(a\\equiv rb\\pmod p\\). We identify a factor of the bipartite coefficient matrix with a finite block of a Gaussian Gabor system. The Tolimieri–Orr upper bound, in Janssen’s rational-lattice representation, shows that all marginal Rényi entropies approach \\(\\log N\\) with exponentially small error as \\(p/N\\) grows. A separate estimate on lattice cosets bounds the error by \\(1.189\\) nats uniformly. The Gaussian lower frame bound gives source Schmidt rank exactly \\(N\\) whenever \\(N<p\\). At a fixed reduced nonzero rational weight \\(a/b\\), the largest maximally entangled target rank obtainable from one output with certainty by local operations and classical communication is \\(a^2+b^2-1\\) for all sufficiently large compatible primes. A positive fraction of settings yield target ranks proportional to \\(p\\) on the same inputs.",
     "related": [
       {
         "slug": "sharp-sum-difference-exponents",
         "title": "The sharp rate for sum-difference exponents with boundedly many rational slopes",
         "description": "A classical comparison across slopes: this paper gives sharp entropy bounds for rational projections in terms of Tao’s rational complexity. The variables and complexity parameter differ from the coherent finite-field outputs and modular shortest-vector parameter here."
       }
-    ]
+    ],
+    "concept_doi": "10.5281/zenodo.24747569",
+    "status_note": "Version 2.0 credits the classical Gaussian Gabor estimate, establishes source Schmidt rank N for N < p, and includes an integer certificate for the exact target rank 96 at dimension 241 and weight 11. The analytic bounds in version 1.0 already give the six-Bell-pair count.",
+    "research_note": {
+      "slug": "how-many-bell-pairs-can-one-setting-give-us",
+      "title": "How many Bell pairs can one beam-splitter setting give us?"
+    }
   },
   {
     "slug": "two-to-three-action-experiments",

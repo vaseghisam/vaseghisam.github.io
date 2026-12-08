@@ -190,6 +190,10 @@ def paper_page(paper: dict) -> str:
         )
         heading = "Related paper" if len(paper["related"]) == 1 else "Related papers"
         related = f'<section aria-label="Related papers"><h2>{heading}</h2>{links}</section>'
+    research_note = ""
+    if paper.get("research_note"):
+        item = paper["research_note"]
+        research_note = f'<p><a href="/research-notes/{quote(item["slug"])}/">{esc(item["title"])}</a></p>'
     abstract_tex = paper.get("abstract_tex")
     if abstract_tex:
         extra += """
@@ -203,7 +207,7 @@ def paper_page(paper: dict) -> str:
     <p class="breadcrumb"><a href="/#papers">All papers</a><span aria-hidden="true">/</span>{esc(paper['group'])}</p>
     <header class="article-heading"><p class="eyebrow accent">{esc(paper['kind'])} · {esc(paper['group'])}</p><h1>{esc(title)}</h1><p class="byline"><span class="citation_author">{esc(AUTHOR)}</span> <span class="byline-separator" aria-hidden="true">·</span> Wisehouse Science Communication Lab, Wisehouse AB</p></header>
     <div class="article-layout">
-      <div class="article-main"><h2>Abstract</h2><p class="abstract">{esc(abstract)}</p><h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}<div class="citation"><h2>Citation</h2><p>{esc(cite)}</p></div></div>
+      <div class="article-main"><h2>Abstract</h2><p class="abstract">{esc(abstract)}</p><h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}{research_note}<div class="citation"><h2>Citation</h2><p>{esc(cite)}</p></div></div>
       <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl><div class="aside-actions"><a class="button primary" href="{esc(paper['record'])}">{esc(record_label)} <span aria-hidden="true">↗</span></a>{pdf_button}</div>{note}</aside>
     </div>
     <p class="back-link"><a href="/#papers">← Back to all papers</a></p>

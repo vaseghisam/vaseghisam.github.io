@@ -11,5 +11,19 @@
       "Tunstall coding",
       "Renewal theory"
     ]
+  },
+  {
+    "slug": "how-many-bell-pairs-can-one-setting-give-us",
+    "title": "How many Bell pairs can one beam-splitter setting give us?",
+    "description": "How the same two Gaussian inputs give zero, two or six guaranteed Bell pairs, and how a classical Gabor estimate determines the yield.",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "keywords": [
+      "Quantum information",
+      "Entanglement",
+      "Finite quantum beam splitter",
+      "Gabor frames",
+      "Single-copy conversion"
+    ]
   }
 ]

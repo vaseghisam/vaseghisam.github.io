@@ -138,6 +138,9 @@ input[type=search] { width: 100%; height: 48px; margin-top: 9px; border: 1px sol
 .note-body p { margin: 0 0 1.15em; }
 .note-body h2 { margin: 1.55em 0 .5em; color: var(--ink); font: 500 clamp(1.5rem, 3vw, 2rem)/1.25 var(--serif); letter-spacing: -.025em; }
 .note-body p:has(> math[display="block"]) { max-width: 100%; padding-block: .35em; overflow-x: auto; }
+.note-table { width: 100%; margin: 1.4em 0; border-collapse: collapse; font: .9rem/1.5 var(--sans); }
+.note-table th, .note-table td { padding: .65em .5em; border-bottom: 1px solid var(--line); vertical-align: top; }
+.note-table th { color: var(--ink); text-align: left; }
 .note-footer { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 18px; }
 @media (max-width: 850px) {
   .hero { grid-template-columns: 1fr; min-height: 0; padding-block: 75px; }

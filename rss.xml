@@ -6,6 +6,22 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Entanglement across the weights of a finite quantum beam splitter</title>
+    <link>https://vaseghisam.github.io/papers/finite-quantum-beam-splitter/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.24980298</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 2.0 — A classical Gaussian Gabor bound controls the entanglement yield of two prescribed qudit inputs. Three settings give zero, two and six exact Bell pairs in dimension 241.</description>
+    <category>Mathematical physics</category>
+  </item>
+  <item>
+    <title>How many Bell pairs can one beam-splitter setting give us?</title>
+    <link>https://vaseghisam.github.io/research-notes/how-many-bell-pairs-can-one-setting-give-us/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/how-many-bell-pairs-can-one-setting-give-us/</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How the same two Gaussian inputs give zero, two or six guaranteed Bell pairs, and how a classical Gabor estimate determines the yield.</description>
+    <category>Research notes</category>
+  </item>
+  <item>
     <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
     <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.24972059</guid>
@@ -52,14 +68,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.0 — The formulas in Dalí’s homage to René Thom lead to swallowtail geometry through collisions of stationary points. The essay distinguishes this geometry from a test based on stationary height.</description>
     <category>Mathematical modelling</category>
-  </item>
-  <item>
-    <title>Entanglement across the weights of a finite quantum beam splitter</title>
-    <link>https://vaseghisam.github.io/papers/finite-quantum-beam-splitter/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24747570</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — The same Gaussian inputs can produce very different entanglement at different beam-splitter weights. A finite list of rational weights cannot control all weights independently of dimension.</description>
-    <category>Mathematical physics</category>
   </item>
   <item>
     <title>Local return moments and certified random-solving times for Rubik&#x27;s Cube</title>
