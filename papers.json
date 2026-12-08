@@ -931,23 +931,26 @@
     "title": "Deterministic gaps between positive factorization cost and the entrywise norm",
     "group": "Matrices and spectral methods",
     "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-11-01",
-    "record": "https://zenodo.org/records/23865552",
-    "doi": "10.5281/zenodo.23865552",
+    "version": "2.0",
+    "version_date": "2026-12-08",
+    "record": "https://zenodo.org/records/24972059",
+    "doi": "10.5281/zenodo.24972059",
     "concept_doi": "10.5281/zenodo.23865551",
     "pdf": "paper.pdf",
-    "abstract": "For a positive-semidefinite matrix, the sum of the squared ℓ₁ norms of its positive rank-one factors is at least the entrywise absolute sum of the matrix. We construct rational orthogonal projectors for which the minimum factorization cost exceeds this lower bound by a growing factor. Applying the deterministic almost Euclidean subspaces of Guruswami, Lee and Razborov gives an algorithm using polynomially many bit operations in the matrix dimension n, with ratio at least √n exp[−O(log log n · log log log n)]. The estimate holds for both real and complex factorizations. The proof uses the fact that positivity confines every factor to the projector range, together with a trace estimate; complexification preserves the subspace inequality without loss. An elementary construction from additive characters of the cubic graph over F_q, where q = 2^s, gives rank-q projectors in dimension q² with ratio at least √q/3. These elementary projectors also specify a rational positive operator with absolutely summable entries for which every countable positive rank-one factorization has infinite total squared ℓ₁ cost.",
+    "abstract": "Balan and Jiang proved that a positive operator can have absolutely summable matrix entries even though every positive rank-one expansion has infinite total entrywise norm. We construct such an operator by specifying each of its entries as a finite Fourier sum or zero. Its blocks are rational orthogonal projectors in dimension n = q², where q is a power of two. The least cost of a positive rank-one expansion is of order n^(1/4) times the entrywise norm of the projector. The lower bound holds for every Parseval frame of its range. Keeping the first m blocks gives an entrywise error at most 2⁻ᵐ, while the least cost of expanding that truncation lies between m/3 and m. To obtain larger finite-dimensional gaps, we use the almost Euclidean subspaces of Guruswami, Lee and Razborov. In every sufficiently large dimension n we construct a rational projector of rank at least n/2 deterministically in polynomial time, with ratio at least n^(1/2 − o(1)). Every nonzero orthogonal projector in dimension n has ratio at most √n. The estimates hold for real and complex factors.",
     "keywords": [
       "positive-semidefinite factorization",
       "entrywise matrix norm",
       "almost Euclidean subspaces",
       "deterministic construction",
-      "absolutely summable operators"
+      "absolutely summable operators",
+      "Parseval frames",
+      "positive rank-one expansions",
+      "Fourier projections"
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "For a positive-semidefinite matrix, the sum of the squared \\(\\ell_1\\) norms of its positive rank-one factors is at least the entrywise absolute sum of the matrix. We construct rational orthogonal projectors for which the minimum factorization cost exceeds this lower bound by a growing factor. Applying the deterministic almost Euclidean subspaces of Guruswami, Lee and Razborov gives an algorithm using polynomially many bit operations in the matrix dimension \\(n\\), with ratio at least \\(\\sqrt n\\exp[-O(\\log\\log n\\,\\log\\log\\log n)]\\). The estimate holds for both real and complex factorizations. The proof uses the fact that positivity confines every factor to the projector range, together with a trace estimate; complexification preserves the subspace inequality without loss. An elementary construction from additive characters of the cubic graph over \\(\\mathbb{F}_q\\), where \\(q=2^s\\), gives rank-\\(q\\) projectors in dimension \\(q^2\\) with ratio at least \\(q^{1/2}/3\\). These elementary projectors also specify a rational positive operator with absolutely summable entries for which every countable positive rank-one factorization has infinite total squared \\(\\ell_1\\) cost.",
-    "teaser": "Explicit rational projectors show that the cost of a positive rank-one factorization can exceed the entrywise matrix norm by a growing factor."
+    "abstract_tex": "Balan and Jiang proved that a positive operator can have absolutely summable matrix entries even though every positive rank-one expansion has infinite total entrywise norm. We construct such an operator by specifying each of its entries as a finite Fourier sum or zero. Its blocks are rational orthogonal projectors in dimension \\(n=q^2\\), where \\(q\\) is a power of two. The least cost of a positive rank-one expansion is of order \\(n^{1/4}\\) times the entrywise norm of the projector. The lower bound holds for every Parseval frame of its range. Keeping the first \\(m\\) blocks gives an entrywise error at most \\(2^{-m}\\), while the least cost of expanding that truncation lies between \\(m/3\\) and \\(m\\). To obtain larger finite-dimensional gaps, we use the almost Euclidean subspaces of Guruswami, Lee and Razborov. In every sufficiently large dimension \\(n\\) we construct a rational projector of rank at least \\(n/2\\) deterministically in polynomial time, with ratio at least \\(n^{1/2-o(1)}\\). Every nonzero orthogonal projector in dimension \\(n\\) has ratio at most \\(\\sqrt n\\). The estimates hold for real and complex factors.",
+    "teaser": "An explicit positive operator has summable entries, yet every positive rank-one expansion has infinite total entrywise norm. Its first m blocks have entrywise error at most 2⁻ᵐ and minimum expansion cost between m/3 and m."
   },
   {
     "slug": "partial-gaussian-splitting",
