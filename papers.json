@@ -935,6 +935,7 @@
     "version_date": "2026-11-01",
     "record": "https://zenodo.org/records/23865552",
     "doi": "10.5281/zenodo.23865552",
+    "concept_doi": "10.5281/zenodo.23865551",
     "pdf": "paper.pdf",
     "abstract": "For a positive-semidefinite matrix, the sum of the squared ℓ₁ norms of its positive rank-one factors is at least the entrywise absolute sum of the matrix. We construct rational orthogonal projectors for which the minimum factorization cost exceeds this lower bound by a growing factor. Applying the deterministic almost Euclidean subspaces of Guruswami, Lee and Razborov gives an algorithm using polynomially many bit operations in the matrix dimension n, with ratio at least √n exp[−O(log log n · log log log n)]. The estimate holds for both real and complex factorizations. The proof uses the fact that positivity confines every factor to the projector range, together with a trace estimate; complexification preserves the subspace inequality without loss. An elementary construction from additive characters of the cubic graph over F_q, where q = 2^s, gives rank-q projectors in dimension q² with ratio at least √q/3. These elementary projectors also specify a rational positive operator with absolutely summable entries for which every countable positive rank-one factorization has infinite total squared ℓ₁ cost.",
     "keywords": [
