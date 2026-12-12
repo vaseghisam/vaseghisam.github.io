@@ -10,7 +10,7 @@
     <link>https://vaseghisam.github.io/research-notes/why-can-every-factorization-of-the-same-matrix-be-expensive/</link>
     <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/why-can-every-factorization-of-the-same-matrix-be-expensive/</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <description>The identity matrix admits a cheap decomposition. A rational projector in dimension 256 forces every positive rank-one decomposition to cost at least one third more than the matrix itself.</description>
+    <description>A single rational projector shows how quantum coherence can be hidden in a mixture and why an exact model of a 256-channel covariance needs sources that each reach at least 86 sensors.</description>
     <category>Research notes</category>
   </item>
   <item>

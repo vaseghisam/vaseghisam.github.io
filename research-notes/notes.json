@@ -29,14 +29,16 @@
   {
     "slug": "why-can-every-factorization-of-the-same-matrix-be-expensive",
     "title": "Why can every factorization of the same matrix be expensive?",
-    "description": "The identity matrix admits a cheap decomposition. A rational projector in dimension 256 forces every positive rank-one decomposition to cost at least one third more than the matrix itself.",
+    "description": "A single rational projector shows how quantum coherence can be hidden in a mixture and why an exact model of a 256-channel covariance needs sources that each reach at least 86 sensors.",
     "published": "2026-12-12",
     "updated": "2026-12-12",
     "keywords": [
       "Positive semidefinite matrices",
       "Rank-one decompositions",
       "Entrywise norm",
-      "Fourier projectors"
+      "Fourier projectors",
+      "Quantum coherence",
+      "Sparse covariance models"
     ]
   }
 ]
