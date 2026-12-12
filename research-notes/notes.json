@@ -25,5 +25,18 @@
       "Gabor frames",
       "Single-copy conversion"
     ]
+  },
+  {
+    "slug": "why-can-every-factorization-of-the-same-matrix-be-expensive",
+    "title": "Why can every factorization of the same matrix be expensive?",
+    "description": "The identity matrix admits a cheap decomposition. A rational projector in dimension 256 forces every positive rank-one decomposition to cost at least one third more than the matrix itself.",
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "keywords": [
+      "Positive semidefinite matrices",
+      "Rank-one decompositions",
+      "Entrywise norm",
+      "Fourier projectors"
+    ]
   }
 ]
