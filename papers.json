@@ -938,26 +938,29 @@
     "title": "Deterministic gaps between positive factorization cost and the entrywise norm",
     "group": "Matrices and spectral methods",
     "kind": "Research preprint",
-    "version": "2.0",
-    "version_date": "2026-12-08",
-    "record": "https://zenodo.org/records/24972059",
-    "doi": "10.5281/zenodo.24972059",
+    "version": "4.0",
+    "version_date": "2026-12-11",
+    "record": "https://zenodo.org/records/25090762",
+    "doi": "10.5281/zenodo.25090762",
     "concept_doi": "10.5281/zenodo.23865551",
     "pdf": "paper.pdf",
-    "abstract": "Balan and Jiang proved that a positive operator can have absolutely summable matrix entries even though every positive rank-one expansion has infinite total entrywise norm. We construct such an operator by specifying each of its entries as a finite Fourier sum or zero. Its blocks are rational orthogonal projectors in dimension n = q², where q is a power of two. The least cost of a positive rank-one expansion is of order n^(1/4) times the entrywise norm of the projector. The lower bound holds for every Parseval frame of its range. Keeping the first m blocks gives an entrywise error at most 2⁻ᵐ, while the least cost of expanding that truncation lies between m/3 and m. To obtain larger finite-dimensional gaps, we use the almost Euclidean subspaces of Guruswami, Lee and Razborov. In every sufficiently large dimension n we construct a rational projector of rank at least n/2 deterministically in polynomial time, with ratio at least n^(1/2 − o(1)). Every nonzero orthogonal projector in dimension n has ratio at most √n. The estimates hold for real and complex factors.",
+    "abstract": "For a positive semidefinite matrix, the entrywise norm of a rank-one term xx* is ‖x‖₁². We construct rational orthogonal projectors for which every positive rank-one decomposition has total cost at least n^(1/2−o(1)) times the entrywise norm of the matrix. The construction uses the subspaces of Guruswami, Lee and Razborov, takes polynomial time in the dimension n, and gives rank at least n/2 for every sufficiently large n. The columns of any nonzero n × n orthogonal projector give an upper bound of √n on its cost-to-norm ratio. We also ask how much of a lower bound survives entrywise approximation. For a trace-class operator assembled from explicit finite Fourier projectors, we prove that the least cost of a positive approximant at error ε is of order log(1/ε). A finite quadratic form controls factors outside the Fourier ranges. It also shows that if every factor of an approximant uses at most k coordinates, then k ≥ c/ε for all sufficiently small ε, with an absolute constant c > 0. The bounds hold for real and complex factors.",
     "keywords": [
-      "positive-semidefinite factorization",
+      "Positive semidefinite factorization",
+      "positive rank-one decomposition",
       "entrywise matrix norm",
-      "almost Euclidean subspaces",
-      "deterministic construction",
-      "absolutely summable operators",
+      "approximation of positive operators",
       "Parseval frames",
-      "positive rank-one expansions",
-      "Fourier projections"
+      "Fourier projections",
+      "almost Euclidean subspaces"
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Balan and Jiang proved that a positive operator can have absolutely summable matrix entries even though every positive rank-one expansion has infinite total entrywise norm. We construct such an operator by specifying each of its entries as a finite Fourier sum or zero. Its blocks are rational orthogonal projectors in dimension \\(n=q^2\\), where \\(q\\) is a power of two. The least cost of a positive rank-one expansion is of order \\(n^{1/4}\\) times the entrywise norm of the projector. The lower bound holds for every Parseval frame of its range. Keeping the first \\(m\\) blocks gives an entrywise error at most \\(2^{-m}\\), while the least cost of expanding that truncation lies between \\(m/3\\) and \\(m\\). To obtain larger finite-dimensional gaps, we use the almost Euclidean subspaces of Guruswami, Lee and Razborov. In every sufficiently large dimension \\(n\\) we construct a rational projector of rank at least \\(n/2\\) deterministically in polynomial time, with ratio at least \\(n^{1/2-o(1)}\\). Every nonzero orthogonal projector in dimension \\(n\\) has ratio at most \\(\\sqrt n\\). The estimates hold for real and complex factors.",
-    "teaser": "An explicit positive operator has summable entries, yet every positive rank-one expansion has infinite total entrywise norm. Its first m blocks have entrywise error at most 2⁻ᵐ and minimum expansion cost between m/3 and m."
+    "abstract_tex": "For a positive semidefinite matrix, the entrywise norm of a rank-one term \\(xx^*\\) is \\(\\|x\\|_1^2\\). We construct rational orthogonal projectors for which every positive rank-one decomposition has total cost at least \\(n^{1/2-o(1)}\\) times the entrywise norm of the matrix. The construction uses the subspaces of Guruswami, Lee and Razborov, takes polynomial time in the dimension \\(n\\), and gives rank at least \\(n/2\\) for every sufficiently large \\(n\\). The columns of any nonzero \\(n\\times n\\) orthogonal projector give an upper bound of \\(\\sqrt n\\) on its cost-to-norm ratio. We also ask how much of a lower bound survives entrywise approximation. For a trace-class operator assembled from explicit finite Fourier projectors, we prove that the least cost of a positive approximant at error \\(\\varepsilon\\) is of order \\(\\log(1/\\varepsilon)\\). A finite quadratic form controls factors outside the Fourier ranges. It also shows that if every factor of an approximant uses at most \\(k\\) coordinates, then \\(k\\ge c/\\varepsilon\\) for all sufficiently small \\(\\varepsilon\\), with an absolute constant \\(c>0\\). The bounds hold for real and complex factors.",
+    "teaser": "Explicit rational projectors force every positive rank-one decomposition to have large total coordinate cost. For a separate operator, the least cost of a positive approximation grows logarithmically as the entrywise error decreases.",
+    "research_note": {
+      "slug": "why-can-every-factorization-of-the-same-matrix-be-expensive",
+      "title": "Why can every factorization of the same matrix be expensive?"
+    }
   },
   {
     "slug": "partial-gaussian-splitting",

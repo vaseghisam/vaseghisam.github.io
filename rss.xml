@@ -6,6 +6,22 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Why can every factorization of the same matrix be expensive?</title>
+    <link>https://vaseghisam.github.io/research-notes/why-can-every-factorization-of-the-same-matrix-be-expensive/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/why-can-every-factorization-of-the-same-matrix-be-expensive/</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The identity matrix admits a cheap decomposition. A rational projector in dimension 256 forces every positive rank-one decomposition to cost at least one third more than the matrix itself.</description>
+    <category>Research notes</category>
+  </item>
+  <item>
+    <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
+    <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.25090762</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 4.0 — Explicit rational projectors force every positive rank-one decomposition to have large total coordinate cost. For a separate operator, the least cost of a positive approximation grows logarithmically as the entrywise error decreases.</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
     <title>Entanglement across the weights of a finite quantum beam splitter</title>
     <link>https://vaseghisam.github.io/papers/finite-quantum-beam-splitter/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.24980298</guid>
@@ -20,14 +36,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <description>How the same two Gaussian inputs give zero, two or six guaranteed Bell pairs, and how a classical Gabor estimate determines the yield.</description>
     <category>Research notes</category>
-  </item>
-  <item>
-    <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
-    <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24972059</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 2.0 — An explicit positive operator has summable entries, yet every positive rank-one expansion has infinite total entrywise norm. Its first m blocks have entrywise error at most 2⁻ᵐ and minimum expansion cost between m/3 and m.</description>
-    <category>Matrices and spectral methods</category>
   </item>
   <item>
     <title>Which sum should we form first?</title>
