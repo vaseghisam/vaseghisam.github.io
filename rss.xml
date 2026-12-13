@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Geometric Substitutes for Positivity in Analytic Inversion</title>
+    <link>https://vaseghisam.github.io/research-notes/geometric-substitutes-for-positivity-in-analytic-inversion/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/geometric-substitutes-for-positivity-in-analytic-inversion/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A circular modulus condition replaces coefficient positivity and connects exact convergence radii of signed implicit series with sharp spectral bounds for paths and cycles.</description>
+    <category>Research notes</category>
+  </item>
+  <item>
     <title>Why can every factorization of the same matrix be expensive?</title>
     <link>https://vaseghisam.github.io/research-notes/why-can-every-factorization-of-the-same-matrix-be-expensive/</link>
     <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/why-can-every-factorization-of-the-same-matrix-be-expensive/</guid>

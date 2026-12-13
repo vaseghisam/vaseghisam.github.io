@@ -40,5 +40,20 @@
       "Quantum coherence",
       "Sparse covariance models"
     ]
+  },
+  {
+    "slug": "geometric-substitutes-for-positivity-in-analytic-inversion",
+    "title": "Geometric Substitutes for Positivity in Analytic Inversion",
+    "description": "A circular modulus condition replaces coefficient positivity and connects exact convergence radii of signed implicit series with sharp spectral bounds for paths and cycles.",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "keywords": [
+      "Complex analysis",
+      "Analytic inversion",
+      "Rouché’s theorem",
+      "Analytic combinatorics",
+      "Fejér–Riesz factorization",
+      "Spectral graph theory"
+    ]
   }
 ]
