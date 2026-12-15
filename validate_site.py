@@ -105,6 +105,11 @@ def main():
         canonical = BASE + f"/papers/{slug}/"
         expected[path] = (canonical, p, None)
         exact(path, paper_page(p))
+        editions = p["editions"]
+        check(editions[0]["doi"] == p["doi"] and editions[0]["date"] == p["version_date"]
+              and editions[0]["version"] == p.get("version", ""), f"{slug}: current edition mismatch")
+        ids = [e["doi"] for e in editions]
+        check(len(ids) == len(set(ids)) and p["concept_doi"] not in ids, f"{slug}: duplicate DOI")
         pdf = p.get("pdf")
         check(bool(pdf), f"{slug}: no local PDF")
         if pdf:

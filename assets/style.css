@@ -172,3 +172,8 @@ input[type=search] { width: 100%; height: 48px; margin-top: 9px; border: 1px sol
   .abstract { font-size: 1.04rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .paper-card { transition: none; } }
+
+.editions { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.editions ul { padding-left: 1.2rem; line-height: 1.85; }
+.editions a { text-decoration: underline; text-underline-offset: .18em; }
+.editions p { color: #455862; font-size: .95rem; line-height: 1.6; }

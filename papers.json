@@ -34,6 +34,14 @@
         "title": "Entanglement across the weights of a finite quantum beam splitter",
         "description": "A quantum comparison across weights: for two periodized Gaussian inputs, this paper relates output entanglement to a shortest-vector parameter. Finitely many rational reference weights do not uniformly control all weights as the prime dimension grows."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24858486",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24858487",
+        "date": "2026-12-05",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -41,13 +49,13 @@
     "title": "Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings",
     "group": "Probability and algorithms",
     "kind": "Research preprint",
-    "version": "2.0",
-    "version_date": "2026-12-04",
-    "record": "https://zenodo.org/records/24827498",
-    "doi": "10.5281/zenodo.24827498",
+    "version": "3.0",
+    "version_date": "2026-12-10",
+    "record": "https://zenodo.org/records/25068030",
+    "doi": "10.5281/zenodo.25068030",
     "pdf": "paper.pdf",
-    "abstract": "The coordinate-permutation Burnside chain recolors words of length n over a fixed alphabet. Its total-variation mixing time is logarithmic in n, but discrepancies at rare words can persist much longer in chi-square distance. For each fixed alphabet size k\\ge3, we prove that the worst-start chi-square mixing time has order n/\\log n, improving the previous linear upper bound and matching the known lower order. The same order holds when a permutation with j cycles receives weight \\theta^j for fixed \\theta>0. More generally, at each update draw an independent Dirichlet row for each original color and use it to recolor its coordinates independently. For every fixed positive parameter array whose row sums equal the corresponding column sums, we prove the same worst-start mixing order, including for nonreversible chains. It holds for every fixed L^p norm of the density error with 1<p\\le\\infty, including uniform relative error at individual words. The transpose array describes the reversed update. A trace involving the forward and reversed products reduces the upper bound to estimates on the overlap of two Dirichlet rows.",
-    "abstract_tex": "The coordinate-permutation Burnside chain recolors words of length \\(n\\) over a fixed alphabet. Its total-variation mixing time is logarithmic in \\(n\\), but discrepancies at rare words can persist much longer in chi-square distance. For each fixed alphabet size \\(k\\ge3\\), we prove that the worst-start chi-square mixing time has order \\(n/\\log n\\), improving the previous linear upper bound and matching the known lower order. The same order holds when a permutation with \\(j\\) cycles receives weight \\(\\theta^j\\) for fixed \\(\\theta>0\\). More generally, at each update draw an independent Dirichlet row for each original color and use it to recolor its coordinates independently. For every fixed positive parameter array whose row sums equal the corresponding column sums, we prove the same worst-start mixing order, including for nonreversible chains. It holds for every fixed \\(L^p\\) norm of the density error with \\(1<p\\le\\infty\\), including uniform relative error at individual words. The transpose array describes the reversed update. A trace involving the forward and reversed products reduces the upper bound to estimates on the overlap of two Dirichlet rows.",
+    "abstract": "For the coordinate-permutation Burnside chain on words of length n, Diaconis, Lin and Ram asked whether the lower bound of order n/log n for chi-square mixing on a fixed alphabet of size k≥ 3 is attained. We prove a matching upper bound from every starting word. Thus a chain that mixes in order log n steps in total variation needs order n/log n steps for uniform relative accuracy at individual words. The same order holds when permutations are weighted by a fixed positive parameter per cycle. It also holds for recolorings governed by any fixed positive Dirichlet parameter array whose row sums equal the corresponding column sums. Such chains can be nonreversible. A trace of the product of the t-step kernel and its adjoint bounds the chi-square distance in terms of the moments of the overlap between rows of a random stochastic matrix. For these recolorings we also obtain the mixing order in every fixed density norm L^p with 1<p≤∞.",
+    "abstract_tex": "For the coordinate-permutation Burnside chain on words of length \\(n\\), Diaconis, Lin and Ram asked whether the lower bound of order \\(n/\\log n\\) for chi-square mixing on a fixed alphabet of size \\(k\\geq 3\\) is attained. We prove a matching upper bound from every starting word. Thus a chain that mixes in order \\(\\log n\\) steps in total variation needs order \\(n/\\log n\\) steps for uniform relative accuracy at individual words. The same order holds when permutations are weighted by a fixed positive parameter per cycle. It also holds for recolorings governed by any fixed positive Dirichlet parameter array whose row sums equal the corresponding column sums. Such chains can be nonreversible. A trace of the product of the \\(t\\)-step kernel and its adjoint bounds the chi-square distance in terms of the moments of the overlap between rows of a random stochastic matrix. For these recolorings we also obtain the mixing order in every fixed density norm \\(L^p\\) with \\(1<p\\leq\\infty\\).",
     "keywords": [
       "Burnside process",
       "chi-square mixing",
@@ -70,6 +78,25 @@
         "slug": "balanced-multislice-entropy",
         "title": "Exact entropy constants for balanced multislices",
         "description": "Another chain on colored words: this paper determines the exact pair conditional-entropy constant on a balanced multislice. Its transposition updates preserve every color count, whereas Burnside recoloring changes the histogram; the entropy constant is not a mixing bound for the Burnside chain."
+      }
+    ],
+    "release_note": "Adds a two-color example, separates the two upper-bound arguments and updates the literature comparison. The theorem statements are unchanged.",
+    "concept_doi": "10.5281/zenodo.24323935",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.25068030",
+        "date": "2026-12-10",
+        "version": "3.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24827498",
+        "date": "2026-12-04",
+        "version": "2.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24323936",
+        "date": "2026-11-17",
+        "version": "1.0"
       }
     ]
   },
@@ -104,6 +131,14 @@
         "title": "Partial Gaussian splitting in quadratic Wasserstein distance",
         "description": "A related Gaussian rigidity result: small Poincaré deficits imply a quantitative bound on quadratic transport to a Gaussian factor times the actual complementary marginal. This treats approximate splitting of one law rather than equality pairs in a relative-entropy inequality."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24834366",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24834367",
+        "date": "2026-12-04",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -132,7 +167,20 @@
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
     "description": "Exact return counts and a polynomial certificate bound mean random-solving times for the standard Rubik’s Cube to a narrow interval, without computing the full spectrum.",
-    "status_note": "Version 2.0 contains the revised proof and certified bounds. Accepted by Recreational Mathematics Magazine, as reported by the author on 4 December 2026. The linked file is the preprint."
+    "status_note": "Version 2.0 contains the revised proof and certified bounds. Accepted by Recreational Mathematics Magazine, as reported by the author on 4 December 2026. The linked file is the preprint.",
+    "concept_doi": "10.5281/zenodo.23137525",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24760486",
+        "date": "2026-12-02",
+        "version": "2.0"
+      },
+      {
+        "doi": "10.5281/zenodo.23137526",
+        "date": "2026-10-04",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "dali-swallowtail",
@@ -157,7 +205,15 @@
     "license_heading": "Record license",
     "teaser": "The formulas in Dalí’s homage to René Thom lead to swallowtail geometry through collisions of stationary points. The essay distinguishes this geometry from a test based on stationary height.",
     "description": "The formulas in Dalí’s homage to René Thom lead to swallowtail geometry through collisions of stationary points. The essay distinguishes this geometry from a test based on stationary height.",
-    "abstract": "In the lower left corner of Topological Abduction of Europe. Homage to René Thom, Salvador Dalí inscribed a quintic potential and its three-parameter unfolding. How does a reader get from those formulas to a swallowtail? A published mathematical account looks for a stationary point at height zero. Moving the zero of height exposes the difficulty with that construction and suggests asking where two stationary points meet. Two examples show that the height test can register a simple stationary point and can miss simultaneous collisions at two distinct heights. Planar sections of the controls then reveal a further distinction. A crossing that represents two real collisions continues along an algebraic curve into a region where only nonreal roots coincide. Returning to the canvas, we can distinguish the geometry encoded in the inscription from the depth suggested by the painted fissure."
+    "abstract": "In the lower left corner of Topological Abduction of Europe. Homage to René Thom, Salvador Dalí inscribed a quintic potential and its three-parameter unfolding. How does a reader get from those formulas to a swallowtail? A published mathematical account looks for a stationary point at height zero. Moving the zero of height exposes the difficulty with that construction and suggests asking where two stationary points meet. Two examples show that the height test can register a simple stationary point and can miss simultaneous collisions at two distinct heights. Planar sections of the controls then reveal a further distinction. A crossing that represents two real collisions continues along an algebraic curve into a region where only nonreal roots coincide. Returning to the canvas, we can distinguish the geometry encoded in the inscription from the depth suggested by the painted fissure.",
+    "concept_doi": "10.5281/zenodo.24746786",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24746787",
+        "date": "2026-12-02",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "finite-quantum-beam-splitter",
@@ -198,17 +254,29 @@
     "research_note": {
       "slug": "how-many-bell-pairs-can-one-setting-give-us",
       "title": "How many Bell pairs can one beam-splitter setting give us?"
-    }
+    },
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24980298",
+        "date": "2026-12-08",
+        "version": "2.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24747570",
+        "date": "2026-12-02",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "two-to-three-action-experiments",
     "group": "Probability and information",
     "kind": "Research preprint",
     "title": "From two actions to three in the comparison of statistical experiments",
-    "version": "1.0",
-    "version_date": "2026-12-01",
-    "record": "https://zenodo.org/records/24724972",
-    "doi": "10.5281/zenodo.24724972",
+    "version": "1.1",
+    "version_date": "2026-12-14",
+    "record": "https://zenodo.org/records/25196960",
+    "doi": "10.5281/zenodo.25196960",
     "pdf": "paper.pdf",
     "keywords": [
       "Comparison of experiments",
@@ -216,15 +284,29 @@
       "Bayes value",
       "Multiclass classification",
       "Radon transform",
-      "ReLU approximation"
+      "Three-state experiments"
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
     "teaser": "Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.",
     "description": "Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.",
-    "abstract": "Suppose that, at a common prior, two finite statistical experiments give optimal expected payoffs within t of each other for every two-action decision problem with payoffs in [0,1]. We prove that the largest possible discrepancy for three actions has order t\\log^2(1/t) as t tends to zero. The upper bound holds at each common prior, with an absolute constant independent of the numbers of states and signals. Finite three-state experiments attain the lower order for the probability of guessing the state correctly under equal priors, even when the binary discrepancy is bounded at every prior. The upper bound reduces any three-action problem to two payoff differences. For the lower bound we construct posterior laws whose contributions cancel on affine hinges and accumulate on the correct-guess payoff. It also gives the sharp order \\log^2(1/\\delta) for the least coefficient variation of an infinite-width ReLU approximation to the planar pyramid at uniform error \\delta.",
-    "abstract_tex": "Suppose that, at a common prior, two finite statistical experiments give optimal expected payoffs within \\(t\\) of each other for every two-action decision problem with payoffs in \\([0,1]\\). We prove that the largest possible discrepancy for three actions has order \\(t\\log^2(1/t)\\) as \\(t\\) tends to zero. The upper bound holds at each common prior, with an absolute constant independent of the numbers of states and signals. Finite three-state experiments attain the lower order for the probability of guessing the state correctly under equal priors, even when the binary discrepancy is bounded at every prior. The upper bound reduces any three-action problem to two payoff differences. For the lower bound we construct posterior laws whose contributions cancel on affine hinges and accumulate on the correct-guess payoff. It also gives the sharp order \\(\\log^2(1/\\delta)\\) for the least coefficient variation of an infinite-width ReLU approximation to the planar pyramid at uniform error \\(\\delta\\)."
+    "abstract": "Suppose two finite statistical experiments give optimal expected payoffs within t of each other at a common prior for every two-action decision with payoffs in [0,1]. Let M(t) be the supremum of the three-action discrepancy over all such pairs and priors. We prove that M(t) has order t log²(1/t) as t tends to zero, uniformly in the numbers of states and signals. Now impose the binary bound at every prior and consider only the probability of guessing one of three equally likely states. The supremum of this gap lies between M(t)/3 and M(t). We obtain a matching lower bound by constructing finite experiments from posterior laws near a three-way tie. For the upper bound we pass to the plane of payoff differences. A binary hinge changes slope along a line, while the three-action maximum changes slope along three rays. Smoothing the rays gives one logarithm from projected endpoints and another from nearly perpendicular directions.",
+    "abstract_tex": "Suppose two finite statistical experiments give optimal expected payoffs within \\(t\\) of each other at a common prior for every two-action decision with payoffs in \\([0,1]\\). Let \\(M(t)\\) be the supremum of the three-action discrepancy over all such pairs and priors. We prove that \\(M(t)\\) has order \\(t\\log^{2}(1/t)\\) as \\(t\\) tends to zero, uniformly in the numbers of states and signals. Now impose the binary bound at every prior and consider only the probability of guessing one of three equally likely states. The supremum of this gap lies between \\(M(t)/3\\) and \\(M(t)\\). We obtain a matching lower bound by constructing finite experiments from posterior laws near a three-way tie. For the upper bound we pass to the plane of payoff differences. A binary hinge changes slope along a line, while the three-action maximum changes slope along three rays. Smoothing the rays gives one logarithm from projected endpoints and another from nearly perpendicular directions.",
+    "release_note": "Adds the three-state reduction and a worked example, clarifies attribution and omits the separate approximation section.",
+    "concept_doi": "10.5281/zenodo.24724970",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.25196960",
+        "date": "2026-12-14",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.24724972",
+        "date": "2026-12-01",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "local-crystal-order",
@@ -259,7 +341,20 @@
         "description": "The equilibrium companion treats Gaussian-core particles and planar vacancy events."
       }
     ],
-    "status_note": "Version 2.0 strengthens the local recovery theorem to complete matching on the stated larger observation balls. The earlier version remains in the Zenodo version history."
+    "status_note": "Version 2.0 strengthens the local recovery theorem to complete matching on the stated larger observation balls. The earlier version remains in the Zenodo version history.",
+    "concept_doi": "10.5281/zenodo.24420223",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24694003",
+        "date": "2026-11-30",
+        "version": "2.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24420224",
+        "date": "2026-11-21",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "prime-hitting-roll-times",
@@ -285,7 +380,15 @@
     "teaser": "Prime-hitting roll times have Gaussian fluctuations along a set of indices of density one. Gaussian convergence at every index is tied to a short-interval prime number theorem.",
     "description": "Prime-hitting roll times have Gaussian fluctuations along a set of indices of density one. Gaussian convergence at every index is tied to a short-interval prime number theorem.",
     "abstract": "Roll a die repeatedly and let L_k be the number of rolls until the running total has been prime k times. We approximate the distribution of L_k for every large k by a Gaussian distribution function evaluated at the exact prime count. For the fair six-sided die, on a single set of indices of density one, the variance of L_k is asymptotic to (5/7)k(\\log k)^2. Along the same indices, L_k, centered by its mean and divided by its standard deviation, converges to the standard normal in distribution and in every fixed moment. For each \\eta>0, at most O_\\eta(K^{3/5+\\eta}) indices in [K,2K] are excluded. The proof applies to every finite positive-integer die with support of greatest common divisor one and mean greater than one. For the deterministic centering and scale used here, ordinary Gaussian convergence along all indices is equivalent to the prime number theorem in intervals of length c\\sqrt{x\\log x} at every starting point, for each fixed c>0.",
-    "abstract_tex": "Roll a die repeatedly and let \\(L_k\\) be the number of rolls until the running total has been prime \\(k\\) times. We approximate the distribution of \\(L_k\\) for every large \\(k\\) by a Gaussian distribution function evaluated at the exact prime count. For the fair six-sided die, on a single set of indices of density one, the variance of \\(L_k\\) is asymptotic to \\((5/7)k(\\log k)^2\\). Along the same indices, \\(L_k\\), centered by its mean and divided by its standard deviation, converges to the standard normal in distribution and in every fixed moment. For each \\(\\eta>0\\), at most \\(O_\\eta(K^{3/5+\\eta})\\) indices in \\([K,2K]\\) are excluded. The proof applies to every finite positive-integer die with support of greatest common divisor one and mean greater than one. For the deterministic centering and scale used here, ordinary Gaussian convergence along all indices is equivalent to the prime number theorem in intervals of length \\(c\\sqrt{x\\log x}\\) at every starting point, for each fixed \\(c>0\\)."
+    "abstract_tex": "Roll a die repeatedly and let \\(L_k\\) be the number of rolls until the running total has been prime \\(k\\) times. We approximate the distribution of \\(L_k\\) for every large \\(k\\) by a Gaussian distribution function evaluated at the exact prime count. For the fair six-sided die, on a single set of indices of density one, the variance of \\(L_k\\) is asymptotic to \\((5/7)k(\\log k)^2\\). Along the same indices, \\(L_k\\), centered by its mean and divided by its standard deviation, converges to the standard normal in distribution and in every fixed moment. For each \\(\\eta>0\\), at most \\(O_\\eta(K^{3/5+\\eta})\\) indices in \\([K,2K]\\) are excluded. The proof applies to every finite positive-integer die with support of greatest common divisor one and mean greater than one. For the deterministic centering and scale used here, ordinary Gaussian convergence along all indices is equivalent to the prime number theorem in intervals of length \\(c\\sqrt{x\\log x}\\) at every starting point, for each fixed \\(c>0\\).",
+    "concept_doi": "10.5281/zenodo.24693445",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24693446",
+        "date": "2026-11-30",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "gaussian-core-crystal-order",
@@ -318,6 +421,14 @@
         "title": "Local crystal order from small low-frequency scattering in dimensions 8 and 24",
         "description": "The scattering paper proves geometric recovery from a spectral defect in dimensions 8 and 24."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24694499",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24694500",
+        "date": "2026-11-30",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -344,7 +455,15 @@
     "license_heading": "Record license",
     "teaser": "Small losses in incidence-graph homomorphism densities control distances between kernels, with sharp global powers and stronger estimates under common-neighbour assumptions.",
     "description": "Small losses in incidence-graph homomorphism densities control distances between kernels, with sharp global powers and stronger estimates under common-neighbour assumptions.",
-    "abstract": "How much can partition averaging change a graphon if it scarcely changes the density of a fixed test graph? We give explicit stability estimates when the test graph is the vertex–edge incidence graph of a simplex, a cube or a cross-polytope. For arbitrary nonnegative kernels, the midpoint deficit in homomorphism density controls the cut norm of their difference. The global power is the number of incidence edges. It remains optimal even for a fixed two-cell partition and a fixed positive mean edge density. Under a lower bound on the common-neighbor weight of almost every row pair, the deficit controls a Schatten norm with power six for simplices and eight for cubes. Both powers are sharp even at a fixed positive step graphon. For cross-polytopes the proof gives power eight, with optimality open in dimensions at least three. The estimates apply to arbitrary finite partitions and to normalized homomorphism counts in finite weighted graphs."
+    "abstract": "How much can partition averaging change a graphon if it scarcely changes the density of a fixed test graph? We give explicit stability estimates when the test graph is the vertex–edge incidence graph of a simplex, a cube or a cross-polytope. For arbitrary nonnegative kernels, the midpoint deficit in homomorphism density controls the cut norm of their difference. The global power is the number of incidence edges. It remains optimal even for a fixed two-cell partition and a fixed positive mean edge density. Under a lower bound on the common-neighbor weight of almost every row pair, the deficit controls a Schatten norm with power six for simplices and eight for cubes. Both powers are sharp even at a fixed positive step graphon. For cross-polytopes the proof gives power eight, with optimality open in dimensions at least three. The estimates apply to arbitrary finite partitions and to normalized homomorphism counts in finite weighted graphs.",
+    "concept_doi": "10.5281/zenodo.24652888",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24652889",
+        "date": "2026-11-29",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "finite-group-idempotence",
@@ -369,7 +488,25 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "teaser": "Corrected attribution: the earlier proof of Ben-Or and coauthors implies every coefficient above 2. This preprint gives an alternative proof and excludes coefficient 2 at arbitrarily small defects.",
-    "status_note": "Version 1.2 corrects the attribution omission in versions 1.0 and 1.1. The upper bound follows from estimates in the proof of Ben-Or, Coppersmith, Luby and Rubinfeld. The preprint retains an alternative proof and the endpoint example in Proposition 4.3."
+    "status_note": "Version 1.2 corrects the attribution omission in versions 1.0 and 1.1. The upper bound follows from estimates in the proof of Ben-Or, Coppersmith, Luby and Rubinfeld. The preprint retains an alternative proof and the endpoint example in Proposition 4.3.",
+    "concept_doi": "10.5281/zenodo.23081070",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24625406",
+        "date": "2026-11-28",
+        "version": "1.2"
+      },
+      {
+        "doi": "10.5281/zenodo.23743940",
+        "date": "2026-10-28",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23081071",
+        "date": "2026-10-01",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "simplicial-sphere-reconstruction",
@@ -394,7 +531,15 @@
     "license_heading": "Record license",
     "teaser": "A deterministic algorithm reconstructs a simplicial sphere from its facet-ridge graph in polynomial time under the stated shellability condition on codimension-two costars.",
     "description": "A deterministic algorithm reconstructs a simplicial sphere from its facet-ridge graph in polynomial time under the stated shellability condition on codimension-two costars.",
-    "abstract": "The facet-ridge graph of a simplicial sphere records which facets share a ridge. We give a deterministic polynomial-time algorithm that recovers the vertices of every facet from this graph whenever the facets omitting each codimension-two face generate a shellable complex. The algorithm requires neither a shelling nor a geometric realization. For a prescribed codimension-two face, a shelling of its costar extends to a shelling of the sphere with the facets containing that face last. This shelling orients the graph so that every optimal fractional cycle packing recovers the cycle of facets around that face. A polynomial-size flow formulation computes all such cycles, which determine how the vertices of adjacent facets are identified. The resulting incidence description gives a polynomial-time face test for spherical subword complexes of finite Coxeter type. Without the costar hypothesis, the same linear program counts the codimension-two faces of any shellable simplicial sphere. Barnette's nonpolytopal 3-sphere and its iterated suspensions give examples beyond the polytopal case."
+    "abstract": "The facet-ridge graph of a simplicial sphere records which facets share a ridge. We give a deterministic polynomial-time algorithm that recovers the vertices of every facet from this graph whenever the facets omitting each codimension-two face generate a shellable complex. The algorithm requires neither a shelling nor a geometric realization. For a prescribed codimension-two face, a shelling of its costar extends to a shelling of the sphere with the facets containing that face last. This shelling orients the graph so that every optimal fractional cycle packing recovers the cycle of facets around that face. A polynomial-size flow formulation computes all such cycles, which determine how the vertices of adjacent facets are identified. The resulting incidence description gives a polynomial-time face test for spherical subword complexes of finite Coxeter type. Without the costar hypothesis, the same linear program counts the codimension-two faces of any shellable simplicial sphere. Barnette's nonpolytopal 3-sphere and its iterated suspensions give examples beyond the polytopal case.",
+    "concept_doi": "10.5281/zenodo.24621914",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24621915",
+        "date": "2026-11-28",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "proximal-approximation-rates",
@@ -426,6 +571,14 @@
         "title": "Proximal approximation of firmly nonexpansive maps with small derivative asymmetry",
         "description": "The earlier preprint addresses approximation under small derivative asymmetry."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24600713",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24600714",
+        "date": "2026-11-27",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -453,7 +606,15 @@
     "license_heading": "Record license",
     "teaser": "The primes uniquely maximize the weighted primitive-set sum on the full conjectured interval. The optimal stability constant has quadratic order at zero, with a leading coefficient that rounds to 0.41123.",
     "description": "The primes uniquely maximize the weighted primitive-set sum on the full conjectured interval. The optimal stability constant has quadratic order at zero, with a leading coefficient that rounds to 0.41123.",
-    "abstract_tex": "A set of integers greater than one is primitive if no member divides another. We prove Kucheriaviy's conjecture that the primes maximize the sum of \\(z^{\\Omega(n)}/(n(\\log n)^z)\\) over primitive sets for every \\(0<z\\leq1\\), where \\(\\Omega\\) counts prime factors with multiplicity. The primes are the unique maximizer throughout this interval and remain so through \\(z=4/3\\). For \\(0<z\\le1\\), the loss in the sum is at least a positive multiple of the weight of the symmetric difference from the primes. The best such multiple is asymptotic to \\(\\kappa z^2\\) as \\(z\\downarrow0\\). We give a formula for \\(\\kappa\\) involving a supremum of convergent prime sums and show that it rounds to \\(0.41123\\). To obtain \\(\\kappa\\), it suffices to consider replacements that keep the primes below a cutoff and exchange the remaining primes for the semiprimes they generate. A prime can nevertheless be outweighed in its own least-prime-factor class. For infinitely many primes \\(p\\), the semiprimes with least prime factor \\(p\\) outweigh \\(p\\) for every sufficiently small \\(z\\), depending on \\(p\\). The proof of the conjecture reweights Alexeev's divisibility flow for the classical Erdős sum."
+    "abstract_tex": "A set of integers greater than one is primitive if no member divides another. We prove Kucheriaviy's conjecture that the primes maximize the sum of \\(z^{\\Omega(n)}/(n(\\log n)^z)\\) over primitive sets for every \\(0<z\\leq1\\), where \\(\\Omega\\) counts prime factors with multiplicity. The primes are the unique maximizer throughout this interval and remain so through \\(z=4/3\\). For \\(0<z\\le1\\), the loss in the sum is at least a positive multiple of the weight of the symmetric difference from the primes. The best such multiple is asymptotic to \\(\\kappa z^2\\) as \\(z\\downarrow0\\). We give a formula for \\(\\kappa\\) involving a supremum of convergent prime sums and show that it rounds to \\(0.41123\\). To obtain \\(\\kappa\\), it suffices to consider replacements that keep the primes below a cutoff and exchange the remaining primes for the semiprimes they generate. A prime can nevertheless be outweighed in its own least-prime-factor class. For infinitely many primes \\(p\\), the semiprimes with least prime factor \\(p\\) outweigh \\(p\\) for every sufficiently small \\(z\\), depending on \\(p\\). The proof of the conjecture reweights Alexeev's divisibility flow for the classical Erdős sum.",
+    "concept_doi": "10.5281/zenodo.24541056",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24541057",
+        "date": "2026-11-25",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "cubic-graph-switch-distance",
@@ -479,7 +640,15 @@
     "license_heading": "Record license",
     "teaser": "For simple cubic graphs on a number of vertices different from six, the number of eigenvalues inside (−1,1) controls, up to absolute constants, the edge-switch distance to graphs whose spectra avoid that interval.",
     "description": "For simple cubic graphs on a number of vertices different from six, the number of eigenvalues inside (−1,1) controls, up to absolute constants, the edge-switch distance to graphs whose spectra avoid that interval.",
-    "abstract_tex": "Guo and Royle classified the cubic graphs whose adjacency spectra avoid the open interval \\((-1,1)\\). We show that the number of eigenvalues in this interval measures how far a cubic graph is from their class. Let \\(G\\) be a finite simple cubic graph on \\(n\\ne6\\) vertices, and let \\(k\\) count its adjacency eigenvalues strictly between \\(-1\\) and \\(1\\), with multiplicity. The minimum number of degree-preserving edge switches needed to reach the class on the same vertex set lies between \\(k/2\\) and \\(Ck\\), for an absolute constant \\(C\\). In the bipartite double of the components that need repair, disjoint paths of four-cycles cover all but \\(O(k)\\) vertices and have \\(O(k)\\) ends in total, regardless of their lengths. As a consequence, every growing family of cubic graphs with uniformly positive edge expansion has a positive proportion of its eigenvalues strictly inside the interval."
+    "abstract_tex": "Guo and Royle classified the cubic graphs whose adjacency spectra avoid the open interval \\((-1,1)\\). We show that the number of eigenvalues in this interval measures how far a cubic graph is from their class. Let \\(G\\) be a finite simple cubic graph on \\(n\\ne6\\) vertices, and let \\(k\\) count its adjacency eigenvalues strictly between \\(-1\\) and \\(1\\), with multiplicity. The minimum number of degree-preserving edge switches needed to reach the class on the same vertex set lies between \\(k/2\\) and \\(Ck\\), for an absolute constant \\(C\\). In the bipartite double of the components that need repair, disjoint paths of four-cycles cover all but \\(O(k)\\) vertices and have \\(O(k)\\) ends in total, regardless of their lengths. As a consequence, every growing family of cubic graphs with uniformly positive edge expansion has a positive proportion of its eigenvalues strictly inside the interval.",
+    "concept_doi": "10.5281/zenodo.24442124",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24442125",
+        "date": "2026-11-22",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "signed-integer-tilings",
@@ -506,7 +675,15 @@
     "license_heading": "Record license",
     "teaser": "A bounded integer solution of a finite convolution equation with a periodic right-hand side guarantees a fully periodic integer solution. Solvability is decidable in every finite dimension.",
     "description": "A bounded integer solution of a finite convolution equation with a periodic right-hand side guarantees a fully periodic integer solution. Solvability is decidable in every finite dimension.",
-    "abstract_tex": "Let \\(f\\) be a finitely supported integer function on \\(\\mathbb{Z}^{d}\\) and \\(g\\) a fully periodic integer function. We prove that whenever \\(f*a=g\\) has a bounded integer solution, it has a fully periodic integer solution. Bounded integer solvability is decidable in every finite dimension. These results answer two questions of Greenfeld and Tao. More precisely, given a finite set containing the support of \\(f\\) and a scalar period of \\(g\\), one can compute a single finite torus on which solvability can be tested for all choices of the coefficients of \\(f\\) and the values of \\(g\\). The proof uses torsion cosets of the convolution symbol to describe the fractional parts of homogeneous corrections. On parallel lattice slices these residues form compact groups. A periodic choice of residues lifts to an integer solution with the prescribed right-hand side."
+    "abstract_tex": "Let \\(f\\) be a finitely supported integer function on \\(\\mathbb{Z}^{d}\\) and \\(g\\) a fully periodic integer function. We prove that whenever \\(f*a=g\\) has a bounded integer solution, it has a fully periodic integer solution. Bounded integer solvability is decidable in every finite dimension. These results answer two questions of Greenfeld and Tao. More precisely, given a finite set containing the support of \\(f\\) and a scalar period of \\(g\\), one can compute a single finite torus on which solvability can be tested for all choices of the coefficients of \\(f\\) and the values of \\(g\\). The proof uses torsion cosets of the convolution symbol to describe the fractional parts of homogeneous corrections. On parallel lattice slices these residues form compact groups. A periodic choice of residues lifts to an integer solution with the prescribed right-hand side.",
+    "concept_doi": "10.5281/zenodo.24425658",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24425659",
+        "date": "2026-11-21",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "hamiltonian-paths-complete-joins",
@@ -531,7 +708,15 @@
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
     "teaser": "Whenever a complete join has a Hamiltonian path and its parts differ in size by at most five, endpoint rotations connect all such paths. Kazazi’s examples show that connectivity can first fail at six.",
-    "description": "Whenever a complete join has a Hamiltonian path and its parts differ in size by at most five, endpoint rotations connect all such paths. Kazazi’s examples show that connectivity can first fail at six."
+    "description": "Whenever a complete join has a Hamiltonian path and its parts differ in size by at most five, endpoint rotations connect all such paths. Kazazi’s examples show that connectivity can first fail at six.",
+    "concept_doi": "10.5281/zenodo.24405402",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24405403",
+        "date": "2026-11-20",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "fourier-uniqueness-compressed-grids",
@@ -556,7 +741,15 @@
     "license_label": "CC BY 4.0",
     "license_heading": "Record license",
     "teaser": "On the union of the logarithmic regularity classes studied here, samples of a function and its Fourier transform determine the function exactly when the grid’s compression exponent exceeds one half.",
-    "description": "On the union of the logarithmic regularity classes studied here, samples of a function and its Fourier transform determine the function exactly when the grid’s compression exponent exceeds one half."
+    "description": "On the union of the logarithmic regularity classes studied here, samples of a function and its Fourier transform determine the function exactly when the grid’s compression exponent exceeds one half.",
+    "concept_doi": "10.5281/zenodo.24399572",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24399573",
+        "date": "2026-11-20",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "rank-two-lorentzian-ratios",
@@ -583,20 +776,28 @@
     "license_heading": "Record license",
     "teaser": "A tight-cut sharpness criterion, coefficientwise hypermetric bounds, and exact numerical and coefficientwise constants for a two-hub family of rank-two Lorentzian ratios.",
     "description": "A tight-cut sharpness criterion, coefficientwise hypermetric bounds, and exact numerical and coefficientwise constants for a two-hub family of rank-two Lorentzian ratios.",
-    "status_note": "Zenodo lists CC BY 4.0; the deposited source README states CC BY-NC 4.0. Consult the linked record and source archive for their licence statements."
+    "status_note": "Zenodo lists CC BY 4.0; the deposited source README states CC BY-NC 4.0. Consult the linked record and source archive for their licence statements.",
+    "concept_doi": "10.5281/zenodo.24346395",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24346396",
+        "date": "2026-11-18",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "polya-tree-burnside-mixing",
     "title": "A mixing lower bound for the Pólya-tree Burnside sampler",
     "group": "Probability and algorithms",
     "kind": "Research preprint",
-    "version": "1.0",
-    "version_date": "2026-11-18",
-    "record": "https://zenodo.org/records/24339320",
-    "doi": "10.5281/zenodo.24339320",
+    "version": "2.0",
+    "version_date": "2026-12-11",
+    "record": "https://zenodo.org/records/25101318",
+    "doi": "10.5281/zenodo.25101318",
     "pdf": "paper.pdf",
-    "abstract": "Bartholdi and Diaconis observed that several statistics of their sampler for uniform unlabeled rooted trees appeared to stabilize after about twenty sweeps from a star. We prove that the tree retains a trace of this initial symmetry in large families of identical branches. For every fixed 0 < c < √(8/π), after ⌊c√(log n)⌋ sweeps from the centered star on n vertices, the total variation distance from the uniform law tends to one as n grows. Even the expected width after any fixed number of sweeps exceeds its stationary mean by a factor tending to infinity. The proof uses large prime divisors of random permutation orders to carry a lower bound on branch multiplicity from one tree to the next.",
-    "abstract_tex": "Bartholdi and Diaconis observed that several statistics of their sampler for uniform unlabeled rooted trees appeared to stabilize after about twenty sweeps from a star. We prove that the tree retains a trace of this initial symmetry in large families of identical branches. For every fixed \\(0<c<\\sqrt{8/\\pi}\\), after \\(\\lfloor c\\sqrt{\\log n}\\rfloor\\) sweeps from the centered star on \\(n\\) vertices, the total variation distance from the uniform law tends to one as \\(n\\) grows. Even the expected width after any fixed number of sweeps exceeds its stationary mean by a factor tending to infinity. The proof uses large prime divisors of random permutation orders to carry a lower bound on branch multiplicity from one tree to the next.",
+    "abstract": "Bartholdi and Diaconis observed that the width of trees generated by their Burnside sampler appeared to stabilize after about twenty sweeps from the centered star. We prove that after any fixed number of sweeps the expected width exceeds its mean for a uniform rooted unlabeled tree by a factor tending to infinity as the number of vertices n grows. For every fixed 0<c<√(8/π), the total variation distance from the uniform tree law tends to one after ⌊ c√(log n)⌋ sweeps. The proof uses prime divisors of random permutation orders to trace families of identical branches through successive trees.",
+    "abstract_tex": "Bartholdi and Diaconis observed that the width of trees generated by their Burnside sampler appeared to stabilize after about twenty sweeps from the centered star. We prove that after any fixed number of sweeps the expected width exceeds its mean for a uniform rooted unlabeled tree by a factor tending to infinity as the number of vertices \\(n\\) grows. For every fixed \\(0<c<\\sqrt{8/\\pi}\\), the total variation distance from the uniform tree law tends to one after \\(\\lfloor c\\sqrt{\\log n}\\rfloor\\) sweeps. The proof uses prime divisors of random permutation orders to trace families of identical branches through successive trees.",
     "keywords": [
       "Burnside process",
       "Pólya trees",
@@ -610,12 +811,26 @@
     "license_heading": "Record license",
     "teaser": "Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.",
     "description": "Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.",
-    "status_note": "Zenodo lists CC BY 4.0; the deposited source README states CC BY-NC 4.0. Consult the linked record and source archive for their licence statements.",
+    "status_note": "The licence discrepancy between the record and the source README concerned version 1.0. The version 2.0 record lists CC BY 4.0.",
     "related": [
       {
         "slug": "fixed-alphabet-burnside-mixing",
         "title": "Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings",
         "description": "For coordinate-permutation Burnside chains on words, this paper determines the worst-start chi-square mixing order and extends it to Dirichlet recolorings. The word-chain result does not give a matching upper bound for the tree sampler."
+      }
+    ],
+    "release_note": "Adds a diagram and expands the persistence proof and width argument. The theorem and corollary are unchanged.",
+    "concept_doi": "10.5281/zenodo.24339319",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.25101318",
+        "date": "2026-12-11",
+        "version": "2.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24339320",
+        "date": "2026-11-18",
+        "version": "1.0"
       }
     ]
   },
@@ -649,6 +864,14 @@
         "title": "Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings",
         "description": "Another chain on colored words: this paper determines the worst-start chi-square mixing order for Burnside recoloring on the full word space. Unlike transpositions on a multislice, these updates change the color histogram, so the two results concern different chains."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24247348",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24247349",
+        "date": "2026-11-15",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -681,6 +904,14 @@
         "title": "The sharp rate for sum-difference exponents with boundedly many rational slopes",
         "description": "The later standalone article includes this sharpness argument and proves the complementary bound for every fixed number of rational slopes."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24221525",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24221526",
+        "date": "2026-11-14",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -707,7 +938,20 @@
     "license_label": "CC BY-NC 4.0",
     "status_note": "Version 1.1.0 revises the earlier preprint titled “Certifying conditional dependence among environmental records from Bell measurements”. Earlier CC BY 4.0 permissions remain in force; unchanged figures and reference data retain CC BY 4.0, and code is MIT licensed. See the Zenodo record for the supplement and file-specific terms.",
     "teaser": "A sharp, quantum-attainable boundary certifies dependence among calibrated environmental records from retained CHSH correlations.",
-    "description": "A sharp, quantum-attainable boundary certifies dependence among calibrated environmental records from retained CHSH correlations."
+    "description": "A sharp, quantum-attainable boundary certifies dependence among calibrated environmental records from retained CHSH correlations.",
+    "concept_doi": "10.5281/zenodo.23602378",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24217280",
+        "date": "2026-11-14",
+        "version": "1.1.0"
+      },
+      {
+        "doi": "10.5281/zenodo.23602379",
+        "date": "2026-10-23",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "markovian-super-coupon-collection",
@@ -731,7 +975,15 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "teaser": "The paper proves the fixed-parameter off-diagonal collection-time conjecture and gives Poisson and Gumbel limits for the one-swap model.",
     "description": "The paper proves the fixed-parameter off-diagonal collection-time conjecture and gives Poisson and Gumbel limits for the one-swap model.",
-    "abstract_tex": "An \\(r\\)-element subset of an \\(n\\)-element universe evolves by replacing a uniformly chosen element with a uniformly chosen element outside the current set. Each configuration collects all of its \\(s\\)-element subsets. For every fixed pair \\(2\\le s<r\\), we prove that the expected time to collect all \\(s\\)-subsets is asymptotic to \\[\\frac{\\binom ns}{\\binom{r-1}{s-1}}\\log\\binom ns.\\] This proves the fixed-parameter off-diagonal case of the conjecture of Athreya, Mukherjee and Mukherjee. We also obtain a Poisson limit for the number of subsets still missing near completion and a standard Gumbel limit for the centered and scaled collection time. The conclusions hold from every initial configuration. The proof controls joint avoidance of any fixed family of target subsets, uniformly over their overlaps. Restricting the walk to the labels in that family gives a finite transition matrix, and a stationary-flow identity determines its leading killing rate. Standard spectral and factorial-moment arguments then give the collection-time limits."
+    "abstract_tex": "An \\(r\\)-element subset of an \\(n\\)-element universe evolves by replacing a uniformly chosen element with a uniformly chosen element outside the current set. Each configuration collects all of its \\(s\\)-element subsets. For every fixed pair \\(2\\le s<r\\), we prove that the expected time to collect all \\(s\\)-subsets is asymptotic to \\[\\frac{\\binom ns}{\\binom{r-1}{s-1}}\\log\\binom ns.\\] This proves the fixed-parameter off-diagonal case of the conjecture of Athreya, Mukherjee and Mukherjee. We also obtain a Poisson limit for the number of subsets still missing near completion and a standard Gumbel limit for the centered and scaled collection time. The conclusions hold from every initial configuration. The proof controls joint avoidance of any fixed family of target subsets, uniformly over their overlaps. Restricting the walk to the labels in that family gives a finite transition matrix, and a stationary-flow identity determines its leading killing rate. Standard spectral and factorial-moment arguments then give the collection-time limits.",
+    "concept_doi": "10.5281/zenodo.24175197",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24175198",
+        "date": "2026-11-12",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "proximal-approximation-small-derivative-asymmetry",
@@ -761,6 +1013,14 @@
         "title": "Rates of proximal approximation for firmly nonexpansive maps",
         "description": "The later standalone article develops stronger quantitative rates in Hilbert space and fixed finite dimension."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.24157351",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24157352",
+        "date": "2026-11-12",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -785,7 +1045,15 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "teaser": "The paper bounds the Schmidt rank needed for exact entanglement catalysis to achieve the optimal second-order concentration yield.",
     "description": "The paper bounds the Schmidt rank needed for exact entanglement catalysis to achieve the optimal second-order concentration yield.",
-    "abstract_tex": "Exact catalysts can improve the second-order yield of pure-state entanglement concentration, but the optimal yield does not specify how the catalyst must grow. We obtain a necessary rank condition for this improvement. Let the source have a fixed nonuniform finite squared Schmidt vector, with entropy \\(H\\) and information variance \\(V\\) defined using base-two logarithms, and fix a required squared fidelity \\(q\\in(0,1)\\). For pure outputs of \\(n\\) source copies, with a pure catalyst returned exactly and uncorrelated, suppose that the target contains \\(nH+b\\sqrt n+o(\\sqrt n)\\) Bell pairs. If the catalyst rank \\(K_n\\) satisfies \\(\\limsup \\log_2K_n/\\sqrt n\\le c<\\infty\\), we give an explicit necessary fidelity bound strictly below \\(e^{-b^2/(2V)}\\) for every \\(b>0\\). Consequently, attaining the known unrestricted coefficient \\(\\sqrt{2V\\ln(1/q)}\\) requires \\(\\log_2K_n/\\sqrt n\\to\\infty\\). Catalysts with \\(\\log_2K_n=o(\\sqrt n)\\) cannot improve the unassisted coefficient. The proof combines a fidelity concentration estimate, a Gaussian limit of the majorization inequalities, and a positive tail term retained by the rank constraint."
+    "abstract_tex": "Exact catalysts can improve the second-order yield of pure-state entanglement concentration, but the optimal yield does not specify how the catalyst must grow. We obtain a necessary rank condition for this improvement. Let the source have a fixed nonuniform finite squared Schmidt vector, with entropy \\(H\\) and information variance \\(V\\) defined using base-two logarithms, and fix a required squared fidelity \\(q\\in(0,1)\\). For pure outputs of \\(n\\) source copies, with a pure catalyst returned exactly and uncorrelated, suppose that the target contains \\(nH+b\\sqrt n+o(\\sqrt n)\\) Bell pairs. If the catalyst rank \\(K_n\\) satisfies \\(\\limsup \\log_2K_n/\\sqrt n\\le c<\\infty\\), we give an explicit necessary fidelity bound strictly below \\(e^{-b^2/(2V)}\\) for every \\(b>0\\). Consequently, attaining the known unrestricted coefficient \\(\\sqrt{2V\\ln(1/q)}\\) requires \\(\\log_2K_n/\\sqrt n\\to\\infty\\). Catalysts with \\(\\log_2K_n=o(\\sqrt n)\\) cannot improve the unassisted coefficient. The proof combines a fidelity concentration estimate, a Gaussian limit of the majorization inequalities, and a positive tail term retained by the rank constraint.",
+    "concept_doi": "10.5281/zenodo.24074482",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24074483",
+        "date": "2026-11-09",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "strong-morse-matching-complexes",
@@ -807,7 +1075,15 @@
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "teaser": "The paper computes the integral homology of strong Morse matching complexes for all cycles and gives a transfer-matrix formula for their face polynomials.",
-    "description": "The paper computes the integral homology of strong Morse matching complexes for all cycles and gives a transfer-matrix formula for their face polynomials."
+    "description": "The paper computes the integral homology of strong Morse matching complexes for all cycles and gives a transfer-matrix formula for their face polynomials.",
+    "concept_doi": "10.5281/zenodo.24051023",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24051024",
+        "date": "2026-11-08",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "sharp-refresh-scale-power-free-interval-counts",
@@ -833,7 +1109,15 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "teaser": "A random sieve for power-free integers has a sharp resampling scale. The paper determines the limiting correlation between the original and resampled interval counts.",
     "description": "A random sieve for power-free integers has a sharp resampling scale. The paper determines the limiting correlation between the original and resampled interval counts.",
-    "abstract_tex": "The random-sieve model of power-free integers assigns an independent uniform forbidden residue class modulo \\(p^k\\) to each prime \\(p\\). We determine how the centered count in an interval of length \\(H\\) responds when each prime coordinate is independently resampled with probability \\(\\varepsilon_H\\). For every fixed integer \\(k\\ge2\\), the correlation between the original and resampled counts tends to \\(e^{-t}\\) when \\(\\varepsilon_H\\log\\log H\\to t\\in[0,\\infty)\\), and tends to zero when this product diverges. Thus \\(1/\\log\\log H\\) is the sharp refresh scale. The proof expresses the covariance as a positive arithmetic sum and transfers the classical normal order of the number of distinct prime factors to its bounded weights. An exact cancellation of Euler factors then gives the correlation profile. As a consequence, the number of prime coordinates in a character sampled according to the interval count's normalized Fourier energy, divided by \\(\\log\\log H\\), converges in probability to one."
+    "abstract_tex": "The random-sieve model of power-free integers assigns an independent uniform forbidden residue class modulo \\(p^k\\) to each prime \\(p\\). We determine how the centered count in an interval of length \\(H\\) responds when each prime coordinate is independently resampled with probability \\(\\varepsilon_H\\). For every fixed integer \\(k\\ge2\\), the correlation between the original and resampled counts tends to \\(e^{-t}\\) when \\(\\varepsilon_H\\log\\log H\\to t\\in[0,\\infty)\\), and tends to zero when this product diverges. Thus \\(1/\\log\\log H\\) is the sharp refresh scale. The proof expresses the covariance as a positive arithmetic sum and transfers the classical normal order of the number of distinct prime factors to its bounded weights. An exact cancellation of Euler factors then gives the correlation profile. As a consequence, the number of prime coordinates in a character sampled according to the interval count's normalized Fourier energy, divided by \\(\\log\\log H\\), converges in probability to one.",
+    "concept_doi": "10.5281/zenodo.24050882",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24050883",
+        "date": "2026-11-08",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "interpreting-recovery-in-human-robot-affinity",
@@ -863,7 +1147,15 @@
         "description": "The technical note gives the full two-state parameter classification and identification analysis."
       }
     ],
-    "description": "What recovery in human–robot affinity can exclude or identify under explicit model assumptions, and why averaged recovery need not imply individual recovery."
+    "description": "What recovery in human–robot affinity can exclude or identify under explicit model assumptions, and why averaged recovery need not imply individual recovery.",
+    "concept_doi": "10.5281/zenodo.24033466",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24033467",
+        "date": "2026-11-07",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "newton-face-bernoulli-factories",
@@ -885,7 +1177,15 @@
       "positive polynomial multiple"
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "teaser": "A Newton-face criterion determines which rational probabilities can be simulated by a finite-state machine using an unknown categorical source. The criterion is decidable and yields a fixed-block restart construction."
+    "teaser": "A Newton-face criterion determines which rational probabilities can be simulated by a finite-state machine using an unknown categorical source. The criterion is decidable and yields a fixed-block restart construction.",
+    "concept_doi": "10.5281/zenodo.24015701",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.24015702",
+        "date": "2026-11-06",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "sharp-entropy-retention",
@@ -909,7 +1209,15 @@
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Let a finite graph have strictly positive edge lengths, and let its entropy be the exponential growth rate of reduced circuits per unit metric length. We determine the smallest possible fraction of entropy retained by an optimal one-edge deletion for two graph families. For a rose with \\(r\\ge3\\) loops, this fraction is \\(\\log(2r-3)/\\log(2r-1)\\). For two vertices joined by \\(k\\ge4\\) parallel edges, it is \\(\\log(k-2)/\\log(k-1)\\). In each family, deleting any longest edge is optimal, and equality in the sharp bound holds exactly when all edge lengths are equal. The rose result proves the sharp three-loop bound and the uniform lower bound conjectured by Hamed, Aougab and Clay. The proof uses scalar Perron equations for entropy, a change of variables to a concave logistic-power function, and concentration of coordinates under a fixed-sum constraint. Repeated deletion gives sharp bounds for retaining several edges.",
-    "teaser": "Sharp bounds determine how much entropy survives an optimal edge deletion in roses and parallel-edge graphs. Longest edges give the optimal deletions, and equal edge lengths are exactly the metrics attaining the bounds."
+    "teaser": "Sharp bounds determine how much entropy survives an optimal edge deletion in roses and parallel-edge graphs. Longest edges give the optimal deletions, and equal edge lengths are exactly the metrics attaining the bounds.",
+    "concept_doi": "10.5281/zenodo.23978175",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23978176",
+        "date": "2026-11-05",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "smooth-integer-sampling",
@@ -931,7 +1239,15 @@
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Given integers \\(2\\le y\\le X\\), we consider the generation of an integer chosen nearly uniformly from the \\(y\\)-smooth integers at most \\(X\\), together with its complete prime factorization. We give an unconditional algorithm using fair random bits whose output law is within total variation \\(2^{-h}\\) of uniform and whose expected bit complexity is bounded by a fixed polynomial in \\(\\lceil\\log_2 X\\rceil+h\\), uniformly in \\(y\\). The algorithm requires no prime list, smooth-number counting oracle, saddle-point evaluation or general integer-factorization routine. Its construction combines tilted independent geometric prime exponents with sparse proposals over dyadic integer intervals. An explicitly filtered grid contains a useful tilt without computing it. Uniform smooth-number estimates give polynomial acceptance, and certified finite-precision primitives preserve both the distributional guarantee and the expected work bound. Every returned integer and its displayed prime factorization are exact; the approximation concerns only the sampling distribution. The guarantee concerns expected bit complexity; no practical running-time comparison is asserted.",
-    "teaser": "An algorithm samples smooth integers nearly uniformly and returns their exact prime factorizations. Its expected bit complexity is polynomial in the input size and the requested precision."
+    "teaser": "An algorithm samples smooth integers nearly uniformly and returns their exact prime factorizations. Its expected bit complexity is polynomial in the input size and the requested precision.",
+    "concept_doi": "10.5281/zenodo.23878463",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23878464",
+        "date": "2026-11-02",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "positive-factorization-cost",
@@ -960,7 +1276,29 @@
     "research_note": {
       "slug": "why-can-every-factorization-of-the-same-matrix-be-expensive",
       "title": "Why can every factorization of the same matrix be expensive?"
-    }
+    },
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.25090762",
+        "date": "2026-12-11",
+        "version": "4.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24975221",
+        "date": "2026-12-08",
+        "version": "3.0"
+      },
+      {
+        "doi": "10.5281/zenodo.24972059",
+        "date": "2026-12-08",
+        "version": "2.0"
+      },
+      {
+        "doi": "10.5281/zenodo.23865552",
+        "date": "2026-11-01",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "partial-gaussian-splitting",
@@ -988,6 +1326,19 @@
         "title": "A sharp relative logarithmic Sobolev inequality without symmetry",
         "description": "A related Gaussian rigidity result: equality in a relative logarithmic Sobolev bound forces the differences between two laws onto independent Gaussian factors. This classifies exact equality pairs under its own hypotheses; it does not supply the quantitative transport estimate here."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.23340287",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23807328",
+        "date": "2026-10-30",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23340288",
+        "date": "2026-10-13",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -1008,7 +1359,20 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Let \\(S\\) be a finite nonempty set in a product of \\(d\\) coordinate spaces, and let \\(\\mathrm{U}_S\\) be its uniform law. We prove that some nonempty Cartesian box \\(B\\) satisfies \\[|S\\triangle B|\\le 10\\operatorname{DTC}(\\mathrm{U}_S)|S|,\\] where dual total correlation is computed using natural logarithms. The constant does not depend on the dimension or on the coordinate alphabets. The proof follows actual coordinate slices: their average disagreement is bounded linearly by mutual information, while an exact entropy identity retains the deficit available within each slice. Selecting one slice with both costs controlled makes the induction close with the same constant. The resulting Loomis–Whitney stability estimate has coefficient \\(20(d-1)\\) under the usual normalized near-equality assumption. A two-point example shows that linear dependence on \\(d\\) is necessary in that normalization. The constants are not claimed sharp.",
-    "teaser": "Dual total correlation controls how far a finite set is from a Cartesian box. The bound has a constant independent of the dimension and the coordinate alphabets."
+    "teaser": "Dual total correlation controls how far a finite set is from a Cartesian box. The bound has a constant independent of the dimension and the coordinate alphabets.",
+    "concept_doi": "10.5281/zenodo.23320866",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23771577",
+        "date": "2026-10-29",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23320867",
+        "date": "2026-10-12",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "arboreal-height-cubic-squares",
@@ -1028,7 +1392,20 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "The arboreal height of a totally real algebraic integer is the least height of a finite rooted tree having it as an adjacency eigenvalue. Let \\(\\alpha=\\lambda^2\\) be a totally positive algebraic integer of degree three, and suppose that each open gap between consecutive conjugates of \\(\\alpha\\) contains an integer. We prove that \\(\\lambda\\) has arboreal height at most three. Together with Schaeffer’s height-two criterion, this gives exact height two when the minimal polynomial of \\(\\alpha\\) has a root modulo two, and exact height three otherwise. The proof uses interpolation to express additive inverses as finite nonnegative integer combinations of star resolvents. Salez’s affine identity supplies inverses at the next branching level, where a cubic polynomial identity completes the construction. All intermediate branches are invertible at the prescribed eigenvalue. A dilation corollary determines the height of every sufficiently large integer multiple of a square root of an arbitrary totally positive cubic algebraic integer.",
-    "teaser": "For totally positive cubic algebraic integers with an integer in each conjugate gap, the paper determines the arboreal height of their square roots."
+    "teaser": "For totally positive cubic algebraic integers with an integer in each conjugate gap, the paper determines the arboreal height of their square roots.",
+    "concept_doi": "10.5281/zenodo.23479533",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23779412",
+        "date": "2026-10-29",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23479534",
+        "date": "2026-10-19",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "brascamp-lieb-scaling",
@@ -1048,7 +1425,25 @@
     ],
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order \\(k^{-1/2}\\), clarifying the scope of the complete-iteration conclusion."
+    "abstract_tex": "We give a proof of full convergence of the prescribed Brascamp–Lieb scaling flow for every feasible real datum with positive real weights, answering Question 2.10 of Bez, Gauvan, and Tsuji. The limit is geometric, and the sequence of complete scaling iterations has finite length in the product Frobenius norm. Stacking the matrices with square-root weights identifies the two normalizations with nearest-point projections onto a product of scaled row-Stiefel manifolds and a column-Stiefel manifold. The result then follows from the asymptotic normalization theorem of Bez, Gauvan, and Tsuji and the established local alternating-projection theory of Noll and Rondepierre. We also give a direct verification of the descent conditions of Attouch, Bolte, and Svaiter. The one-dimensional-output recurrence agrees with the prescribed-norm frame algorithm studied by Zhu and Li. An explicit feasible example has infinite interleaved half-step length and error of order \\(k^{-1/2}\\), clarifying the scope of the complete-iteration conclusion.",
+    "concept_doi": "10.5281/zenodo.23077017",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23744134",
+        "date": "2026-10-28",
+        "version": "1.2"
+      },
+      {
+        "doi": "10.5281/zenodo.23367298",
+        "date": "2026-10-14",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23077018",
+        "date": "2026-10-01",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "cyclovariety-mahler-measures",
@@ -1075,6 +1470,19 @@
         "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures: Expanded mathematical exposition",
         "description": "This explanatory companion develops the same principal lower bound through cyclotomic coordinates, the Jensen identity and exact moment counts, with worked examples and figures."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.23138517",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23744322",
+        "date": "2026-10-28",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23138518",
+        "date": "2026-10-04",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -1096,7 +1504,15 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Let \\(R=\\operatorname{Nr}(\\mathbb{Z})\\) be the integer necklace ring and let \\(B=\\prod_{n\\ge1}\\mathbb{Z}\\) be its ghost product. We study ideal radicals and the ordinary prime spectrum through this embedding. For every ideal \\(I\\subseteq R\\), we prove \\((IB\\cap R)^2\\subseteq I\\). It follows that radicals contract and every prime of \\(R\\) lifts to \\(B\\). We characterize the coordinatewise gcd profiles of finite ghost families by truncated valuation conditions and show that two ghosts realize every such profile. Consequently every finitely generated ideal of \\(R\\) has arithmetical rank at most two. The profiles give an arithmetic presentation of the lattice of quasicompact Zariski opens and of the spectrum, including specialization and the patch topology. A least compatible multiple construction gives infinitary divisibility criteria for equality and containment of ambient prime contractions. We also classify the primes closed in the necklace coordinate topology and describe all ambient primes above each of them. The resulting account distinguishes the full ordinary spectrum from its coordinate-topology-closed part and relates both to the known positive-characteristic and \\(p\\)-adic constructions.",
-    "teaser": "The ghost embedding of the integer necklace ring gives a way to recover ideal radicals and describe the prime spectrum. Every finitely generated ideal has arithmetical rank at most two."
+    "teaser": "The ghost embedding of the integer necklace ring gives a way to recover ideal radicals and describe the prime spectrum. Every finitely generated ideal has arithmetical rank at most two.",
+    "concept_doi": "10.5281/zenodo.23674727",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23674728",
+        "date": "2026-10-26",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "recovery-without-a-declining-opponent",
@@ -1125,6 +1541,14 @@
         "title": "Interpreting Recovery in Human–Robot Affinity",
         "description": "The conceptual companion examines model comparison, observation assumptions and the distinction between individual and averaged recovery."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.23557942",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23557943",
+        "date": "2026-10-22",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -1151,6 +1575,19 @@
         "title": "A commutator estimate for the Golden–Thompson gap in qubit chains",
         "description": "A related use of the squared commutator: the qubit-chain paper bounds the Golden–Thompson trace gap at high temperature. Its target is a trace-exponential gap, while the stability estimate here measures distance to a commutator equality pair."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.23063745",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23495116",
+        "date": "2026-10-20",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23063746",
+        "date": "2026-09-30",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -1171,7 +1608,15 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Consider a network with labelled boundary terminals and unobserved interior vertices, each connected to every terminal, with no other edges in the network. On an edge incident to interior vertex \\(c\\), the current law is \\(a_{ci}(v+\\lambda_c v^3)\\), where \\(a_{ci}>0\\) and the positive ratio \\(\\lambda_c\\) is shared by all edges at that vertex. For two or more interior vertices, the differential boundary response at zero has a continuous ambiguity in the conductances. We prove that the response at zero together with the differential response at one nonzero, single-terminal bias determines all conductances and cubic ratios up to permutation of the interior vertices. The sufficient conditions are full column rank of two boundary-profile matrices and distinct component ratios in a matrix pencil. For a fixed nonzero bias, these conditions hold on an open dense set of full measure when each profile block has at least as many terminals as interior vertices. The proof combines differential-conductance reduction and established simultaneous diagonalization with an explicit recovery of physical scales. A two-center, five-terminal example illustrates every stage of the inverse. The result concerns exact differential data and the stated cubic network class; it makes no uniform stability or optimal terminal-count claim.",
-    "teaser": "For a cubic network with hidden star centers, differential boundary responses at zero and one nonzero bias determine the conductances and cubic ratios under stated conditions."
+    "teaser": "For a cubic network with hidden star centers, differential boundary responses at zero and one nonzero bias determine the conductances and cubic ratios under stated conditions.",
+    "concept_doi": "10.5281/zenodo.23479393",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23479394",
+        "date": "2026-10-19",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "golden-thompson-qubit-chains",
@@ -1200,6 +1645,14 @@
         "title": "Dimension-independent stability of the real Böttcher–Wenzel inequality",
         "description": "A related commutator estimate for real matrices: near equality in the Böttcher–Wenzel bound forces proximity to its equality set in Frobenius norm. This is an extremal stability problem rather than a high-temperature trace estimate."
       }
+    ],
+    "concept_doi": "10.5281/zenodo.23451301",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23451302",
+        "date": "2026-10-18",
+        "version": "1.0"
+      }
     ]
   },
   {
@@ -1219,7 +1672,20 @@
     ],
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in \\(\\mathrm{O}(r)\\), let \\(\\gamma\\) be the normalized scalar Laplacian gap and let \\(\\Lambda_r\\) be the sum of the lowest \\(r\\) normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration \\(\\nu(Q)\\le(3+12/\\gamma)\\Lambda_r/r\\). The coefficient is independent of \\(r\\) and depends on the graph only through \\(\\gamma\\). The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed."
+    "abstract_tex": "Spectral methods for orthogonal synchronization relax the orthogonality constraints and round the blocks to the orthogonal group. We bound the objective value after this rounding in terms of the spectral relaxation. On any finite connected weighted graph with labels in \\(\\mathrm{O}(r)\\), let \\(\\gamma\\) be the normalized scalar Laplacian gap and let \\(\\Lambda_r\\) be the sum of the lowest \\(r\\) normalized connection Laplacian eigenvalues. Nearest-orthogonal rounding of the degree-normalized bottom spectral frame gives normalized squared-Frobenius frustration \\(\\nu(Q)\\le(3+12/\\gamma)\\Lambda_r/r\\). The coefficient is independent of \\(r\\) and depends on the graph only through \\(\\gamma\\). The proof controls the positive magnitudes of the spectral blocks through a classical matrix absolute-value inequality, graph Poincaré and the frame’s second-moment normalization. We compare this certificate with the dimension-dependent connection-Cheeger bound and two dimension-independent optimum-relative estimates: a Frobenius perturbation deduction with graph dependence and a comparison using the next connection eigenvalue. No closeness to a consistent assignment is assumed.",
+    "concept_doi": "10.5281/zenodo.23053834",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23415962",
+        "date": "2026-10-16",
+        "version": "1.1"
+      },
+      {
+        "doi": "10.5281/zenodo.23053835",
+        "date": "2026-09-30",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "systematic-gibbs-scans",
@@ -1239,7 +1705,15 @@
     "pdf": "paper.pdf",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "abstract_tex": "Let \\(P_1,\\ldots,P_n\\) be the single-site heat-bath operators of a finite probability law. Suppose that \\(\\operatorname{Ent}_{\\mu}(g^2)\\le L\\sum_i\\lVert(I-P_i)g\\rVert_2^2\\) and that each update fails to commute with at most \\(\\Delta\\) others. We prove that every ordered sweep contracts entropy by a factor at most \\(L\\Delta^2/(1+L\\Delta^2)\\). Approximate tensorization with constant \\(C\\) and a lower bound \\(b\\) on positive full one-site conditional probabilities gives \\(L=C[2+2\\log(1/b)]\\). The estimate permits constrained support and prescribed orders that vary between sweeps. Only full one-site conditional probabilities are bounded below; no lower bound under arbitrary partial conditioning is required. The proof follows square roots of the evolving densities, bounds their terminal local residuals using commutation, and charges their squared movement to entropy loss. Applied to the established fully frustrated hypercube Ising model with \\(n=2^d\\) sites and fixed inverse temperature \\(0<a<1/2\\), the estimate gives \\(O_a(d^{5/2}\\log(n/\\varepsilon))\\) complete sweeps from every starting state, uniformly over prescribed update orders. We compare this conclusion with consequences of earlier proofs and with the faster bound available for a chosen checkerboard order.",
-    "teaser": "The paper bounds how much entropy a full Gibbs sweep can retain, using a functional inequality and the number of updates that fail to commute. The bound holds for every prescribed order."
+    "teaser": "The paper bounds how much entropy a full Gibbs sweep can retain, using a functional inequality and the number of updates that fail to commute. The bound holds for every prescribed order.",
+    "concept_doi": "10.5281/zenodo.23299483",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23299484",
+        "date": "2026-10-11",
+        "version": "1.0"
+      }
+    ]
   },
   {
     "slug": "cyclovariety-mahler-exposition",
@@ -1263,6 +1737,14 @@
         "slug": "cyclovariety-mahler-measures",
         "title": "A uniform logarithmic lower bound for cyclovariety Mahler measures",
         "description": "The research preprint presents the same principal lower bound in a shorter proof. The linked revised version retains the theorem and constants explained here."
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.23284430",
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.23284431",
+        "date": "2026-10-10",
+        "version": ""
       }
     ]
   }

@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>From two actions to three in the comparison of statistical experiments</title>
+    <link>https://vaseghisam.github.io/papers/two-to-three-action-experiments/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.25196960</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.1 — Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.</description>
+    <category>Probability and information</category>
+  </item>
+  <item>
     <title>Geometric Substitutes for Positivity in Analytic Inversion</title>
     <link>https://vaseghisam.github.io/research-notes/geometric-substitutes-for-positivity-in-analytic-inversion/</link>
     <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/geometric-substitutes-for-positivity-in-analytic-inversion/</guid>
@@ -22,12 +30,28 @@
     <category>Research notes</category>
   </item>
   <item>
+    <title>A mixing lower bound for the Pólya-tree Burnside sampler</title>
+    <link>https://vaseghisam.github.io/papers/polya-tree-burnside-mixing/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.25101318</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 2.0 — Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.</description>
+    <category>Probability and algorithms</category>
+  </item>
+  <item>
     <title>Deterministic gaps between positive factorization cost and the entrywise norm</title>
     <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.25090762</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 4.0 — Explicit rational projectors force every positive rank-one decomposition to have large total coordinate cost. For a separate operator, the least cost of a positive approximation grows logarithmically as the entrywise error decreases.</description>
     <category>Matrices and spectral methods</category>
+  </item>
+  <item>
+    <title>Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings</title>
+    <link>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.25068030</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 3.0 — Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases.</description>
+    <category>Probability and algorithms</category>
   </item>
   <item>
     <title>Entanglement across the weights of a finite quantum beam splitter</title>
@@ -62,14 +86,6 @@
     <category>Algebra and number theory</category>
   </item>
   <item>
-    <title>Chi-square mixing of fixed-alphabet Burnside chains and Dirichlet recolorings</title>
-    <link>https://vaseghisam.github.io/papers/fixed-alphabet-burnside-mixing/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24827498</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 2.0 — Fixed-alphabet Burnside chains and balanced Dirichlet recolorings have worst-start chi-square mixing time of order n/log n, including the stated nonreversible cases.</description>
-    <category>Probability and algorithms</category>
-  </item>
-  <item>
     <title>A sharp relative logarithmic Sobolev inequality without symmetry</title>
     <link>https://vaseghisam.github.io/papers/relative-logarithmic-sobolev/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.24834367</guid>
@@ -92,14 +108,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 2.0 — Exact return counts and a polynomial certificate bound mean random-solving times for the standard Rubik’s Cube to a narrow interval, without computing the full spectrum.</description>
     <category>Probability and entropy</category>
-  </item>
-  <item>
-    <title>From two actions to three in the comparison of statistical experiments</title>
-    <link>https://vaseghisam.github.io/papers/two-to-three-action-experiments/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24724972</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — Agreement on all two-action decisions controls three-action decisions with sharp loss of order t log²(1/t), independently of the numbers of states and signals.</description>
-    <category>Probability and information</category>
   </item>
   <item>
     <title>Local crystal order and planar vacancies in the low-temperature Gaussian core model</title>
@@ -196,14 +204,6 @@
     <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     <description>Research preprint · Version 1.0 — Whenever a complete join has a Hamiltonian path and its parts differ in size by at most five, endpoint rotations connect all such paths. Kazazi’s examples show that connectivity can first fail at six.</description>
     <category>Graph theory and algorithms</category>
-  </item>
-  <item>
-    <title>A mixing lower bound for the Pólya-tree Burnside sampler</title>
-    <link>https://vaseghisam.github.io/papers/polya-tree-burnside-mixing/</link>
-    <guid isPermaLink="false">doi:10.5281/zenodo.24339320</guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 1.0 — Large families of identical branches preserve memory of a star for order √(log n) sweeps, forcing total variation distance to remain near one.</description>
-    <category>Probability and algorithms</category>
   </item>
   <item>
     <title>Sharp constants for bounded ratios of rank-two Lorentzian matrices</title>
