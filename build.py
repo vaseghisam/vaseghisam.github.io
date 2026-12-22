@@ -5,15 +5,17 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import date
+from datetime import date, datetime
+from hashlib import sha256
 from pathlib import Path
 from urllib.parse import quote
-from discovery import markup, rss_feed, update_manifest
+from zoneinfo import ZoneInfo
+
+from discovery import STATE_FILE, markup, rss_feed, update_manifest
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://vaseghisam.github.io"
 AUTHOR = "Sam Vaseghi"
-CATALOGUE_UPDATED = "2026-12-15"
 ORCID = "https://orcid.org/0009-0006-4105-1949"
 EMAIL = "sam.vaseghi@wisehouse-publishing.com"
 CATALOGUE_DESCRIPTION = (
@@ -31,6 +33,33 @@ def esc(value: object) -> str:
 
 def formatted_day(value: str) -> str:
     return date.fromisoformat(value).strftime("%-d %B %Y")
+
+
+def catalogue_fingerprint(root: Path, papers: list[dict], notes: list[dict]) -> str:
+    """Track the catalogue's inputs independently of formatting and file times."""
+    contents = {
+        "papers": papers,
+        "notes": notes,
+        "pdfs": [
+            sha256((root / "papers" / p["slug"] / p["pdf"]).read_bytes()).hexdigest()
+            for p in papers if p.get("pdf")
+        ],
+        "bodies": [
+            (root / "research-notes" / n["slug"] / "body.html.inc").read_text(encoding="utf-8")
+            for n in notes
+        ],
+    }
+    return sha256(json.dumps(contents, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+def catalogue_state(path: Path, fingerprint: str) -> dict:
+    """Keep the original Stockholm build date for as long as the contents match."""
+    if path.is_file():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        if previous["sha256"] == fingerprint:
+            return previous
+    today = datetime.now(ZoneInfo("Europe/Stockholm")).date()
+    return {"updated": today.isoformat(), "sha256": fingerprint}
 
 
 def head(title: str, description: str, canonical: str, extra: str = "", paper: dict | None = None, *, note: dict | None = None) -> str:
@@ -65,12 +94,12 @@ def navigation(active: str = "") -> str:
 </header>"""
 
 
-def footer() -> str:
+def footer(catalogue_date: str) -> str:
     return f"""<footer class="site-footer">
   <div class="shell footer-grid">
     <p><strong>Sam Vaseghi</strong><br>Wisehouse Science Communication Lab<br>Wisehouse AB · Sweden</p>
     <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
-    <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a> · <a href="/rss.xml">RSS</a><br><span class="muted">Catalogue updated {formatted_day(CATALOGUE_UPDATED)}</span></p>
+    <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a> · <a href="/rss.xml">RSS</a><br><span class="muted">Catalogue updated {formatted_day(catalogue_date)}</span></p>
   </div>
 </footer>
 {CLOUDFLARE_WEB_ANALYTICS}"""
@@ -96,7 +125,7 @@ def card(paper: dict) -> str:
 </article>"""
 
 
-def homepage(papers: list[dict]) -> str:
+def homepage(papers: list[dict], catalogue_date: str) -> str:
     groups = sorted({p["group"] for p in papers})
     controls = "".join(
         f'<button type="button" class="filter" data-filter="{esc(group)}" aria-pressed="false">{esc(group)}</button>'
@@ -139,12 +168,12 @@ def homepage(papers: list[dict]) -> str:
     <div class="shell about-grid"><h2 id="about-heading" class="eyebrow accent">About the author</h2><div><p>Sam Vaseghi conducts research in mathematics and theoretical physics at Wisehouse Science Communication Lab, Wisehouse AB, Sweden. He develops the mathematical work through the Mathematics Knowledge and Connections Program.</p><p>For the exact archived manuscript, license and version history, follow the Zenodo link on each paper page. The author’s identifier is <a href="{ORCID}" rel="me">ORCID 0009-0006-4105-1949</a>.</p></div></div>
   </section>
 </main>
-{footer()}
+{footer(catalogue_date)}
 <script src="/assets/catalogue.js" defer></script>
 </body></html>"""
 
 
-def paper_page(paper: dict) -> str:
+def paper_page(paper: dict, catalogue_date: str) -> str:
     url = f"{BASE}/papers/{paper['slug']}/"
     doi = paper.get("doi")
     title = paper["title"]
@@ -223,11 +252,11 @@ def paper_page(paper: dict) -> str:
     <p class="back-link"><a href="/#papers">← Back to all papers</a></p>
   </article>
 </main>
-{footer()}
+{footer(catalogue_date)}
 </body></html>"""
 
 
-def notes_index(notes: list[dict]) -> str:
+def notes_index(notes: list[dict], catalogue_date: str) -> str:
     description = "Mathematical examples, proofs and methods from the Mathematics Knowledge and Connections Program."
     entries = []
     for note in sorted(notes, key=lambda n: n["published"], reverse=True):
@@ -241,11 +270,11 @@ def notes_index(notes: list[dict]) -> str:
   <p class="notes-intro">{esc(description)}</p>
   <ul class="notes-list">{''.join(entries)}</ul>
 </main>
-{footer()}
+{footer(catalogue_date)}
 </body></html>"""
 
 
-def note_page(note: dict) -> str:
+def note_page(note: dict, catalogue_date: str) -> str:
     slug = note["slug"]
     url = f"{BASE}/research-notes/{quote(slug)}/"
     body = (ROOT / "research-notes" / slug / "body.html.inc").read_text(encoding="utf-8")
@@ -270,7 +299,7 @@ def note_page(note: dict) -> str:
       <p><a href="/research-notes/">All research notes</a></p></footer>
   </article>
 </main>
-{footer()}
+{footer(catalogue_date)}
 </body></html>"""
 
 
@@ -288,20 +317,24 @@ def main() -> None:
             or not (ROOT / "papers" / paper["slug"] / pdf).is_file()
         ):
             raise ValueError(f"{paper['slug']} must point to a PDF beside its abstract page")
-    (ROOT / "index.html").write_text(homepage(papers), encoding="utf-8")
+    state_path = ROOT / STATE_FILE
+    state = catalogue_state(state_path, catalogue_fingerprint(ROOT, papers, notes))
+    catalogue_date = state["updated"]
+    (ROOT / "index.html").write_text(homepage(papers, catalogue_date), encoding="utf-8")
     for paper in papers:
         directory = ROOT / "papers" / paper["slug"]
         directory.mkdir(parents=True, exist_ok=True)
-        (directory / "index.html").write_text(paper_page(paper), encoding="utf-8")
-    (notes_root / "index.html").write_text(notes_index(notes), encoding="utf-8")
+        (directory / "index.html").write_text(paper_page(paper, catalogue_date), encoding="utf-8")
+    (notes_root / "index.html").write_text(notes_index(notes, catalogue_date), encoding="utf-8")
     for note in notes:
-        (notes_root / note["slug"] / "index.html").write_text(note_page(note), encoding="utf-8")
+        (notes_root / note["slug"] / "index.html").write_text(note_page(note, catalogue_date), encoding="utf-8")
     urls = [BASE + "/"] + [BASE + f"/papers/{p['slug']}/" for p in papers]
     urls += [BASE + "/research-notes/"] + [BASE + f"/research-notes/{n['slug']}/" for n in notes]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (ROOT / "rss.xml").write_text(rss_feed(BASE, papers, notes), encoding="utf-8")
+    state_path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
     update_manifest(ROOT)
     print(f"Rendered {len(papers)} paper pages, {len(notes)} research notes, indexes and RSS feed.")
 

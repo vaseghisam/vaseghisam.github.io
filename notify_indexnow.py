@@ -16,6 +16,7 @@ from discovery import INDEXNOW_KEY
 
 ENDPOINT = "https://api.indexnow.org/indexnow"
 KEY_PATH = INDEXNOW_KEY + ".txt"
+FOOTER_DATE = re.compile(r'(?<=<span class="muted">Catalogue updated )\d{1,2} [A-Za-z]+ \d{4}(?=</span>)')
 
 
 def git(*args):
@@ -27,17 +28,27 @@ def changed(before):
         before = git("rev-parse", "HEAD^")
     if not re.fullmatch(r"[0-9a-f]{40}", before):
         raise SystemExit("Supply the full previous commit SHA.")
-    paths = git("diff", "--name-only", "--no-renames", before, "HEAD").splitlines()
-    pages, assets = set(), set()
-    for path in paths:
-        if path in {"index.html", "research-notes/index.html"}:
+    changes = git("diff", "--name-status", "--no-renames", before, "HEAD").splitlines()
+    pages, assets, notify = set(), set(), set()
+    for change in changes:
+        status, path = change.split("\t", 1)
+        if path in {"index.html", "research-notes/index.html"} or re.fullmatch(
+            r"(?:papers|research-notes)/[^/]+/index\.html", path
+        ):
             pages.add(path)
-        elif re.fullmatch(r"(?:papers|research-notes)/[^/]+/index\.html", path):
-            pages.add(path)
+            # Verify all changed pages, but a shared date alone is not a new article.
+            if status == "M":
+                old = git("show", f"{before}:{path}")
+                new = (ROOT / path).read_text(encoding="utf-8").strip()
+                if FOOTER_DATE.sub("", old) == FOOTER_DATE.sub("", new):
+                    continue
+            notify.add(path)
         elif re.fullmatch(r"papers/[^/]+/[^/]+\.pdf", path):
-            pages.add(str(Path(path).parent / "index.html"))
+            page = str(Path(path).parent / "index.html")
+            pages.add(page)
+            notify.add(page)
             assets.add(path)
-    return sorted(pages), sorted(assets)
+    return sorted(pages), sorted(assets), sorted(notify)
 
 
 def public_url(path):
@@ -68,7 +79,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--before", default="", help="Previous full commit SHA (default: HEAD parent)")
     args = parser.parse_args()
-    pages, assets = changed(args.before)
+    pages, assets, notify = changed(args.before)
     if not pages:
         print("No changed canonical content pages; no IndexNow request.")
         return
@@ -84,7 +95,10 @@ def main():
             time.sleep(15)
     if pending:
         raise SystemExit("No URLs submitted: public deployment could not be verified: " + ", ".join(pending))
-    urls = [public_url(p) for p in pages]
+    if not notify:
+        print("Verified catalogue date changes only. No IndexNow request.")
+        return
+    urls = [public_url(p) for p in notify]
     payload = {"host": urlsplit(BASE).netloc, "key": INDEXNOW_KEY,
                "keyLocation": public_url(KEY_PATH), "urlList": urls}
     request = Request(ENDPOINT, data=json.dumps(payload).encode("utf-8"),

@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 SITE = "MKCP — Research papers"
+STATE_FILE = "catalogue-state.json"
 INDEXNOW_KEY = "178c9847eb73a2eac78eb75ddc3c20ca"
 
 
@@ -111,8 +112,8 @@ def rss_feed(base, papers, notes=()):
 def manifest_text(root):
     root = Path(root)
     names = {".nojekyll", "README.md", "build.py", "discovery.py",
-             "validate_site.py", "notify_indexnow.py", "index.html",
-             "papers.json", "robots.txt", "sitemap.xml", "rss.xml",
+             "validate_site.py", "notify_indexnow.py", "test_catalogue.py", "index.html",
+             "papers.json", STATE_FILE, "robots.txt", "sitemap.xml", "rss.xml",
              INDEXNOW_KEY + ".txt", ".github/workflows/site-discovery.yml"}
     names.update(p.name for p in root.glob("google*.html") if p.is_file())
     for directory in ("assets", "papers", "research-notes"):

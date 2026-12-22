@@ -6,6 +6,14 @@ A portable, static catalogue of Sam Vaseghi's research in mathematics and theore
 
 Open `index.html` in a browser, or serve the repository root with `python3 -m http.server 8000`. The HTML pages use root-relative links, so a local server is preferable for full navigation. Edit `papers.json`, then run `python3 build.py` to regenerate the homepage, paper pages, sitemap, RSS feed, robots file and preservation checksums. The rendered HTML is committed so the website does not depend on Python at serving time. There are no server-side runtime dependencies. Mathematical typesetting and Cloudflare Web Analytics use optional external browser scripts. The analytics beacon is included in the shared footer by `build.py`, so it is preserved when generating new pages. It measures HTML page visits, not direct PDF downloads. Keep the Google Search Console verification HTML file in the repository root.
 
+### Catalogue date
+
+The shared footer shows the Stockholm date of the last build that changed catalogue content. The build compares the paper and research note records, linked PDFs and note bodies with the fingerprint in `catalogue-state.json`. A later rebuild with identical content keeps the date. Formatting the JSON, editing styles or checking out a fresh clone also leaves it unchanged. The publication and revision dates of individual works remain independent.
+
+Run `python3 build.py` and `python3 validate_site.py` as usual. Commit the generated `catalogue-state.json`, pages and `SHA256SUMS` with the source changes. The deployment check verifies all changed pages and skips IndexNow notifications for pages where only the footer date changed.
+
+Run `python3 -m unittest test_catalogue` to check the date and notification rules.
+
 ## GitHub Pages setup
 
 1. Create a **public** repository named `vaseghisam.github.io` under the `vaseghisam` GitHub account.
