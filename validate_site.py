@@ -10,8 +10,8 @@ from xml.etree import ElementTree as ET
 import shutil
 import subprocess
 
-from build import BASE, AUTHOR, ROOT, homepage, paper_page, notes_index, note_page
-from discovery import INDEXNOW_KEY, rss_feed, manifest_text
+from build import BASE, AUTHOR, ROOT, catalogue_fingerprint, homepage, paper_page, notes_index, note_page
+from discovery import INDEXNOW_KEY, STATE_FILE, rss_feed, manifest_text
 
 
 class Page(HTMLParser):
@@ -49,6 +49,13 @@ class Page(HTMLParser):
 def main():
     papers = json.loads((ROOT / "papers.json").read_text(encoding="utf-8"))
     notes = json.loads((ROOT / "research-notes" / "notes.json").read_text(encoding="utf-8"))
+    try:
+        state = json.loads((ROOT / STATE_FILE).read_text(encoding="utf-8"))
+        catalogue_date = date.fromisoformat(state["updated"]).isoformat()
+        if state["sha256"] != catalogue_fingerprint(ROOT, papers, notes):
+            raise SystemExit(f"Stale {STATE_FILE}. Run python3 build.py.")
+    except (OSError, KeyError, TypeError, ValueError) as exc:
+        raise SystemExit(f"Cannot verify the catalogue date: {exc}. Run python3 build.py.") from exc
     errors = []
 
     def check(condition, message):
@@ -71,8 +78,8 @@ def main():
     note_urls = {section_url + n["slug"] + "/" for n in notes}
     paper_urls = {BASE + f"/papers/{p['slug']}/" for p in papers}
     expected_urls = {BASE + "/", section_url} | paper_urls | note_urls
-    exact("index.html", homepage(papers))
-    exact(section, notes_index(notes))
+    exact("index.html", homepage(papers, catalogue_date))
+    exact(section, notes_index(notes, catalogue_date))
     exact("rss.xml", rss_feed(BASE, papers, notes))
     sitemap = ET.parse(ROOT / "sitemap.xml").getroot()
     ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
@@ -98,13 +105,13 @@ def main():
         check(updated >= published, f"{slug}: note update predates publication")
         path = f"research-notes/{slug}/index.html"
         expected[path] = (section_url + slug + "/", None, note)
-        exact(path, note_page(note))
+        exact(path, note_page(note, catalogue_date))
     for p in papers:
         slug = p["slug"]
         path = f"papers/{slug}/index.html"
         canonical = BASE + f"/papers/{slug}/"
         expected[path] = (canonical, p, None)
-        exact(path, paper_page(p))
+        exact(path, paper_page(p, catalogue_date))
         editions = p["editions"]
         check(editions[0]["doi"] == p["doi"] and editions[0]["date"] == p["version_date"]
               and editions[0]["version"] == p.get("version", ""), f"{slug}: current edition mismatch")
