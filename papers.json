@@ -4,10 +4,10 @@
     "group": "Algebra and number theory",
     "kind": "Research preprint",
     "title": "The sharp rate for sum-difference exponents with boundedly many rational slopes",
-    "version": "1.0",
-    "version_date": "2026-12-05",
-    "record": "https://zenodo.org/records/24858487",
-    "doi": "10.5281/zenodo.24858487",
+    "version": "1.1",
+    "version_date": "2026-12-17",
+    "record": "https://zenodo.org/records/25327186",
+    "doi": "10.5281/zenodo.25327186",
     "pdf": "paper.pdf",
     "keywords": [
       "additive combinatorics",
@@ -22,7 +22,7 @@
     "license_heading": "Record license",
     "teaser": "For every fixed number of observed rational directions, the saving below exponent two has order 1/D. The same complexity determines the optimal power controlling finite-set expansion at each target.",
     "description": "For every fixed number of observed rational directions, the saving below exponent two has order 1/D. The same complexity determines the optimal power controlling finite-set expansion at each target.",
-    "abstract": "How much entropy can one rational projection of a finitely supported rational pair have when the entropies of several other projections are known? Let D be Tao's rational complexity of the target slope relative to the observed slopes. We prove that the sum-difference exponent falls below two by an amount comparable to 1/D, with constants depending only on the number of observations. This establishes the rate proposed by Tao for every fixed number of directions. For each prescribed target, D also determines, up to constants, the least power controlling the expansion of a finite rational set at that target from its measured expansion at the observed slopes. The upper bound on the exponent comes from computing a polynomial multiplier on many independent inputs and bounding its entropy cost per input. The matching examples use a two-scale estimate for sets of polynomial values. Separating degree from coefficient height in the multiplier bound also yields Bloom's product inequality for sums of transcendental dilates.",
+    "abstract": "The sum-difference exponent is the least factor by which the largest observed projection entropy must be multiplied to bound the entropy of a target projection for every finitely supported rational pair. We observe both coordinates, their sum and k ≥ 1 further rational directions. Let D be Tao's rational complexity of a new rational slope, measured by the degrees and coefficient sizes needed to express it as a quotient of polynomials in the k additional slopes. We improve the guaranteed saving below two from order D^(−(k+1)) to order 1/D, uniformly as the slopes vary for fixed k. The author's earlier two-scale construction gives the matching bound. For finite rational sets, the least power controlling target expansion in terms of the largest observed expansion is comparable to D. Sharpness holds at each prescribed target as the set varies. The proof bounds the entropy cost per input of computing one polynomial multiplier on many independent inputs. Separating degree from coefficient height also yields Bloom's product inequality for transcendental dilates.",
     "related": [
       {
         "slug": "sum-difference-exponents",
@@ -36,7 +36,13 @@
       }
     ],
     "concept_doi": "10.5281/zenodo.24858486",
+    "release_note": "Version 1.1 clarifies how the entropy estimate extends to dependent inputs and why the finite-set bound is sharp at each prescribed target. It credits Ben Green’s example as recorded by Konyagin and Łaba and explains how earlier results also yield the inequality for transcendental dilates. It expands the methodology and references. The theorem statements are unchanged.",
     "editions": [
+      {
+        "doi": "10.5281/zenodo.25327186",
+        "date": "2026-12-17",
+        "version": "1.1"
+      },
       {
         "doi": "10.5281/zenodo.24858487",
         "date": "2026-12-05",
