@@ -2,15 +2,13 @@
 """Read-only validation of rendered files, citation metadata, links and hashes."""
 import json
 from html.parser import HTMLParser
-from pathlib import Path
 from datetime import date
 import re
-from urllib.parse import urljoin, urlsplit, unquote, quote
+from urllib.parse import urljoin, urlsplit, unquote
 from xml.etree import ElementTree as ET
-import shutil
-import subprocess
 
-from build import BASE, AUTHOR, ROOT, catalogue_fingerprint, homepage, paper_page, notes_index, note_page
+from build import (BASE, AUTHOR, ROOT, catalogue_fingerprint, check_catalogue_sources,
+                   homepage, paper_page, notes_index, note_page)
 from discovery import INDEXNOW_KEY, STATE_FILE, rss_feed, manifest_text
 
 
@@ -48,6 +46,7 @@ class Page(HTMLParser):
 
 def main():
     papers = json.loads((ROOT / "papers.json").read_text(encoding="utf-8"))
+    check_catalogue_sources(ROOT, papers)
     notes = json.loads((ROOT / "research-notes" / "notes.json").read_text(encoding="utf-8"))
     try:
         state = json.loads((ROOT / STATE_FILE).read_text(encoding="utf-8"))
@@ -117,32 +116,13 @@ def main():
               and editions[0]["version"] == p.get("version", ""), f"{slug}: current edition mismatch")
         ids = [e["doi"] for e in editions]
         check(len(ids) == len(set(ids)) and p["concept_doi"] not in ids, f"{slug}: duplicate DOI")
-        pdf = p.get("pdf")
         if p.get("zenodo_only"):
-            check(not {"pdf", "abstract", "abstract_tex"}.intersection(p),
-                  f"{slug}: no local PDF or abstract allowed for a Zenodo-only entry")
+            check(not {"abstract", "abstract_tex"}.intersection(p),
+                  f"{slug}: this entry uses a short description only")
             check(bool(p.get("teaser", "").strip()), f"{slug}: missing catalogue description")
-            match = re.fullmatch(r"10\.5281/zenodo\.([0-9]+)", p["doi"])
-            check(match and p["record"] == f"https://zenodo.org/records/{match[1]}",
-                  f"{slug}: Zenodo link does not match the edition DOI")
-            directory = ROOT / "papers" / slug
-            check(not any(f.is_file() and f != directory / "index.html" for f in directory.rglob("*")),
-                  f"{slug}: only the catalogue page may be stored locally")
-        else:
-            check(bool(pdf), f"{slug}: no local PDF")
-        if pdf:
-            target = ROOT / "papers" / slug / pdf
-            check(Path(pdf).name == pdf and pdf.endswith(".pdf"), f"{slug}: invalid PDF filename")
-            check(target.is_file(), f"{slug}: PDF missing")
-            if target.is_file():
-                data = target.read_bytes()
-                check(data.startswith(b"%PDF-"), f"{slug}: invalid PDF header")
-                check(len(data) <= 5_000_000, f"{slug}: PDF exceeds Scholar's 5 MB limit")
-                if shutil.which("pdftotext"):
-                    result = subprocess.run(["pdftotext", "-f", "1", "-l", "1", str(target), "-"],
-                                            capture_output=True, timeout=30)
-                    check(result.returncode == 0 and bool(result.stdout.strip()),
-                          f"{slug}: first-page searchable text missing")
+        directory = ROOT / "papers" / slug
+        check(not any(f.is_file() and f != directory / "index.html" for f in directory.rglob("*")),
+              f"{slug}: only the catalogue page may be stored locally")
     actual_pages = {"index.html"}
     for directory in ("papers", "research-notes"):
         actual_pages.update(p.relative_to(ROOT).as_posix()
@@ -175,6 +155,7 @@ def main():
             if path == section:
                 check(note_urls.issubset(links), "Research-note index is missing an article link")
             else:
+                check({p["record"] for p in papers} <= links, "Homepage is missing a Zenodo link")
                 check(section_url in links or BASE + "/#research-notes" in links and note_urls.issubset(links),
                       "Homepage has no link to research notes")
         if paper:
@@ -184,13 +165,9 @@ def main():
                   f"{path}: citation date mismatch")
             if paper.get("doi"):
                 check(page.meta.get("citation_doi") == paper["doi"], f"{path}: DOI mismatch")
-            if paper.get("zenodo_only"):
-                check(paper["record"] in page.links and "citation_pdf_url" not in page.meta
-                      and not any("encoding" in s for s in page.schemas),
-                      f"{path}: expected a Zenodo record link without local full-text metadata")
-            if paper.get("pdf"):
-                check(page.meta.get("citation_pdf_url") == canonical + quote(paper["pdf"]),
-                      f"{path}: citation PDF mismatch")
+            check(paper["record"] in page.links and "citation_pdf_url" not in page.meta
+                  and not any("encoding" in s for s in page.schemas),
+                  f"{path}: expected a Zenodo record link without local full-text metadata")
         for href in page.links:
             target = urlsplit(urljoin(canonical, href))
             if target.netloc != urlsplit(BASE).netloc or target.scheme not in {"http", "https"}:
@@ -201,9 +178,7 @@ def main():
             check(local.is_file(), f"{path}: broken internal link {href}")
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"PASS: {len(papers)} catalogue entries; {len(notes)} research notes; {len(expected)} pages; RSS, sitemap, metadata, internal links, PDF checks and SHA256 manifest.")
-    if not shutil.which("pdftotext"):
-        print("NOTE: PDF searchable-text check skipped (pdftotext unavailable).")
+    print(f"PASS: {len(papers)} catalogue entries; {len(notes)} research notes; {len(expected)} pages; RSS, sitemap, metadata, internal links, Zenodo links and SHA256 manifest.")
 
 
 if __name__ == "__main__":
