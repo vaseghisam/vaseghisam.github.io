@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import html
 import json
+import os
+import re
 from datetime import date, datetime
 from hashlib import sha256
 from pathlib import Path
@@ -35,15 +37,30 @@ def formatted_day(value: str) -> str:
     return date.fromisoformat(value).strftime("%-d %B %Y")
 
 
+def check_catalogue_sources(root: Path, papers: list[dict]) -> None:
+    """Keep manuscript files off the site and link each edition to its own record."""
+    for paper in papers:
+        if "pdf" in paper:
+            raise ValueError(f"{paper['slug']} must link to Zenodo without a PDF field")
+        match = re.fullmatch(r"10\.5281/zenodo\.([0-9]+)", paper.get("doi", ""))
+        if not match or paper.get("record") != f"https://zenodo.org/records/{match[1]}":
+            raise ValueError(f"{paper['slug']} has a Zenodo link inconsistent with the edition DOI")
+    for folder, dirs, names in os.walk(root):
+        dirs[:] = [d for d in dirs if d not in {".git", "__pycache__"}]
+        for name in names:
+            path = Path(folder) / name
+            if name == ".git" or not path.is_file():
+                continue
+            with path.open("rb") as stream:
+                if name.lower().endswith(".pdf") or stream.read(5) == b"%PDF-":
+                    raise ValueError(f"Store {path.relative_to(root)} on Zenodo only")
+
+
 def catalogue_fingerprint(root: Path, papers: list[dict], notes: list[dict]) -> str:
     """Track the catalogue's inputs independently of formatting and file times."""
     contents = {
         "papers": papers,
         "notes": notes,
-        "pdfs": [
-            sha256((root / "papers" / p["slug"] / p["pdf"]).read_bytes()).hexdigest()
-            for p in papers if p.get("pdf")
-        ],
         "bodies": [
             (root / "research-notes" / n["slug"] / "body.html.inc").read_text(encoding="utf-8")
             for n in notes
@@ -111,11 +128,8 @@ def card(paper: dict) -> str:
     teaser = paper.get("teaser")
     if teaser is None:
         teaser = abstract[:250].rsplit(" ", 1)[0] + "…" if len(abstract) > 250 else abstract
-    pdf = paper.get("pdf")
     reading_link = (
-        f'<a href="{href}{quote(pdf)}" type="application/pdf" '
-        f'aria-label="Read PDF of {esc(paper["title"])}">Read PDF</a>'
-        if pdf else f'<a href="{esc(paper["record"])}" aria-label="Read {esc(paper["title"])} on Zenodo">Read on Zenodo</a>'
+        f'<a href="{esc(paper["record"])}" aria-label="Read {esc(paper["title"])} on Zenodo">Read on Zenodo</a>'
     )
     return f"""<article class="paper-card" data-group="{esc(paper['group'])}" data-search="{esc((paper['title'] + ' ' + abstract + ' ' + ' '.join(paper['keywords'])).lower())}">
   <div class="card-top"><span class="eyebrow">{esc(paper['group'])}</span><span class="paper-kind">{esc(paper['kind'])}</span></div>
@@ -179,7 +193,6 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
     title = paper["title"]
     publication_date = date.fromisoformat(paper["version_date"])
     year = publication_date.year
-    pdf = paper.get("pdf")
     metadata = [
         f'<meta name="citation_title" content="{esc(title)}">',
         f'<meta name="citation_author" content="{esc(AUTHOR)}">',
@@ -187,8 +200,6 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
     ]
     if doi:
         metadata.append(f'<meta name="citation_doi" content="{esc(doi)}">')
-    if pdf:
-        metadata.append(f'<meta name="citation_pdf_url" content="{esc(url + quote(pdf))}">')
     extra = "\n  ".join(metadata)
     version = f'Version {esc(paper["version"])}' if paper.get("version") else "Archived edition"
     citation_type = "Explanatory companion" if paper["kind"] == "Explanatory companion" else "Preprint"
@@ -196,7 +207,6 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
         cite = f'{AUTHOR}. {title}. {citation_type}, {version}, {year}. https://doi.org/{doi}'
     else:
         cite = f'{AUTHOR}. {title}. {citation_type}, {version}, {year}. See the linked Zenodo record for its current citation.'
-    record_label = paper.get("record_label", "Read the Zenodo record")
     concept_doi = paper.get("concept_doi")
     latest = (
         f'<div><dt>Latest edition</dt><dd><a href="https://doi.org/{esc(concept_doi)}">Latest version on Zenodo</a></dd></div>'
@@ -204,18 +214,16 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
     )
     editions = paper["editions"]
     rows = []
-    for index, item in enumerate(editions):
+    for item in editions:
         label = "Version " + item["version"] if item["version"] else "Archived edition"
-        tag = " · PDF on this page" if index == 0 and pdf else ""
-        rows.append(f'<li><a href="https://doi.org/{esc(item["doi"])}">{esc(label)}</a> · {esc(formatted_day(item["date"]))}{tag}</li>')
+        rows.append(f'<li><a href="https://doi.org/{esc(item["doi"])}">{esc(label)}</a> · {esc(formatted_day(item["date"]))}</li>')
     history = '<section class="editions"><h2>Version history</h2><ul>' + "".join(rows) + "</ul>"
     if paper.get("release_note"):
         history += f'<p>{esc(paper["release_note"])}</p>'
     history += "</section>"
-    pdf_button = f'<a class="button secondary" href="{quote(pdf)}" type="application/pdf">Read this PDF <span aria-hidden="true">↗</span></a>' if pdf else ""
     license_url = paper.get("license_url")
     license_record = (
-        f'<div><dt>{esc(paper.get("license_heading", "PDF license"))}</dt><dd><a rel="license" href="{esc(license_url)}">{esc(paper.get("license_label", "CC BY 4.0"))}</a></dd></div>'
+        f'<div><dt>{esc(paper.get("license_heading", "Archived PDF license"))}</dt><dd><a rel="license" href="{esc(license_url)}">{esc(paper.get("license_label", "CC BY 4.0"))}</a></dd></div>'
         if license_url else ""
     )
     note = f'<p class="record-note">{esc(paper["status_note"])}</p>' if paper.get("status_note") else ""
@@ -238,16 +246,17 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
         extra += """
   <script>window.MathJax = {output: {displayOverflow: "scroll"}};</script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.0/tex-chtml.js"></script>"""
-    record_button = f'<a class="button primary" href="{esc(paper["record"])}">{esc(record_label)} <span aria-hidden="true">↗</span></a>'
+    label = "Read on Zenodo" if paper["kind"] == "Explanatory companion" else "Read the paper on Zenodo"
+    lead = (
+        f'<p class="zenodo-link"><a class="button primary" href="{esc(paper["record"])}">'
+        f'{label} <span aria-hidden="true">↗</span></a></p>'
+    )
     if paper.get("zenodo_only"):
         description = paper["teaser"]
-        lead = f'<p class="zenodo-link"><a class="button primary" href="{esc(paper["record"])}">Read the paper on Zenodo <span aria-hidden="true">↗</span></a></p>'
-        actions = ""
     else:
         abstract = abstract_tex or paper["abstract"]
         description = paper.get("description", paper["abstract"][:160])
-        lead = f'<h2>Abstract</h2><p class="abstract">{esc(abstract)}</p>'
-        actions = f'<div class="aside-actions">{record_button}{pdf_button}</div>'
+        lead += f'<h2>Abstract</h2><p class="abstract">{esc(abstract)}</p>'
     return head(f"{title} | Sam Vaseghi", description, url, extra, paper) + f"""<body>
 {navigation("papers")}
 <main id="main">
@@ -256,7 +265,7 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
     <header class="article-heading"><p class="eyebrow accent">{esc(paper['kind'])} · {esc(paper['group'])}</p><h1>{esc(title)}</h1><p class="byline"><span class="citation_author">{esc(AUTHOR)}</span> <span class="byline-separator" aria-hidden="true">·</span> Wisehouse Science Communication Lab, Wisehouse AB</p></header>
     <div class="article-layout">
       <div class="article-main">{lead}<h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}{research_note}<div class="citation"><h2>Cite this version</h2><p>{esc(cite)}</p></div>{history}</div>
-      <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl>{actions}{note}</aside>
+      <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl>{note}</aside>
     </div>
     <p class="back-link"><a href="/#papers">← Back to all papers</a></p>
   </article>
@@ -318,14 +327,7 @@ def main() -> None:
     notes = json.loads((notes_root / "notes.json").read_text(encoding="utf-8"))
     assert papers
     assert len({p["slug"] for p in papers}) == len(papers)
-    for paper in papers:
-        pdf = paper.get("pdf")
-        if pdf and (
-            Path(pdf).name != pdf
-            or not pdf.endswith(".pdf")
-            or not (ROOT / "papers" / paper["slug"] / pdf).is_file()
-        ):
-            raise ValueError(f"{paper['slug']} must point to a PDF beside its abstract page")
+    check_catalogue_sources(ROOT, papers)
     state_path = ROOT / STATE_FILE
     state = catalogue_state(state_path, catalogue_fingerprint(ROOT, papers, notes))
     catalogue_date = state["updated"]

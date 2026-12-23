@@ -1,4 +1,4 @@
-"""Regression checks for the catalogue date and discovery notifications."""
+"""Regression checks for the catalogue date, Zenodo links and discovery notifications."""
 import json
 import unittest
 from datetime import datetime, timezone
@@ -29,9 +29,9 @@ class CatalogueDateTests(unittest.TestCase):
     def test_catalogue_inputs(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)
-            papers = [{"slug": "one", "pdf": "paper.pdf", "title": "First"}]
+            papers = [{"slug": "one", "record": "https://zenodo.org/records/11", "title": "First"}]
             notes = [{"slug": "two", "title": "Second"}]
-            files = [root / "papers/one/paper.pdf", root / "research-notes/two/body.html.inc"]
+            files = [root / "research-notes/two/body.html.inc"]
             for path in files:
                 path.parent.mkdir(parents=True)
                 path.write_bytes(b"original")
@@ -68,11 +68,46 @@ class CatalogueDateTests(unittest.TestCase):
                 pages, _, notify = notify_indexnow.changed("a" * 40)
                 self.assertEqual(pages, ["index.html", page])
                 self.assertEqual(notify, ["index.html"])
-                git.side_effect = [diff + "\nM\tpapers/one/paper.pdf", old, old]
-                self.assertIn(page, notify_indexnow.changed("a" * 40)[2])
+                git.side_effect = [diff + "\nD\tpapers/one/paper.pdf", old, old]
+                _, removed, notify = notify_indexnow.changed("a" * 40)
+                self.assertEqual(removed, ["papers/one/paper.pdf"])
+                self.assertIn(page, notify)
 
 
 class ZenodoOnlyTests(unittest.TestCase):
+    def test_every_reading_link_targets_the_cited_edition(self):
+        papers = json.loads((build.ROOT / "papers.json").read_text(encoding="utf-8"))
+        for paper in papers:
+            with self.subTest(slug=paper["slug"]):
+                target = "https://zenodo.org/records/" + paper["doi"].split(".")[-1]
+                page = build.paper_page(paper, "2026-12-23")
+                for html in (build.card(paper), page):
+                    self.assertIn(f'href="{target}"', html)
+                    self.assertNotIn(".pdf", html.lower())
+                    self.assertNotIn("application/pdf", html)
+                self.assertNotIn("citation_pdf_url", page)
+                self.assertEqual("<h2>Abstract</h2>" in page, "abstract" in paper)
+
+    def test_reject_pdf_field_and_wrong_edition(self):
+        paper = {"slug": "one", "doi": "10.5281/zenodo.11", "record": "https://zenodo.org/records/11"}
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            build.check_catalogue_sources(root, [paper])
+            for change in ({"pdf": "paper.pdf"}, {"record": "https://zenodo.org/records/12"}):
+                with self.subTest(change=change), self.assertRaises(ValueError):
+                    build.check_catalogue_sources(root, [{**paper, **change}])
+
+    def test_reject_unlisted_pdf_anywhere_on_site(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "assets").mkdir()
+            for filename, data in [("stray.PdF", b"test"), ("renamed.bin", b"%PDF-1.6")]:
+                path = root / "assets" / filename
+                path.write_bytes(data)
+                with self.subTest(filename=filename), self.assertRaises(ValueError):
+                    build.check_catalogue_sources(root, [])
+                path.unlink()
+
     def test_factorization_records_link_to_zenodo_in_both_directions(self):
         papers = json.loads((build.ROOT / "papers.json").read_text(encoding="utf-8"))
         slugs = {"positive-factorization-cost", "rank-two-positive-factorization-cost"}
@@ -84,12 +119,7 @@ class ZenodoOnlyTests(unittest.TestCase):
             with self.subTest(slug=slug):
                 self.assertTrue(paper["zenodo_only"])
                 self.assertFalse({"pdf", "abstract", "abstract_tex"} & paper.keys())
-                target = "https://zenodo.org/records/" + paper["doi"].split(".")[-1]
                 page = build.paper_page(paper, "2026-12-23")
-                for html in (build.card(paper), page):
-                    self.assertIn(f'href="{target}"', html)
-                    self.assertNotIn(".pdf", html)
-                self.assertNotIn("citation_pdf_url", page)
                 self.assertNotIn("<h2>Abstract</h2>", page)
                 other, = slugs - {slug}
                 self.assertIn(f'href="/papers/{other}/"', page)

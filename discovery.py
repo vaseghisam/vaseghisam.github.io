@@ -5,7 +5,6 @@ from hashlib import sha256
 from html import escape
 import json
 from pathlib import Path
-from urllib.parse import quote
 
 SITE = "MKCP — Research papers"
 STATE_FILE = "catalogue-state.json"
@@ -34,10 +33,6 @@ def markup(base, author_name, orcid, title, description, canonical, paper=None, 
         if paper.get("doi"):
             schema["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI", "value": paper["doi"]}
             schema["sameAs"] = "https://doi.org/" + paper["doi"]
-        if paper.get("pdf"):
-            schema["encoding"] = {"@type": "MediaObject",
-                                  "contentUrl": canonical + quote(paper["pdf"]),
-                                  "encodingFormat": "application/pdf"}
     elif note is not None:
         schema = {
             "@context": "https://schema.org", "@type": "BlogPosting",
@@ -111,7 +106,7 @@ def rss_feed(base, papers, notes=()):
 
 def manifest_text(root):
     root = Path(root)
-    names = {".nojekyll", "README.md", "build.py", "discovery.py",
+    names = {".gitignore", ".nojekyll", "README.md", "build.py", "discovery.py",
              "validate_site.py", "notify_indexnow.py", "test_catalogue.py", "index.html",
              "papers.json", STATE_FILE, "robots.txt", "sitemap.xml", "rss.xml",
              INDEXNOW_KEY + ".txt", ".github/workflows/site-discovery.yml"}
