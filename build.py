@@ -107,21 +107,21 @@ def footer(catalogue_date: str) -> str:
 
 def card(paper: dict) -> str:
     href = f"/papers/{quote(paper['slug'])}/"
-    abstract = paper["abstract"]
+    abstract = paper.get("abstract") or paper["teaser"]
     teaser = paper.get("teaser")
     if teaser is None:
         teaser = abstract[:250].rsplit(" ", 1)[0] + "…" if len(abstract) > 250 else abstract
     pdf = paper.get("pdf")
-    pdf_link = (
+    reading_link = (
         f'<a href="{href}{quote(pdf)}" type="application/pdf" '
         f'aria-label="Read PDF of {esc(paper["title"])}">Read PDF</a>'
-        if pdf else ""
+        if pdf else f'<a href="{esc(paper["record"])}" aria-label="Read {esc(paper["title"])} on Zenodo">Read on Zenodo</a>'
     )
-    return f"""<article class="paper-card" data-group="{esc(paper['group'])}" data-search="{esc((paper['title'] + ' ' + paper['abstract'] + ' ' + ' '.join(paper['keywords'])).lower())}">
+    return f"""<article class="paper-card" data-group="{esc(paper['group'])}" data-search="{esc((paper['title'] + ' ' + abstract + ' ' + ' '.join(paper['keywords'])).lower())}">
   <div class="card-top"><span class="eyebrow">{esc(paper['group'])}</span><span class="paper-kind">{esc(paper['kind'])}</span></div>
   <h3><a href="{href}">{esc(paper['title'])}</a></h3>
   <p class="card-abstract">{esc(teaser)}</p>
-  <div class="card-bottom"><span>{esc(paper.get('version', ''))} · {esc(formatted_day(paper['version_date']))}</span><div class="card-links">{pdf_link}<a href="{href}" aria-label="Details for {esc(paper['title'])}">Read paper details <span aria-hidden="true">→</span></a></div></div>
+  <div class="card-bottom"><span>{esc(paper.get('version', ''))} · {esc(formatted_day(paper['version_date']))}</span><div class="card-links">{reading_link}<a href="{href}" aria-label="Details for {esc(paper['title'])}">Read paper details <span aria-hidden="true">→</span></a></div></div>
 </article>"""
 
 
@@ -152,7 +152,7 @@ def homepage(papers: list[dict], catalogue_date: str) -> str:
     <div class="hero-figure" aria-hidden="true"><div class="figure-grid"><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span><span class="orbit orbit-c"></span><span class="axis axis-a"></span><span class="axis axis-b"></span><span class="figure-dot dot-a"></span><span class="figure-dot dot-b"></span><span class="figure-dot dot-c"></span></div><p>structure<br><span>across fields</span></p></div>
   </section>
   <section class="statement">
-    <div class="shell statement-inner"><p class="eyebrow">The catalogue</p><p>Each entry has its own abstract page. The Zenodo links lead to the citable records and version histories.</p><span class="stat"><strong>{research_count}</strong> research preprints<br><strong>{companion_count:02}</strong> {companion_label}</span></div>
+    <div class="shell statement-inner"><p class="eyebrow">The catalogue</p><p>Each entry links to the archived paper and its version history on Zenodo.</p><span class="stat"><strong>{research_count}</strong> research preprints<br><strong>{companion_count:02}</strong> {companion_label}</span></div>
   </section>
   <section id="papers" class="papers-section shell" aria-labelledby="papers-heading">
     <div class="section-heading"><div><p class="eyebrow accent">Publications</p><h2 id="papers-heading">Browse the papers</h2></div><p>Public preprint records are listed here. Repository hosting does not indicate peer review.</p></div>
@@ -206,7 +206,7 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
     rows = []
     for index, item in enumerate(editions):
         label = "Version " + item["version"] if item["version"] else "Archived edition"
-        tag = " · PDF on this page" if index == 0 else ""
+        tag = " · PDF on this page" if index == 0 and pdf else ""
         rows.append(f'<li><a href="https://doi.org/{esc(item["doi"])}">{esc(label)}</a> · {esc(formatted_day(item["date"]))}{tag}</li>')
     history = '<section class="editions"><h2>Version history</h2><ul>' + "".join(rows) + "</ul>"
     if paper.get("release_note"):
@@ -238,16 +238,25 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
         extra += """
   <script>window.MathJax = {output: {displayOverflow: "scroll"}};</script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.0/tex-chtml.js"></script>"""
-    abstract = abstract_tex or paper["abstract"]
-    return head(f"{title} | Sam Vaseghi", paper.get("description", paper["abstract"][:160]), url, extra, paper) + f"""<body>
+    record_button = f'<a class="button primary" href="{esc(paper["record"])}">{esc(record_label)} <span aria-hidden="true">↗</span></a>'
+    if paper.get("zenodo_only"):
+        description = paper["teaser"]
+        lead = f'<p class="zenodo-link"><a class="button primary" href="{esc(paper["record"])}">Read the paper on Zenodo <span aria-hidden="true">↗</span></a></p>'
+        actions = ""
+    else:
+        abstract = abstract_tex or paper["abstract"]
+        description = paper.get("description", paper["abstract"][:160])
+        lead = f'<h2>Abstract</h2><p class="abstract">{esc(abstract)}</p>'
+        actions = f'<div class="aside-actions">{record_button}{pdf_button}</div>'
+    return head(f"{title} | Sam Vaseghi", description, url, extra, paper) + f"""<body>
 {navigation("papers")}
 <main id="main">
   <article class="article-shell shell">
     <p class="breadcrumb"><a href="/#papers">All papers</a><span aria-hidden="true">/</span>{esc(paper['group'])}</p>
     <header class="article-heading"><p class="eyebrow accent">{esc(paper['kind'])} · {esc(paper['group'])}</p><h1>{esc(title)}</h1><p class="byline"><span class="citation_author">{esc(AUTHOR)}</span> <span class="byline-separator" aria-hidden="true">·</span> Wisehouse Science Communication Lab, Wisehouse AB</p></header>
     <div class="article-layout">
-      <div class="article-main"><h2>Abstract</h2><p class="abstract">{esc(abstract)}</p><h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}{research_note}<div class="citation"><h2>Cite this version</h2><p>{esc(cite)}</p></div>{history}</div>
-      <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl><div class="aside-actions"><a class="button primary" href="{esc(paper['record'])}">{esc(record_label)} <span aria-hidden="true">↗</span></a>{pdf_button}</div>{note}</aside>
+      <div class="article-main">{lead}<h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}{research_note}<div class="citation"><h2>Cite this version</h2><p>{esc(cite)}</p></div>{history}</div>
+      <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl>{actions}{note}</aside>
     </div>
     <p class="back-link"><a href="/#papers">← Back to all papers</a></p>
   </article>

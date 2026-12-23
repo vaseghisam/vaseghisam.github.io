@@ -1,6 +1,6 @@
 # Sam Vaseghi — research papers
 
-A portable, static catalogue of Sam Vaseghi's research in mathematics and theoretical physics. It contains forty-five research preprints and two explanatory companions. Each entry has a local PDF copy matched to its cited Zenodo version. Licences are stated per entry; version-specific notes preserve earlier permissions where applicable. Zenodo holds the archival records.
+A portable, static catalogue of Sam Vaseghi's research in mathematics and theoretical physics. It contains forty-six research preprints and two explanatory companions. Each entry links to the cited Zenodo version. The two positive factorization papers are available through Zenodo only. Other entries retain their existing local PDFs and licence information. Zenodo holds the archival records.
 
 ## Preview and edit
 
@@ -24,7 +24,9 @@ The `.nojekyll` file asks Pages to serve the already-rendered files directly. If
 
 Within an extracted source snapshot, run `sha256sum -c SHA256SUMS` to check its files.
 
-Each paper page includes scholarly citation metadata. When adding an approved local PDF, place it beside the paper's `index.html` and set the `pdf` field in `papers.json` to its filename. The build adds the full-text metadata and links from the catalogue and paper page.
+Each paper page includes scholarly citation metadata. For a Zenodo-only entry, set `zenodo_only` to `true`, link `record` to the version DOI’s Zenodo record and use a short original `teaser` for catalogue search and discovery. Omit `pdf`, `abstract` and `abstract_tex`. Keep only the generated `index.html` in the paper directory.
+
+When adding an approved local PDF, place it beside the paper's `index.html` and set the `pdf` field in `papers.json` to its filename. The build adds the full-text metadata and links from the catalogue and paper page.
 
 ## Record notes
 
@@ -49,4 +51,4 @@ The verification file, analytics snippet and IndexNow key must be retained durin
 
 ## Updating a preprint
 
-Keep the existing slug and PDF path. Match the published Zenodo family by concept_doi and verify the latest record, licence, exact PDF checksum and abstract. Store editions newest first with version, date and DOI. Use the edition DOI for citations and the concept DOI for the latest link. Refresh release_note on each revision or remove it. Check related papers, run python3 build.py and python3 validate_site.py and commit the regenerated pages, feed and SHA256SUMS with the PDF. Verify the served file after deployment.
+Keep the existing slug and hosting choice. Match the published Zenodo family by concept_doi and verify the latest record and licence. For entries with local copies, keep the PDF path and check the exact PDF checksum and abstract. Store editions newest first with version, date and DOI. Use the edition DOI for citations and the concept DOI for the latest link. Refresh release_note on each revision or remove it. Check related papers, run python3 build.py and python3 validate_site.py and commit the regenerated pages, feed and SHA256SUMS. Include the PDF only for entries with local copies. Verify the live links after deployment.

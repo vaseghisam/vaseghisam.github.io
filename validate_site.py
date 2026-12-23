@@ -118,7 +118,18 @@ def main():
         ids = [e["doi"] for e in editions]
         check(len(ids) == len(set(ids)) and p["concept_doi"] not in ids, f"{slug}: duplicate DOI")
         pdf = p.get("pdf")
-        check(bool(pdf), f"{slug}: no local PDF")
+        if p.get("zenodo_only"):
+            check(not {"pdf", "abstract", "abstract_tex"}.intersection(p),
+                  f"{slug}: no local PDF or abstract allowed for a Zenodo-only entry")
+            check(bool(p.get("teaser", "").strip()), f"{slug}: missing catalogue description")
+            match = re.fullmatch(r"10\.5281/zenodo\.([0-9]+)", p["doi"])
+            check(match and p["record"] == f"https://zenodo.org/records/{match[1]}",
+                  f"{slug}: Zenodo link does not match the edition DOI")
+            directory = ROOT / "papers" / slug
+            check(not any(f.is_file() and f != directory / "index.html" for f in directory.rglob("*")),
+                  f"{slug}: only the catalogue page may be stored locally")
+        else:
+            check(bool(pdf), f"{slug}: no local PDF")
         if pdf:
             target = ROOT / "papers" / slug / pdf
             check(Path(pdf).name == pdf and pdf.endswith(".pdf"), f"{slug}: invalid PDF filename")
@@ -173,6 +184,10 @@ def main():
                   f"{path}: citation date mismatch")
             if paper.get("doi"):
                 check(page.meta.get("citation_doi") == paper["doi"], f"{path}: DOI mismatch")
+            if paper.get("zenodo_only"):
+                check(paper["record"] in page.links and "citation_pdf_url" not in page.meta
+                      and not any("encoding" in s for s in page.schemas),
+                      f"{path}: expected a Zenodo record link without local full-text metadata")
             if paper.get("pdf"):
                 check(page.meta.get("citation_pdf_url") == canonical + quote(paper["pdf"]),
                       f"{path}: citation PDF mismatch")

@@ -105,6 +105,7 @@ input[type=search] { width: 100%; height: 48px; margin-top: 9px; border: 1px sol
 .byline { color: var(--muted); font-size: .89rem; margin-bottom: 0; }
 .byline-separator { padding: 0 9px; }
 .article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 295px; gap: clamp(40px, 7vw, 100px); align-items: start; border-top: 1px solid var(--line); padding-top: 24px; }
+.zenodo-link { margin: 0 0 36px; }
 .article-main h2 { font: 500 2rem var(--serif); letter-spacing: -.035em; margin-bottom: 20px; }
 .abstract { max-width: 740px; font: 1.14rem/1.78 var(--serif); color: #30414a; margin-bottom: 65px; }
 .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 60px; }

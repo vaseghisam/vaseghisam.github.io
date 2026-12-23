@@ -70,3 +70,26 @@ class CatalogueDateTests(unittest.TestCase):
                 self.assertEqual(notify, ["index.html"])
                 git.side_effect = [diff + "\nM\tpapers/one/paper.pdf", old, old]
                 self.assertIn(page, notify_indexnow.changed("a" * 40)[2])
+
+
+class ZenodoOnlyTests(unittest.TestCase):
+    def test_factorization_records_link_to_zenodo_in_both_directions(self):
+        papers = json.loads((build.ROOT / "papers.json").read_text(encoding="utf-8"))
+        slugs = {"positive-factorization-cost", "rank-two-positive-factorization-cost"}
+        self.assertTrue(slugs <= {p["slug"] for p in papers})
+        for paper in papers:
+            slug = paper["slug"]
+            if slug not in slugs:
+                continue
+            with self.subTest(slug=slug):
+                self.assertTrue(paper["zenodo_only"])
+                self.assertFalse({"pdf", "abstract", "abstract_tex"} & paper.keys())
+                target = "https://zenodo.org/records/" + paper["doi"].split(".")[-1]
+                page = build.paper_page(paper, "2026-12-23")
+                for html in (build.card(paper), page):
+                    self.assertIn(f'href="{target}"', html)
+                    self.assertNotIn(".pdf", html)
+                self.assertNotIn("citation_pdf_url", page)
+                self.assertNotIn("<h2>Abstract</h2>", page)
+                other, = slugs - {slug}
+                self.assertIn(f'href="/papers/{other}/"', page)
