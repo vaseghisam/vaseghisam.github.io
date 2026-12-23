@@ -1,5 +1,43 @@
 [
   {
+    "slug": "rank-two-positive-factorization-cost",
+    "group": "Matrices and spectral methods",
+    "kind": "Research preprint",
+    "title": "A rank-two criterion for linear versus square-root loss in positive factorization cost",
+    "version": "1.0",
+    "version_date": "2026-12-23",
+    "record": "https://zenodo.org/records/25560814",
+    "doi": "10.5281/zenodo.25560814",
+    "concept_doi": "10.5281/zenodo.25560813",
+    "keywords": [
+      "positive factorization cost",
+      "positive semidefinite matrices",
+      "rank-two matrices",
+      "perturbation bounds",
+      "trace norm",
+      "optimal decompositions"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Two matrices have the same range, spectrum and gap between factorization cost and entrywise norm. Why does a small error cause a much larger drop in cost for one of them?",
+    "related": [
+      {
+        "slug": "positive-factorization-cost",
+        "title": "Deterministic gaps between positive factorization cost and the entrywise norm",
+        "description": "The earlier paper studies how large the gap can be. Its Proposition 9 evaluates the four-row example whose balanced variant appears in Section 6 of the new paper."
+      }
+    ],
+    "editions": [
+      {
+        "version": "1.0",
+        "date": "2026-12-23",
+        "doi": "10.5281/zenodo.25560814"
+      }
+    ],
+    "zenodo_only": true
+  },
+  {
     "slug": "sharp-sum-difference-exponents",
     "group": "Algebra and number theory",
     "kind": "Research preprint",
@@ -1265,8 +1303,6 @@
     "record": "https://zenodo.org/records/25090762",
     "doi": "10.5281/zenodo.25090762",
     "concept_doi": "10.5281/zenodo.23865551",
-    "pdf": "paper.pdf",
-    "abstract": "For a positive semidefinite matrix, the entrywise norm of a rank-one term xx* is ‖x‖₁². We construct rational orthogonal projectors for which every positive rank-one decomposition has total cost at least n^(1/2−o(1)) times the entrywise norm of the matrix. The construction uses the subspaces of Guruswami, Lee and Razborov, takes polynomial time in the dimension n, and gives rank at least n/2 for every sufficiently large n. The columns of any nonzero n × n orthogonal projector give an upper bound of √n on its cost-to-norm ratio. We also ask how much of a lower bound survives entrywise approximation. For a trace-class operator assembled from explicit finite Fourier projectors, we prove that the least cost of a positive approximant at error ε is of order log(1/ε). A finite quadratic form controls factors outside the Fourier ranges. It also shows that if every factor of an approximant uses at most k coordinates, then k ≥ c/ε for all sufficiently small ε, with an absolute constant c > 0. The bounds hold for real and complex factors.",
     "keywords": [
       "Positive semidefinite factorization",
       "positive rank-one decomposition",
@@ -1277,8 +1313,7 @@
       "almost Euclidean subspaces"
     ],
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "abstract_tex": "For a positive semidefinite matrix, the entrywise norm of a rank-one term \\(xx^*\\) is \\(\\|x\\|_1^2\\). We construct rational orthogonal projectors for which every positive rank-one decomposition has total cost at least \\(n^{1/2-o(1)}\\) times the entrywise norm of the matrix. The construction uses the subspaces of Guruswami, Lee and Razborov, takes polynomial time in the dimension \\(n\\), and gives rank at least \\(n/2\\) for every sufficiently large \\(n\\). The columns of any nonzero \\(n\\times n\\) orthogonal projector give an upper bound of \\(\\sqrt n\\) on its cost-to-norm ratio. We also ask how much of a lower bound survives entrywise approximation. For a trace-class operator assembled from explicit finite Fourier projectors, we prove that the least cost of a positive approximant at error \\(\\varepsilon\\) is of order \\(\\log(1/\\varepsilon)\\). A finite quadratic form controls factors outside the Fourier ranges. It also shows that if every factor of an approximant uses at most \\(k\\) coordinates, then \\(k\\ge c/\\varepsilon\\) for all sufficiently small \\(\\varepsilon\\), with an absolute constant \\(c>0\\). The bounds hold for real and complex factors.",
-    "teaser": "Explicit rational projectors force every positive rank-one decomposition to have large total coordinate cost. For a separate operator, the least cost of a positive approximation grows logarithmically as the entrywise error decreases.",
+    "teaser": "How much can the cost of a positive rank-one decomposition exceed the entrywise norm of the matrix? Explicit projectors give a lower bound that applies to every decomposition.",
     "research_note": {
       "slug": "why-can-every-factorization-of-the-same-matrix-be-expensive",
       "title": "Why can every factorization of the same matrix be expensive?"
@@ -1304,7 +1339,16 @@
         "date": "2026-11-01",
         "version": "1.0"
       }
-    ]
+    ],
+    "related": [
+      {
+        "slug": "rank-two-positive-factorization-cost",
+        "title": "A rank-two criterion for linear versus square-root loss in positive factorization cost",
+        "description": "The size of the gap alone cannot predict how far the cost can fall. The follow-up paper gives a test for real rank-two matrices of trace one with a positive gap."
+      }
+    ],
+    "zenodo_only": true,
+    "license_heading": "Record license"
   },
   {
     "slug": "partial-gaussian-splitting",

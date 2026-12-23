@@ -31,7 +31,7 @@
     "title": "Why can every factorization of the same matrix be expensive?",
     "description": "A single rational projector shows how quantum coherence can be hidden in a mixture and why an exact model of a 256-channel covariance needs sources that each reach at least 86 sensors.",
     "published": "2026-12-12",
-    "updated": "2026-12-12",
+    "updated": "2026-12-23",
     "keywords": [
       "Positive semidefinite matrices",
       "Rank-one decompositions",

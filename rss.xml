@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>A rank-two criterion for linear versus square-root loss in positive factorization cost</title>
+    <link>https://vaseghisam.github.io/papers/rank-two-positive-factorization-cost/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.25560814</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Two matrices have the same range, spectrum and gap between factorization cost and entrywise norm. Why does a small error cause a much larger drop in cost for one of them?</description>
+    <category>Matrices and spectral methods</category>
+  </item>
+  <item>
     <title>The sharp rate for sum-difference exponents with boundedly many rational slopes</title>
     <link>https://vaseghisam.github.io/papers/sharp-sum-difference-exponents/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.25327186</guid>
@@ -50,7 +58,7 @@
     <link>https://vaseghisam.github.io/papers/positive-factorization-cost/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.25090762</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Research preprint · Version 4.0 — Explicit rational projectors force every positive rank-one decomposition to have large total coordinate cost. For a separate operator, the least cost of a positive approximation grows logarithmically as the entrywise error decreases.</description>
+    <description>Research preprint · Version 4.0 — How much can the cost of a positive rank-one decomposition exceed the entrywise norm of the matrix? Explicit projectors give a lower bound that applies to every decomposition.</description>
     <category>Matrices and spectral methods</category>
   </item>
   <item>
