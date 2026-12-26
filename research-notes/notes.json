@@ -55,5 +55,32 @@
       "Fejér–Riesz factorization",
       "Spectral graph theory"
     ]
+  },
+  {
+    "slug": "twelve-lights-over-a-parallelogram",
+    "title": "When do we need twelve lights over a parallelogram?",
+    "description": "A four-dimensional convex body can change its cross-sections and still require twelve lights. A test using directional widths tells us exactly when eleven suffice.",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "keywords": [
+      "Convex geometry",
+      "Hadwiger’s illumination conjecture",
+      "Planar sections",
+      "Directional width"
+    ]
+  },
+  {
+    "slug": "three-forest-layers-of-a-weighted-tree",
+    "title": "How much of a weighted tree can three forest layers recover?",
+    "description": "Two trees agree on every vertex weight and every edge type. A third layer of the W-polynomial separates them and locates a missing edge.",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "keywords": [
+      "Graph reconstruction",
+      "Weighted trees",
+      "W-polynomial",
+      "Chromatic symmetric functions",
+      "Stanley’s tree question"
+    ]
   }
 ]
