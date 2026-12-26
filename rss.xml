@@ -6,6 +6,22 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>How much of a weighted tree can three forest layers recover?</title>
+    <link>https://vaseghisam.github.io/research-notes/three-forest-layers-of-a-weighted-tree/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/three-forest-layers-of-a-weighted-tree/</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Two trees agree on every vertex weight and every edge type. A third layer of the W-polynomial separates them and locates a missing edge.</description>
+    <category>Research notes</category>
+  </item>
+  <item>
+    <title>When do we need twelve lights over a parallelogram?</title>
+    <link>https://vaseghisam.github.io/research-notes/twelve-lights-over-a-parallelogram/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/twelve-lights-over-a-parallelogram/</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A four-dimensional convex body can change its cross-sections and still require twelve lights. A test using directional widths tells us exactly when eleven suffice.</description>
+    <category>Research notes</category>
+  </item>
+  <item>
     <title>A rank-two criterion for linear versus square-root loss in positive factorization cost</title>
     <link>https://vaseghisam.github.io/papers/rank-two-positive-factorization-cost/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.25560814</guid>
