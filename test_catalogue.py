@@ -123,3 +123,38 @@ class ZenodoOnlyTests(unittest.TestCase):
                 self.assertNotIn("<h2>Abstract</h2>", page)
                 other, = slugs - {slug}
                 self.assertIn(f'href="/papers/{other}/"', page)
+
+
+class PublicationMilestoneTests(unittest.TestCase):
+    def test_only_confirmed_events_are_rendered(self):
+        papers = json.loads((build.ROOT / "papers.json").read_text(encoding="utf-8"))
+        for paper in papers:
+            with self.subTest(slug=paper["slug"]):
+                for rendered in (build.card(paper), build.paper_page(paper, "2026-12-27")):
+                    self.assertEqual('class="publication-milestones"' in rendered,
+                                     bool(paper.get("accepted") or paper.get("published")))
+                    for key, label in (("accepted", "Accepted"), ("published", "Published")):
+                        self.assertEqual(f"<strong>{label}</strong>" in rendered, key in paper)
+                    if accepted := paper.get("accepted"):
+                        self.assertIn(f'datetime="{accepted["confirmed_date"]}"', rendered)
+                        self.assertIn(build.esc(accepted["journal"]), rendered)
+
+    def test_future_publication_preserves_acceptance_and_preprint(self):
+        paper = next(p for p in json.loads((build.ROOT / "papers.json").read_text())
+                     if p["slug"] == "markovian-super-coupon-collection")
+        synthetic = {**paper, "published": {"journal": "Example Journal", "date": "2027-01-05",
+                                              "citation": "Example citation", "doi": "10.1234/example"}}
+        for rendered in (build.card(synthetic), build.paper_page(synthetic, "2027-01-05")):
+            self.assertIn('<strong>Accepted</strong>', rendered)
+            self.assertIn('<strong>Published</strong>', rendered)
+            self.assertIn('datetime="2027-01-05"', rendered)
+            self.assertIn('href="https://doi.org/10.1234/example"', rendered)
+            self.assertIn(synthetic["record"], rendered)
+        self.assertIn("Example citation", build.paper_page(synthetic, "2027-01-05"))
+        self.assertIn(paper["doi"], build.paper_page(synthetic, "2027-01-05"))
+        with TemporaryDirectory() as directory:
+            build.check_catalogue_sources(Path(directory), [synthetic])
+            for change in ({"accepted": {}}, {"published": {}},
+                           {"published": {**synthetic["published"], "doi": paper["doi"]}}):
+                with self.subTest(change=change), self.assertRaises(ValueError):
+                    build.check_catalogue_sources(Path(directory), [{**paper, **change}])
