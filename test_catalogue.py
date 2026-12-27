@@ -167,6 +167,8 @@ class HomepageArtworkTests(unittest.TestCase):
         self.assertIn('src="/assets/mathematical-connections.jpg"', page)
         self.assertIn('data-animation="/assets/mathematical-connections.gif"', page)
         self.assertIn('id="hero-motion" hidden', page)
+        self.assertRegex(page, r'href="/assets/style\.css\?v=[0-9a-f]{12}"')
+        self.assertRegex(page, r'src="/assets/catalogue\.js\?v=[0-9a-f]{12}"')
         self.assertNotIn('class="orbit', page)
         self.assertEqual((build.ROOT / "assets/mathematical-connections.gif").read_bytes()[:6], b"GIF89a")
         self.assertEqual((build.ROOT / "assets/mathematical-connections.jpg").read_bytes()[:2], b"\xff\xd8")
