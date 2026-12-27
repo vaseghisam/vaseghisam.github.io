@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>What can one convex body tell us about two hidden summands?</title>
+    <link>https://vaseghisam.github.io/research-notes/two-hidden-summands/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/two-hidden-summands/</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Two triangular prisms have a hexagonal prism as their average. Can any pair with the same widths give that average and differ by a full centimetre?</description>
+    <category>Research notes</category>
+  </item>
+  <item>
     <title>How much of a weighted tree can three forest layers recover?</title>
     <link>https://vaseghisam.github.io/research-notes/three-forest-layers-of-a-weighted-tree/</link>
     <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/three-forest-layers-of-a-weighted-tree/</guid>
