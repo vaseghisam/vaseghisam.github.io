@@ -30,3 +30,25 @@
     update();
   }));
 })();
+
+// The static artwork remains available when scripting or animation is disabled.
+(() => {
+  const art = document.querySelector("#hero-art");
+  const control = document.querySelector("#hero-motion");
+  if (!art || !control || !art.dataset.animation) return;
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const still = art.getAttribute("src");
+  let playing = false;
+
+  function setPlaying(next) {
+    playing = next;
+    art.src = playing ? art.dataset.animation : still;
+    control.textContent = playing ? "Pause animation" : "Play animation";
+  }
+  control.addEventListener("click", () => setPlaying(!playing));
+  const preferenceChanged = event => setPlaying(!event.matches);
+  if (reducedMotion.addEventListener) reducedMotion.addEventListener("change", preferenceChanged);
+  else if (reducedMotion.addListener) reducedMotion.addListener(preferenceChanged);
+  setPlaying(!reducedMotion.matches);
+  control.hidden = false;
+})();
