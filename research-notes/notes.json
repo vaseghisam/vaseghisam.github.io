@@ -82,5 +82,19 @@
       "Chromatic symmetric functions",
       "Stanley’s tree question"
     ]
+  },
+  {
+    "slug": "two-hidden-summands",
+    "title": "What can one convex body tell us about two hidden summands?",
+    "description": "Two triangular prisms have a hexagonal prism as their average. Can any pair with the same widths give that average and differ by a full centimetre?",
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "keywords": [
+      "Convex geometry",
+      "Minkowski addition",
+      "Hausdorff distance",
+      "Bodies of constant width",
+      "Surface area measures"
+    ]
   }
 ]
