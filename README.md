@@ -64,3 +64,4 @@ At acceptance, add a concise status note to the existing Zenodo record metadata 
 ## Homepage illustration
 
 The approved artwork uses `assets/mathematical-connections.gif` (animated) and `assets/mathematical-connections.jpg` (static). The static image loads without JavaScript and for visitors who prefer reduced motion. The unobtrusive play/pause button lets visitors control the animation. Both assets are included in the preservation manifest. This is a presentation change and does not change the catalogue content date.
+ The homepage uses content-hash query strings for its stylesheet and script so a browser cannot reuse a stale presentation file after a change.

@@ -96,6 +96,7 @@ def catalogue_state(path: Path, fingerprint: str) -> dict:
 
 def head(title: str, description: str, canonical: str, extra: str = "", paper: dict | None = None, *, note: dict | None = None) -> str:
     extra_line = f"  {extra}\n" if extra else ""
+    style_revision = "?v=" + sha256((ROOT / "assets/style.css").read_bytes()).hexdigest()[:12] if canonical == BASE + "/" else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -105,7 +106,7 @@ def head(title: str, description: str, canonical: str, extra: str = "", paper: d
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{esc(canonical)}">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css{style_revision}">
 {extra_line}  {markup(BASE, AUTHOR, ORCID, title, description, canonical, paper, note=note)}
 </head>
 """
@@ -176,6 +177,7 @@ def card(paper: dict) -> str:
 
 
 def homepage(papers: list[dict], catalogue_date: str) -> str:
+    script_revision = sha256((ROOT / "assets/catalogue.js").read_bytes()).hexdigest()[:12]
     groups = sorted({p["group"] for p in papers})
     controls = "".join(
         f'<button type="button" class="filter" data-filter="{esc(group)}" aria-pressed="false">{esc(group)}</button>'
@@ -222,7 +224,7 @@ def homepage(papers: list[dict], catalogue_date: str) -> str:
   </section>
 </main>
 {footer(catalogue_date)}
-<script src="/assets/catalogue.js" defer></script>
+<script src="/assets/catalogue.js?v={script_revision}" defer></script>
 </body></html>"""
 
 
