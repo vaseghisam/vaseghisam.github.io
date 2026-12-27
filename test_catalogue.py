@@ -158,3 +158,15 @@ class PublicationMilestoneTests(unittest.TestCase):
                            {"published": {**synthetic["published"], "doi": paper["doi"]}}):
                 with self.subTest(change=change), self.assertRaises(ValueError):
                     build.check_catalogue_sources(Path(directory), [{**paper, **change}])
+
+
+class HomepageArtworkTests(unittest.TestCase):
+    def test_artwork_and_static_fallback(self):
+        papers = json.loads((build.ROOT / "papers.json").read_text(encoding="utf-8"))
+        page = build.homepage(papers, "2026-12-27")
+        self.assertIn('src="/assets/mathematical-connections.jpg"', page)
+        self.assertIn('data-animation="/assets/mathematical-connections.gif"', page)
+        self.assertIn('id="hero-motion" hidden', page)
+        self.assertNotIn('class="orbit', page)
+        self.assertEqual((build.ROOT / "assets/mathematical-connections.gif").read_bytes()[:6], b"GIF89a")
+        self.assertEqual((build.ROOT / "assets/mathematical-connections.jpg").read_bytes()[:2], b"\xff\xd8")

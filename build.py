@@ -199,7 +199,10 @@ def homepage(papers: list[dict], catalogue_date: str) -> str:
       <p class="hero-intro">{esc(CATALOGUE_DESCRIPTION)}</p>
       <div class="hero-actions"><a class="button primary" href="#papers">Explore the papers <span aria-hidden="true">↓</span></a><a class="text-link" href="{ORCID}" rel="me">View ORCID <span aria-hidden="true">↗</span></a></div>
     </div>
-    <div class="hero-figure" aria-hidden="true"><div class="figure-grid"><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span><span class="orbit orbit-c"></span><span class="axis axis-a"></span><span class="axis axis-b"></span><span class="figure-dot dot-a"></span><span class="figure-dot dot-b"></span><span class="figure-dot dot-c"></span></div><p>structure<br><span>across fields</span></p></div>
+    <figure class="hero-figure">
+      <img id="hero-art" src="/assets/mathematical-connections.jpg" data-animation="/assets/mathematical-connections.gif" width="800" height="800" alt="A mathematical engraving in which a grid and a connected network flow into a curved lattice.">
+      <button type="button" class="hero-motion" id="hero-motion" hidden>Play animation</button>
+    </figure>
   </section>
   <section class="statement">
     <div class="shell statement-inner"><p class="eyebrow">The catalogue</p><p>Each entry links to the archived paper and its version history on Zenodo.</p><span class="stat"><strong>{research_count}</strong> research preprints<br><strong>{companion_count:02}</strong> {companion_label}</span></div>
