@@ -1,6 +1,6 @@
 # Sam Vaseghi — research papers
 
-A portable, static catalogue of Sam Vaseghi's research in mathematics and theoretical physics. It contains forty-six research preprints and two explanatory companions. Each entry links to the cited edition on Zenodo. Keep all manuscript PDFs and full texts on Zenodo only. The site provides catalogue entries, citations, version histories and research notes.
+A portable, static catalogue of Sam Vaseghi's research in mathematics and theoretical physics. It contains forty-seven research preprints and two explanatory companions. Each entry links to the cited edition on Zenodo. Keep all manuscript PDFs and full texts on Zenodo only. The site provides catalogue entries, citations, version histories and research notes.
 
 ## Preview and edit
 
@@ -28,7 +28,7 @@ Within an extracted source snapshot, run `sha256sum -c SHA256SUMS` to check its 
 
 Every catalogue card and paper page links directly to the Zenodo record for its cited edition. Set `record` to `https://zenodo.org/records/NUMBER` for the edition DOI `10.5281/zenodo.NUMBER`. Keep only the generated `index.html` in each paper directory. The build and validation reject PDF files, the `pdf` field and mismatched records.
 
-For new entries use a short original `teaser` and set `zenodo_only` to `true`. This flag also omits the abstract from the page, search data and structured metadata. Omit `abstract` and `abstract_tex` for these entries. Earlier entries may retain their abstracts. All entries use the same Zenodo access policy.
+Every catalogue entry must include the complete abstract of its cited Zenodo edition in `abstract` (plain searchable text). Add `abstract_tex` when mathematical typesetting is helpful, and use an optional short `teaser` for the catalogue card. When a preprint also has a research note, keep its separate paper entry with the abstract, version DOI and Zenodo reading link, and link the note using `research_note`. Notes without a published preprint remain in Research Notes. Keep the manuscript files themselves on Zenodo. The build rejects entries without abstracts.
 
 ## Record notes
 

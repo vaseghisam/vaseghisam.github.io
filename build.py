@@ -40,6 +40,8 @@ def formatted_day(value: str) -> str:
 def check_catalogue_sources(root: Path, papers: list[dict]) -> None:
     """Keep manuscript files off the site and link each edition to its own record."""
     for paper in papers:
+        if not isinstance(paper.get("abstract"), str) or not paper["abstract"].strip():
+            raise ValueError(f"{paper['slug']}: a catalogue entry requires the published edition's abstract")
         if "pdf" in paper:
             raise ValueError(f"{paper['slug']} must link to Zenodo without a PDF field")
         match = re.fullmatch(r"10\.5281/zenodo\.([0-9]+)", paper.get("doi", ""))
@@ -292,12 +294,9 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
         f'<p class="zenodo-link"><a class="button primary" href="{esc(paper["record"])}">'
         f'{label} <span aria-hidden="true">↗</span></a></p>'
     )
-    if paper.get("zenodo_only"):
-        description = paper["teaser"]
-    else:
-        abstract = abstract_tex or paper["abstract"]
-        description = paper.get("description", paper["abstract"][:160])
-        lead += f'<h2>Abstract</h2><p class="abstract">{esc(abstract)}</p>'
+    abstract = abstract_tex or paper["abstract"]
+    description = paper.get("description", paper["abstract"][:160])
+    lead += f'<h2>Abstract</h2><p class="abstract">{esc(abstract)}</p>'
     return head(f"{title} | Sam Vaseghi", description, url, extra, paper) + f"""<body>
 {navigation("papers")}
 <main id="main">
