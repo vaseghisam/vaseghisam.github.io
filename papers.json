@@ -1,5 +1,40 @@
 [
   {
+    "slug": "hausdorff-bounds-minkowski-summands",
+    "title": "How far apart can the summands of a convex body be? A Hausdorff bound from opposite surface areas",
+    "group": "Analysis and geometry",
+    "kind": "Research preprint",
+    "version": "1.0",
+    "version_date": "2026-12-27",
+    "record": "https://zenodo.org/records/25687939",
+    "doi": "10.5281/zenodo.25687939",
+    "concept_doi": "10.5281/zenodo.25687938",
+    "abstract": "Suppose a convex body K in three dimensions is the Minkowski midpoint of two unknown bodies A and B with the same width in each direction. How far apart can they be? A proposed proof of the sufficient part of Hynd's extremality conjecture, recorded by Vázquez Velasco, also bounds the integrated squared gradient of a midpoint perturbation for bodies of width one. We bound the largest displacement of a supporting plane from data on K alone. Let E(K) be the mass of the largest measure dominated by the surface area measures of both K and −K. After translation of the Steiner points to the origin, the Hausdorff distance between A and B is at most √(3E(K)/8). The common width may vary with direction, and no smoothness is required. The exponent 1/2 is optimal even for pairs of extreme bodies of revolution of width one. The best coefficient in this distance bound remains open. The proof averages projected areas over planes through a given direction. This yields a sharp directional inequality involving all three bodies. We also show why subtracting the mean endpoint overlap from E(K) can destroy uniform control.",
+    "abstract_tex": "Suppose a convex body \\(K\\) in three dimensions is the Minkowski midpoint of two unknown bodies \\(A\\) and \\(B\\) with the same width in each direction. How far apart can they be? A proposed proof of the sufficient part of Hynd's extremality conjecture, recorded by Vázquez Velasco, also bounds the integrated squared gradient of a midpoint perturbation for bodies of width one. We bound the largest displacement of a supporting plane from data on \\(K\\) alone. Let \\(E(K)\\) be the mass of the largest measure dominated by the surface area measures of both \\(K\\) and \\(-K\\). After translation of the Steiner points to the origin, the Hausdorff distance between \\(A\\) and \\(B\\) is at most \\(\\sqrt{3E(K)/8}\\). The common width may vary with direction, and no smoothness is required. The exponent \\(1/2\\) is optimal even for pairs of extreme bodies of revolution of width one. The best coefficient in this distance bound remains open. The proof averages projected areas over planes through a given direction. This yields a sharp directional inequality involving all three bodies. We also show why subtracting the mean endpoint overlap from \\(E(K)\\) can destroy uniform control.",
+    "keywords": [
+      "Minkowski addition",
+      "convex bodies of constant width",
+      "surface area measures",
+      "Hausdorff distance",
+      "Steiner point"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "license_heading": "Record license",
+    "teaser": "Two convex bodies have identical widths in every direction. How far apart can they be, given only their Minkowski midpoint? A surface area bound gives the optimal square-root exponent.",
+    "research_note": {
+      "slug": "two-hidden-summands",
+      "title": "What can one convex body tell us about two hidden summands?"
+    },
+    "editions": [
+      {
+        "doi": "10.5281/zenodo.25687939",
+        "date": "2026-12-27",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
     "slug": "rank-two-positive-factorization-cost",
     "group": "Matrices and spectral methods",
     "kind": "Research preprint",
@@ -35,7 +70,7 @@
         "doi": "10.5281/zenodo.25560814"
       }
     ],
-    "zenodo_only": true
+    "abstract": "How much can a trace-preserving perturbation lower the minimum sum of squared ℓ₁ norms of the columns in a positive rank-one decomposition? Balan and Jiang proved continuity of this cost and left open whether local Lipschitz continuity extends to the boundary. We give a negative answer at rank two. On trace-one matrices of order at least four, the sharp uniform Hölder exponent is one half. For a fixed real rank-two matrix of trace one whose cost exceeds its entrywise ℓ₁ norm, we determine which error rate applies. Exactly two distinct lines across all optimal real decompositions give a linear bound. With three or more lines, the largest decrease is of square-root order. A finite test identifies the lines. A convex program gives the sharp leading coefficient and a perturbation that attains the leading loss even when the competing matrices may be complex and of arbitrary rank. Two matrices with the same range, spectrum and gap exhibit different rates. An exact calculation for a balanced four-row example gives the minimum cost throughout the full range of trace-norm tolerances."
   },
   {
     "slug": "sharp-sum-difference-exponents",
@@ -1323,8 +1358,9 @@
         "description": "The size of the gap alone cannot predict how far the cost can fall. The follow-up paper gives a test for real rank-two matrices of trace one with a positive gap."
       }
     ],
-    "zenodo_only": true,
-    "license_heading": "Record license"
+    "license_heading": "Record license",
+    "abstract": "For a positive semidefinite matrix, the entrywise norm of a rank-one term xx* is ‖x‖₁². We construct rational orthogonal projectors for which every positive rank-one decomposition has total cost at least n^(1/2−o(1)) times the entrywise norm of the matrix. The construction uses the subspaces of Guruswami, Lee and Razborov, takes polynomial time in the dimension n, and gives rank at least n/2 for every sufficiently large n. The columns of any nonzero n × n orthogonal projector give an upper bound of n on its cost-to-norm ratio. We also ask how much of a lower bound survives entrywise approximation. For a trace-class operator assembled from explicit finite Fourier projectors, we prove that the least cost of a positive approximant at error ε is of order log(1/ε). A finite quadratic form controls factors outside the Fourier ranges. It also shows that if every factor of an approximant uses at most k coordinates, then k ≥ c/ε for all sufficiently small ε, with an absolute constant c>0. The bounds hold for real and complex factors.",
+    "abstract_tex": "For a positive semidefinite matrix, the entrywise norm of a rank-one term \\(xx^\\ast\\) is \\(\\|x\\|_1^2\\). We construct rational orthogonal projectors for which every positive rank-one decomposition has total cost at least \\(n^{1/2-o(1)}\\) times the entrywise norm of the matrix. The construction uses the subspaces of Guruswami, Lee and Razborov, takes polynomial time in the dimension \\(n\\), and gives rank at least \\(n/2\\) for every sufficiently large \\(n\\). The columns of any nonzero \\(n\\times n\\) orthogonal projector give an upper bound of \\(n\\) on its cost-to-norm ratio. We also ask how much of a lower bound survives entrywise approximation. For a trace-class operator assembled from explicit finite Fourier projectors, we prove that the least cost of a positive approximant at error \\(\\varepsilon\\) is of order \\(\\log(1/\\varepsilon)\\). A finite quadratic form controls factors outside the Fourier ranges. It also shows that if every factor of an approximant uses at most \\(k\\) coordinates, then \\(k\\ge c/\\varepsilon\\) for all sufficiently small \\(\\varepsilon\\), with an absolute constant \\(c>0\\). The bounds hold for real and complex factors."
   },
   {
     "slug": "partial-gaussian-splitting",

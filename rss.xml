@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>How far apart can the summands of a convex body be? A Hausdorff bound from opposite surface areas</title>
+    <link>https://vaseghisam.github.io/papers/hausdorff-bounds-minkowski-summands/</link>
+    <guid isPermaLink="false">doi:10.5281/zenodo.25687939</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Research preprint · Version 1.0 — Two convex bodies have identical widths in every direction. How far apart can they be, given only their Minkowski midpoint? A surface area bound gives the optimal square-root exponent.</description>
+    <category>Analysis and geometry</category>
+  </item>
+  <item>
     <title>What can one convex body tell us about two hidden summands?</title>
     <link>https://vaseghisam.github.io/research-notes/two-hidden-summands/</link>
     <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/two-hidden-summands/</guid>

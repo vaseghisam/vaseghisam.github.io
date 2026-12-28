@@ -116,10 +116,8 @@ def main():
               and editions[0]["version"] == p.get("version", ""), f"{slug}: current edition mismatch")
         ids = [e["doi"] for e in editions]
         check(len(ids) == len(set(ids)) and p["concept_doi"] not in ids, f"{slug}: duplicate DOI")
-        if p.get("zenodo_only"):
-            check(not {"abstract", "abstract_tex"}.intersection(p),
-                  f"{slug}: this entry uses a short description only")
-            check(bool(p.get("teaser", "").strip()), f"{slug}: missing catalogue description")
+        check(isinstance(p.get("abstract"), str) and bool(p["abstract"].strip()),
+              f"{slug}: missing published-edition abstract")
         directory = ROOT / "papers" / slug
         check(not any(f.is_file() and f != directory / "index.html" for f in directory.rglob("*")),
               f"{slug}: only the catalogue page may be stored locally")
