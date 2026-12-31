@@ -6,6 +6,14 @@
   <language>en</language>
   <atom:link href="https://vaseghisam.github.io/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Which clue would you choose?</title>
+    <link>https://vaseghisam.github.io/research-notes/which-clue-would-you-choose/</link>
+    <guid isPermaLink="false">https://vaseghisam.github.io/research-notes/which-clue-would-you-choose/</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <description>One helper can always name an empty box. The other sometimes tells you where the prize is. Which would you ask if you had to answer a yes-or-no question?</description>
+    <category>Research notes</category>
+  </item>
+  <item>
     <title>How far apart can the summands of a convex body be? A Hausdorff bound from opposite surface areas</title>
     <link>https://vaseghisam.github.io/papers/hausdorff-bounds-minkowski-summands/</link>
     <guid isPermaLink="false">doi:10.5281/zenodo.25687939</guid>

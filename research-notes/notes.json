@@ -96,5 +96,18 @@
       "Bodies of constant width",
       "Surface area measures"
     ]
+  },
+  {
+    "slug": "which-clue-would-you-choose",
+    "title": "Which clue would you choose?",
+    "description": "One helper can always name an empty box. The other sometimes tells you where the prize is. Which would you ask if you had to answer a yes-or-no question?",
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "keywords": [
+      "Value of information",
+      "Statistical decision theory",
+      "Comparison of experiments",
+      "Bayes value"
+    ]
   }
 ]

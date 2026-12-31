@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Which clue would you choose? | MKCP Research Notes</title>
+  <meta name="description" content="One helper can always name an empty box. The other sometimes tells you where the prize is. Which would you ask if you had to answer a yes-or-no question?">
+  <link rel="canonical" href="https://vaseghisam.github.io/research-notes/which-clue-would-you-choose/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/rss+xml" title="MKCP — Research papers" href="https://vaseghisam.github.io/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MKCP — Research papers">
+  <meta property="og:title" content="Which clue would you choose?">
+  <meta property="og:description" content="One helper can always name an empty box. The other sometimes tells you where the prize is. Which would you ask if you had to answer a yes-or-no question?">
+  <meta property="og:url" content="https://vaseghisam.github.io/research-notes/which-clue-would-you-choose/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://vaseghisam.github.io/research-notes/which-clue-would-you-choose/#article","url":"https://vaseghisam.github.io/research-notes/which-clue-would-you-choose/","headline":"Which clue would you choose?","description":"One helper can always name an empty box. The other sometimes tells you where the prize is. Which would you ask if you had to answer a yes-or-no question?","datePublished":"2026-12-31","dateModified":"2026-12-31","keywords":["Value of information","Statistical decision theory","Comparison of experiments","Bayes value"],"author":{"@type":"Person","name":"Sam Vaseghi","url":"https://vaseghisam.github.io/#about","sameAs":"https://orcid.org/0009-0006-4105-1949"},"inLanguage":"en","isAccessibleForFree":true,"isPartOf":{"@id":"https://vaseghisam.github.io/research-notes/#collection"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell nav-row">
+    <a class="brand" href="/" aria-label="Sam Vaseghi, home"><span class="brand-mark" aria-hidden="true">SV<span>.</span></span><span>Sam Vaseghi<small>Research papers</small></span></a>
+    <nav aria-label="Main navigation">
+      <a  href="/#papers">Papers</a>
+      <a aria-current="page" href="/research-notes/">Research Notes</a>
+      <a  href="/#about">About</a>
+      <a href="https://orcid.org/0009-0006-4105-1949" rel="me">ORCID <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="article-shell shell">
+  <article class="note-reading">
+    <p class="breadcrumb"><a href="/research-notes/">MKCP Research Notes</a></p>
+    <header class="note-header article-heading">
+      <h1>Which clue would you choose?</h1>
+      <p class="byline"><a href="https://orcid.org/0009-0006-4105-1949" rel="author">Sam Vaseghi</a> · Mathematics Knowledge and Connections Program</p>
+      <p class="note-meta">Published <time datetime="2026-12-31">31 December 2026</time></p>
+    </header>
+    <div class="note-body">
+<p>A prize is hidden in one of three boxes, A, B and C. Each box is equally likely to hold it. You can ask one of two people for help. Both know where the prize is, and both tell the truth.</p>
+<p><strong>Ada</strong> tosses a fair coin. On heads she tells you where the prize is. On tails she says nothing.</p>
+<p><strong>Ben</strong> always names an empty box. He chooses at random between the two empty boxes, giving each the same chance.</p>
+<p>If you have to <strong>find the prize</strong>, ask Ada. Half the time she gives you the answer. The other half you still have a one-in-three chance. Altogether you win two times in three. Ben leaves you with two equally likely boxes, so you win only half the time.</p>
+<p>Now suppose you win by <strong>naming an empty box</strong>. Ben wins you the game every time. With Ada, you can still lose when the coin comes up tails. In that case you have a two-in-three chance of picking an empty box. Overall you win five times in six.</p>
+<table class="note-table">
+  <caption style="text-align:left;font-weight:600;margin-bottom:.4em">Your best chance of winning</caption>
+  <thead><tr><th scope="col">Your task</th><th scope="col">No clue</th><th scope="col">Ada</th><th scope="col">Ben</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Find the prize</th><td>1/3</td><td><strong>2/3</strong></td><td>1/2</td></tr>
+    <tr><th scope="row">Name an empty box</th><td>2/3</td><td>5/6</td><td><strong>1</strong></td></tr>
+  </tbody>
+</table>
+<p>Both games give you three possible answers. In each you can say A, B or C. Now suppose you can give only two answers. Can you invent a game in which Ben’s clue is worth more?</p>
+<h2>What Ada can do with two answers</h2>
+<p>Take any rule for playing a two-answer game with Ben’s help. Write down what you would do if he said A, if he said B and if he said C. If you give the same answer all three times, you can play just as well without him. Otherwise one answer appears once and the other twice.</p>
+<p>Suppose, for instance, that you would say <em>yes</em> only when Ben names A. Here is how to play with Ada instead. Say <em>yes</em> only when she tells you that the prize is in B or C.</p>
+<p>If the prize is in A, you never say yes with either helper. If it is in B, Ben names A half the time and Ada reveals B half the time. The same reasoning works if the prize is in C. So for each possible hiding place, your chances of saying yes are exactly the same.</p>
+<p>You can change the letters and swap yes and no to copy any such rule. Whatever each answer pays for each hiding place, Ada can match the best rule you could use with Ben. Yet she cannot match his guarantee of naming an empty box. When she says nothing, any box you name could hold the prize.</p>
+<p>The two information sources and the exclusion game come from <a href="https://arxiv.org/abs/1401.3146v1">Bertschinger and Rauh’s Example 18</a>. The table uses one point for success and zero for failure. The example settles a question about <em>which clue is better</em>. It leads to a different question about <em>how much the choice can matter</em>.</p>
+<h2>How much can a third answer cost?</h2>
+<p>Imagine comparing two tests before you know what decision their results will guide. Put every reward on a scale from zero to one. Suppose that in <em>every</em> decision with two available actions, the best average rewards with the two tests differ by at most a small amount. Call that amount your tolerance.</p>
+<p>Would ten times that tolerance cover every decision with three actions? A hundred times? I wanted to know whether any fixed multiplier would keep working as the tolerance gets smaller.</p>
+<p>There is good reason to expect the gap to shrink. For a fixed finite set of possibilities, <a href="https://doi.org/10.1007/BF00534598">Torgersen’s Proposition 8</a> implies that it does if the two-action differences go to zero uniformly over all starting probabilities. His argument leaves the speed of that decrease unspecified in terms of the two-action tolerance.</p>
+<p>For tests with finitely many possible results, <strong>the gap shrinks, but every fixed multiplier eventually fails in the worst case.</strong> Even if the two-action guarantee holds for every choice of starting probabilities, the failure can occur when all you want to do is identify one of three equally likely possibilities.</p>
+<p>Here is the rate I found. Start with a tolerance of one and divide it by ten repeatedly. Count the divisions. Measured in units of the current tolerance, the largest possible three-action gap grows like the square of that count, up to fixed factors. To get the upper bound you need the two-action guarantee only at the starting probabilities you actually use.</p>
+<p>Ada and Ben alone cannot show this. Suppose you get to consult your chosen helper only one round in ten, chosen at random. On the other rounds you know that you have no clue. Every difference in average reward falls by the same factor of ten. To see the growing multiplier we need different pairs of tests as the tolerance falls.</p>
+<p>One clue to the construction is what happens near a tie. Suppose a report leaves A and B each with a 35 percent chance of holding the prize and C with 30 percent. Moving one percentage point from B to A raises your best chance of finding the prize from 35 to 36 percent. Start instead at 30, 30 and 40 percent. The same shift does nothing for you. You still pick C. The proof combines many small shifts so that their effects largely cancel for every two-action decision while the gains from picking the likeliest box add up.</p>
+<p>That is the risk in choosing a test before you know the question. Even a thorough comparison of two-action decisions can understate what is at stake when you need to name the box.</p>
+<p><a href="/papers/two-to-three-action-experiments/">Abstract and version history</a> · <a href="https://zenodo.org/records/25196960"><em>From two actions to three in the comparison of statistical experiments</em></a>, Zenodo, version 1.1, 14 December 2026.</p>
+<p><em>This research note is part of the Mathematics Knowledge and Connections Program. AI tools assisted with the formulation, proof development, source comparisons and writing. The author takes responsibility for the content.</em></p>
+
+    </div>
+    <footer class="note-footer"><p class="note-subjects">Subjects: Value of information, Statistical decision theory, Comparison of experiments, Bayes value</p>
+      <p><a href="/research-notes/">All research notes</a></p></footer>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <p><strong>Sam Vaseghi</strong><br>Wisehouse Science Communication Lab<br>Wisehouse AB · Sweden</p>
+    <p><a href="mailto:sam.vaseghi@wisehouse-publishing.com">sam.vaseghi@wisehouse-publishing.com</a></p>
+    <p><a href="https://github.com/vaseghisam">GitHub</a> · <a href="https://orcid.org/0009-0006-4105-1949">ORCID</a> · <a href="/rss.xml">RSS</a><br><span class="muted">Catalogue updated 31 December 2026</span></p>
+  </div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9c5fe64b9b3540b8a53dc37d15382e63"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
