@@ -150,11 +150,38 @@ class PublicationMilestoneTests(unittest.TestCase):
                 for rendered in (build.card(paper), build.paper_page(paper, "2026-12-27")):
                     self.assertEqual('class="publication-milestones"' in rendered,
                                      bool(paper.get("accepted") or paper.get("published")))
-                    for key, label in (("accepted", "Accepted"), ("published", "Published")):
+                    published_label = "Published online" if paper.get("published", {}).get("in_press") else "Published"
+                    for key, label in (("accepted", "Accepted"), ("published", published_label)):
                         self.assertEqual(f"<strong>{label}</strong>" in rendered, key in paper)
                     if accepted := paper.get("accepted"):
                         self.assertIn(f'datetime="{accepted["confirmed_date"]}"', rendered)
                         self.assertIn(build.esc(accepted["journal"]), rendered)
+
+    def test_gumbel_journal_link_and_original_edition(self):
+        paper = next(p for p in json.loads((build.ROOT / "papers.json").read_text())
+                     if p["slug"] == "markovian-super-coupon-collection")
+        page = build.paper_page(paper, "2027-01-01")
+        for rendered in (build.card(paper), page):
+            self.assertIn('datetime="2026-12-20"', rendered)
+            self.assertIn('datetime="2027-01-01"', rendered)
+            self.assertIn('href="https://doi.org/10.1016/j.spl.2026.111085"', rendered)
+            self.assertIn('href="https://zenodo.org/records/24175198"', rendered)
+        self.assertIn("111085", paper["published"]["citation"])
+        self.assertIn("10.5281/zenodo.24175198", page)
+        self.assertIn("Cite this preprint", page)
+        self.assertIn("Read the preprint on Zenodo", page)
+
+    def test_in_press_label_is_specific_to_the_online_version(self):
+        publication = {"journal": "Example Journal", "date": "2027-01-01",
+                       "citation": "Example citation", "doi": "10.1234/example"}
+        early = {"published": {**publication, "in_press": "Journal Pre-proof"}}
+        html = build.publication_milestones(early)
+        self.assertIn("<strong>Published online</strong>", html)
+        self.assertIn('In press · <a href="https://doi.org/10.1234/example">Journal Pre-proof</a>', html)
+        final = build.publication_milestones({"published": publication})
+        self.assertNotIn("In press", final)
+        self.assertNotIn("Journal Pre-proof", final)
+        self.assertIn(">Journal article</a>", final)
 
     def test_future_publication_preserves_acceptance_and_preprint(self):
         paper = next(p for p in json.loads((build.ROOT / "papers.json").read_text())
@@ -172,6 +199,7 @@ class PublicationMilestoneTests(unittest.TestCase):
         with TemporaryDirectory() as directory:
             build.check_catalogue_sources(Path(directory), [synthetic])
             for change in ({"accepted": {}}, {"published": {}},
+                           {"published": {**synthetic["published"], "in_press": ""}},
                            {"published": {**synthetic["published"], "doi": paper["doi"]}}):
                 with self.subTest(change=change), self.assertRaises(ValueError):
                     build.check_catalogue_sources(Path(directory), [{**paper, **change}])

@@ -1050,7 +1050,14 @@
       "journal": "Statistics & Probability Letters",
       "confirmed_date": "2026-12-20"
     },
-    "status_note": "The Zenodo record contains preprint version 1.0; the accepted journal manuscript includes revisions."
+    "published": {
+      "journal": "Statistics & Probability Letters",
+      "date": "2027-01-01",
+      "in_press": "Journal Pre-proof",
+      "citation": "Sam Vaseghi (2027). A Gumbel law for Markovian super-coupon collection. Statistics & Probability Letters, article 111085.",
+      "doi": "10.1016/j.spl.2026.111085"
+    },
+    "status_note": "The Zenodo preprint (version 1.0) treats 2 ≤ s < r. The published article also covers the cases s = 1 and s = r."
   },
   {
     "slug": "proximal-approximation-small-derivative-asymmetry",

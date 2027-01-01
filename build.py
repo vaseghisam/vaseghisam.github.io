@@ -56,6 +56,9 @@ def check_catalogue_sources(root: Path, papers: list[dict]) -> None:
                 not isinstance(milestone.get(field), str) or not milestone[field].strip() for field in fields
             ):
                 raise ValueError(f"{paper['slug']}: incomplete {key} milestone")
+            if key == "published" and "in_press" in milestone:
+                if not isinstance(milestone["in_press"], str) or not milestone["in_press"].strip():
+                    raise ValueError(f"{paper['slug']}: missing in-press version label")
             stamp = milestone["confirmed_date" if key == "accepted" else "date"]
             if date.fromisoformat(stamp).isoformat() != stamp:
                 raise ValueError(f"{paper['slug']}: invalid {key} date")
@@ -151,10 +154,14 @@ def publication_milestones(paper: dict, *, detail: bool = False) -> str:
     if published := paper.get("published"):
         stamp = published["date"]
         doi = published["doi"]
-        rows.append(f'<p class="publication-milestone"><strong>Published</strong> '
+        stage = published.get("in_press")
+        label = "Published online" if stage else "Published"
+        link_text = stage or "Journal article"
+        qualifier = "In press · " if stage else ""
+        rows.append(f'<p class="publication-milestone"><strong>{label}</strong> '
                     f'{esc(published["journal"])} · <time datetime="{esc(stamp)}">'
-                    f'{esc(formatted_day(stamp))}</time> · '
-                    f'<a href="https://doi.org/{esc(doi)}">Journal article</a></p>')
+                    f'{esc(formatted_day(stamp))}</time> · {qualifier}'
+                    f'<a href="https://doi.org/{esc(doi)}">{esc(link_text)}</a></p>')
         if detail:
             rows.append(f'<p class="publication-citation">{esc(published["citation"])} '
                         f'<a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></p>')
@@ -290,6 +297,10 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
   <script>window.MathJax = {output: {displayOverflow: "scroll"}};</script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.0/tex-chtml.js"></script>"""
     label = "Read on Zenodo" if paper["kind"] == "Explanatory companion" else "Read the paper on Zenodo"
+    citation_heading = "Cite this version"
+    if paper.get("published"):
+        label = "Read the preprint on Zenodo"
+        citation_heading = "Cite this preprint"
     lead = (
         f'<p class="zenodo-link"><a class="button primary" href="{esc(paper["record"])}">'
         f'{label} <span aria-hidden="true">↗</span></a></p>'
@@ -304,7 +315,7 @@ def paper_page(paper: dict, catalogue_date: str) -> str:
     <p class="breadcrumb"><a href="/#papers">All papers</a><span aria-hidden="true">/</span>{esc(paper['group'])}</p>
     <header class="article-heading"><p class="eyebrow accent">{esc(paper['kind'])} · {esc(paper['group'])}</p><h1>{esc(title)}</h1><p class="byline"><span class="citation_author">{esc(AUTHOR)}</span> <span class="byline-separator" aria-hidden="true">·</span> Wisehouse Science Communication Lab, Wisehouse AB</p>{publication_milestones(paper, detail=True)}</header>
     <div class="article-layout">
-      <div class="article-main">{lead}<h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}{research_note}<div class="citation"><h2>Cite this version</h2><p>{esc(cite)}</p></div>{history}</div>
+      <div class="article-main">{lead}<h2>Keywords</h2><div class="keywords">{keyword_tags}</div>{related}{research_note}<div class="citation"><h2>{citation_heading}</h2><p>{esc(cite)}</p></div>{history}</div>
       <aside class="article-aside" aria-label="Paper details"><p class="eyebrow">Paper record</p><dl><div><dt>Type</dt><dd>{esc(paper['kind'])}</dd></div><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Version record date</dt><dd>{esc(formatted_day(paper['version_date']))}</dd></div>{f'<div><dt>DOI</dt><dd><a href="https://doi.org/{esc(doi)}">{esc(doi)}</a></dd></div>' if doi else ''}{latest}{license_record}</dl>{note}</aside>
     </div>
     <p class="back-link"><a href="/#papers">← Back to all papers</a></p>
